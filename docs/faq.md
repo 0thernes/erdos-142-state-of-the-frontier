@@ -1,5 +1,7 @@
 # Reader questions and glossary
 
+[Extended glossary](glossary.md) · [Public research index](PUBLIC_MAP.md)
+
 ### Has Erdős #142 been solved?
 
 The interval asymptotic remains open. A finite maximum, a construction and a bound on growth give different information. See the [literature comparison](../Literature.md).

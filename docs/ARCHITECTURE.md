@@ -36,6 +36,7 @@ The diagram groups related inputs. Each script reads its own subset. The arrows 
 | Change | Maintained input | Check |
 |---|---|---|
 | Research conclusion | Relevant chapter, [roadmap](../roadmap.txt) and [corrections](../Corrections.md) | Compare the original statement and limitations with every displayed version. |
+| Public repository decision | [Screened records](../data/publicmap.json) and [appendix renderer](../research_index.py) | Compare with the pinned files and run `python -B research_index.py`. |
 | Finite calculation | [Evidence kit](../finite-check/README.md) | Distinguish a saved run from the optional new calculation. |
 | Project or problem mapping | [Portfolio inputs and field dictionary](../portfolio-check/README.md) | Compare both directions and retain the source dates. |
 | Atlas or lab interaction | [Atlas template](../atlas-template.html) and [web sources](../web) | Inspect local exports and run the full browser checks. |

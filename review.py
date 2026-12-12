@@ -45,38 +45,44 @@ GROUPS = [
 def make(rows):
     controls = {r["id"]: r for r in rows}
     keys = [k for _, s in GROUPS for k in s.split()]
+    required = {f"{prefix}{i:02d}" for prefix in "AB" for i in range(1, 46)}
     if (
         len(rows) != 90
-        or len(keys) != 90
         or len(GROUPS) != 30
-        or set(keys) != set(controls)
+        or any(len(s.split()) != 3 for _, s in GROUPS)
+        or set(keys) != required
+        or set(controls) != required
     ):
         raise ValueError("Every source control must occur exactly once")
+    order = ["todo", "partial", "done", "n/a"]
+    for r in rows:
+        if r["edition"] not in order:
+            raise ValueError(f"Unknown disposition for {r['id']}")
     result = []
     for i, (q, ids) in enumerate(GROUPS, 1):
         unit = [controls[k] for k in ids.split()]
         statuses = {r["edition"] for r in unit}
-        status = next(v for v in ["todo", "partial", "done", "n/a"] if v in statuses)
+        status = next(v for v in order if v in statuses)
         result.append(
-            dict(
-                id=f"T{i:02d}",
-                title=q,
-                status=status,
-                kind="Repository review",
-                summary=" · ".join(
+            {
+                "id": f"T{i:02d}",
+                "title": q,
+                "status": status,
+                "kind": "Repository review",
+                "summary": " · ".join(
                     f"{r['id']} {r['title']} [{r['edition']}]" for r in unit
                 ),
-                scope=" ".join(dict.fromkeys(r["observation"] for r in unit)),
-                checks=[
-                    dict(
-                        id=r["id"],
-                        criterion=r["check"],
-                        disposition=r["edition"],
-                        evidence=r["evidence"],
-                    )
+                "scope": " ".join(dict.fromkeys(r["observation"] for r in unit)),
+                "checks": [
+                    {
+                        "id": r["id"],
+                        "criterion": r["check"],
+                        "disposition": r["edition"],
+                        "evidence": r["evidence"],
+                    }
                     for r in unit
                 ],
-                sources=list(
+                "sources": list(
                     dict.fromkeys(
                         "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v"
                         + (ROOT / "VERSION").read_text().strip()
@@ -85,16 +91,12 @@ def make(rows):
                         for r in unit
                     )
                 ),
-            )
+            }
         )
     return result
 
 
-def write():
-    output = make(build_checks())
-    (ROOT / "data/tiers.json").write_bytes(
-        (json.dumps(output, indent=2, ensure_ascii=False) + "\n").encode()
-    )
+def markdown(output):
     lines = [
         "# Thirty questions for a repository review",
         "",
@@ -110,16 +112,46 @@ def write():
         lines.append(
             f"| {row['id']} | {row['title']} | {refs} | {row['status']} | {row['scope']} |"
         )
-    (ROOT / "REVIEW.md").write_bytes(("\n".join(lines) + "\n").encode())
+    return ("\n".join(lines) + "\n").encode()
+
+
+def write():
+    output = make(build_checks())
+    (ROOT / "data/tiers.json").write_bytes(
+        (json.dumps(output, indent=2, ensure_ascii=False) + "\n").encode()
+    )
+    (ROOT / "REVIEW.md").write_bytes(markdown(output))
+
+
+def read_rows(filename, fields):
+    with (ROOT / "data" / filename).open(encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f, strict=True)
+        if reader.fieldnames != fields:
+            raise ValueError(f"Unexpected columns in {filename}")
+        rows = list(reader)
+    if any(None in r or None in r.values() for r in rows):
+        raise ValueError(f"Unexpected row width in {filename}")
+    return rows
 
 
 def check():
-    with (ROOT / "data/checklist.csv").open(encoding="utf-8-sig", newline="") as f:
-        rows = list(csv.DictReader(f))
-    if make(rows) != json.loads((ROOT / "data/tiers.json").read_bytes()):
+    fields = ["id", "title", "tier", "applies", "check"]
+    source = read_rows("checklist-keys.csv", fields)
+    rows = read_rows("checklist.csv", fields + ["edition", "evidence", "observation"])
+    if [{k: r[k] for k in fields} for r in rows] != source:
+        raise ValueError("Checklist criteria or order differ from checklist-keys.csv")
+    output = make(rows)
+    if output != json.loads((ROOT / "data/tiers.json").read_bytes()):
         raise ValueError("Tier drift from source controls")
+    if markdown(output) != (ROOT / "REVIEW.md").read_bytes():
+        raise ValueError("REVIEW.md differs from the 30 review groups")
     manifest = json.loads((ROOT / "repo.yaml").read_bytes())["items"]
+    if set(manifest) != {r["id"] for r in rows}:
+        raise ValueError("Unexpected inventory IDs")
     for r in rows:
+        path = (ROOT / r["evidence"]).resolve()
+        if not path.is_relative_to(ROOT) or not path.exists():
+            raise ValueError(f"Missing local evidence for {r['id']}")
         m = manifest[r["id"]]
         if (m["status"], m["evidence"], m["note"]) != (
             r["edition"],
@@ -127,7 +159,7 @@ def check():
             r["observation"],
         ):
             raise ValueError(r["id"])
-    print("PASS all 90 control IDs, observations and paths across 30 review groups")
+    print("PASS 90 original controls, inventory, 30 review groups and REVIEW.md")
 
 
 if __name__ == "__main__":

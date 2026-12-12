@@ -125,9 +125,9 @@
       "note": "Two local badges and a passing GitHub workflow. About includes the live reading copy and 17 topics."
     },
     "A20": {
-      "status": "done",
+      "status": "partial",
       "evidence": "docs/ARCHITECTURE.md",
-      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+      "note": "The architecture diagram and reader links are available. The file uses uppercase letters while the supplied path is lowercase."
     },
     "A21": {
       "status": "done",
@@ -245,9 +245,9 @@
       "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
     },
     "A44": {
-      "status": "done",
-      "evidence": "docs/faq.md",
-      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+      "status": "partial",
+      "evidence": "docs/glossary.md",
+      "note": "See docs/faq.md for five linked questions. The glossary covers core terminology, with no automated test of every term in the README."
     },
     "A45": {
       "status": "partial",

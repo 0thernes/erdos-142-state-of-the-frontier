@@ -4,7 +4,9 @@ The edition has three levels of verification. Each answers a different question.
 
 For a clean, dependency-free portable run, use `python -B tasks.py setup` to check the interpreter and `python -B tasks.py reproduce` for the same checks as the test recipe. Rendering dependencies and long computations are separate.
 
-## Checking the 1.2.0 audit
+## Checking the 1.3.0 audit
+
+Use `python -B research_index.py` to compare the GitHub appendix with the 31 decisions in the public index. This checks recorded URLs and revisions locally. To inspect an external claim, follow its pinned file, check its hypotheses against the adjacent text, and compare the relevant manuscript and proof. A matching hash or working URL cannot perform that review. HTTP observations are reused for unchanged links from the same day. To refresh them in a disposable checkout, run `python -B citations.py --all` after rendering the report.
 
 Run `python -B review.py` to compare the three-control groups against the original review rows and the per-repository inventory. The 22 field comparisons and 30 groups are embedded in both the atlas and workbook. `python -B tests/browser.py` tests their interface as well as the lab. See [the operational audit](docs/RECHECK.md) for optional accessibility checks and remaining limits.
 
@@ -18,13 +20,13 @@ After installing the renderer dependencies, use `python -B tasks.py build` in a 
 
 ## 1 · Check the distributed edition
 
-Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.2.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-v1.2.0.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-v1.2.0.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
+Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.3.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-v1.3.0.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-v1.3.0.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
 
 ```sh
 python -B verify.py
 ```
 
-This uses only the standard library. It checks the mandatory SHA256SUMS file and every listed entry, the two registers against original bytes, the ID and decision counts, all 226 periodic witnesses, 21 receipt hashes and exit codes, the finite evidence kit, the 25- and 29-cycle constructions and other portfolio examples. It checks stored proof references and catalogue relationships. The reference links in the report are compared with [the frozen citation inventory](data/citations.json). Of 394 distinct destinations, 11 point to files in the tagged edition, 159 paths were checked against the three public revisions, 220 returned HTTP 200, one returned 202 and one returned 403. Two intentionally point to a withdrawn record and its API response (HTTP 410). The 202 and 403 responses do not establish retrieval of the cited document. These are observations, with no assurance about future availability, peer review or the correctness of a source.
+This uses only the standard library. It checks the mandatory SHA256SUMS file and every listed entry, the two registers against original bytes, the ID and decision counts, all 226 periodic witnesses, 21 receipt hashes and exit codes, the finite evidence kit, the 25- and 29-cycle constructions and other portfolio examples. It checks stored proof references and catalogue relationships. The reference links in the report are compared with [the frozen citation inventory](data/citations.json). Of 431 distinct destinations, 12 point to files in the tagged edition, 160 paths were checked against the three public revisions, 255 returned HTTP 200, one returned 202 and one returned 403. Two intentionally point to a withdrawn record and its API response (HTTP 410). The 202 and 403 responses do not establish retrieval of the cited document. These are observations, with no assurance about future availability, peer review or the correctness of a source.
 
 In a Git checkout, run `python -B release.py --check` too. This verifies that the manifest covers exactly the tracked files except itself and checks for unstaged changes. A fresh ZIP has no Git metadata, so the default verifier is the portable option. GitHub Actions runs both tests on Linux and Windows. A green check covers this level only.
 

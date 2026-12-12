@@ -29,13 +29,20 @@ code{font: .93em Consolas,monospace}li{margin-bottom:6pt}ul,ol{padding-left:18pt
 @media screen{.chapter{overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere}}
 
 @media print{
- :is(#ch9,#ch10,#ch11){font-size:10pt;line-height:1.37;overflow-wrap:break-word}
- :is(#ch9,#ch10,#ch11) h1{font-size:23pt;margin:9pt 0 12pt}
- :is(#ch9,#ch10,#ch11) h2{font-size:16pt;margin:13pt 0 6pt}
- :is(#ch9,#ch10,#ch11) p{margin-bottom:7pt}
- :is(#ch9,#ch10,#ch11) table{font-size:8.9pt;line-height:1.28;margin:9pt 0}
- :is(#ch9,#ch10,#ch11) :is(th,td){padding:4pt 5pt}
+ :is(#ch9,#ch10,#ch11,#ch12){font-size:10pt;line-height:1.37;overflow-wrap:break-word}
+ :is(#ch9,#ch10,#ch11,#ch12) h1{font-size:23pt;margin:9pt 0 12pt}
+ :is(#ch9,#ch10,#ch11,#ch12) h2{font-size:16pt;margin:13pt 0 6pt}
+ :is(#ch9,#ch10,#ch11,#ch12) p{margin-bottom:7pt}
+ :is(#ch9,#ch10,#ch11,#ch12) table{font-size:8.9pt;line-height:1.28;margin:9pt 0}
+ :is(#ch9,#ch10,#ch11,#ch12) :is(th,td){padding:4pt 5pt}
  #ch11 table:last-of-type{break-inside:avoid}
 }
 
 @media screen{table:focus-visible{outline:3px solid #9b400f;outline-offset:3px}}
+@media print{
+ .toc a{padding:4pt 0}.toc span{margin-top:2pt}
+ #ch9{font-size:9.8pt;line-height:1.33} #ch9 p{margin:0 0 6pt}
+ #ch12 h2:nth-of-type(n+2):nth-of-type(-n+4){break-before:page}
+ #ch12 table{table-layout:fixed;overflow-wrap:anywhere}
+ #ch12 th:first-child{width:27%}
+}

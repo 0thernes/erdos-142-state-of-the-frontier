@@ -815,3 +815,43 @@ details {
 #account .evidence a {
   padding: 3px 0;
 }
+
+.source-strip {
+  margin-top: 22px;
+  background: #edf4ed;
+  border-left: 4px solid #146358;
+  padding: clamp(16px, 3vw, 30px);
+}
+.source-strip > div:first-child {
+  flex: 1 1 420px;
+}
+.source-strip h3 {
+  font:
+    1.45rem/1.25 Georgia,
+    serif;
+  color: #123d43;
+  margin: 8px 0;
+}
+.source-strip p {
+  margin: 0;
+  max-width: 68ch;
+  font-size: 0.97rem;
+  color: #355358;
+}
+.source-strip .read {
+  background: #104d45;
+  color: white;
+  text-decoration: none;
+  padding: 11px 16px;
+  border-radius: 5px;
+}
+.source-strip .read:hover {
+  background: #093944;
+}
+.source-strip a:last-child {
+  color: #10574c;
+}
+.result h3,
+#account a {
+  overflow-wrap: anywhere;
+}

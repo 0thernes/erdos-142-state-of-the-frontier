@@ -1,5 +1,9 @@
 # Corrections and superseded statements
 
+## Edition 1.3.0
+
+Edition 1.2.0 assigned the Lean threshold of 2.50735 to the wrong progression length in F08. It applies to triples. The separate 2.50725 argument for four terms uses written reasoning and exact arithmetic. F09 now separates a public inequality from decimal evaluation by the project. F11 cited an unrelated block study and F17 linked the same directory twice. Both now cite the corresponding manuscripts. F16, F18 and F22 distinguish submission status, manuscript and posting dates, logarithmic density and contributor roles. The paper corrects the 1981 title. [Details](docs/PATCH_AUDIT.md).
+
 ## Edition 1.2.0
 
 The 1.1.0 report PDF on page 45 pointed to a local copy of Literature.md. Use [the 1.1.0 literature chapter](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.1.0/Literature.md). This release resolves relative citations in combined reports to their corresponding public tag and checks for non-public URI annotations. Earlier downloadable artifacts retain their original hashes.

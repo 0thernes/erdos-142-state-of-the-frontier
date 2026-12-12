@@ -4,6 +4,14 @@
 
 Independent review of the finite reduction and the five-term comparison is tracked in the [roadmap](ROADMAP.md).
 
+## 1.3.0 · 12 December 2026
+
+[Changes from 1.2.0](https://github.com/0thernes/erdos-142-state-of-the-frontier/compare/v1.2.0...v1.3.0) · [Review and limitations](docs/PATCH_AUDIT.md)
+
+- Indexed 31 public GitHub records with scope decisions in the atlas, the workbook and a [source guide](docs/PUBLIC_MAP.md). Added a publicmap collection. Existing identifiers are stable.
+- Corrected three-term versus four-term proof scope, log units and rounding, source selection, dates, contributor credit and the title of the original reference. See [errata](ERRATA.md).
+- Strengthened version, workbook, review and link checks. Preserved the previous mathematical evidence and its limitations.
+
 ## 1.2.0 · 12 December 2026
 
 [Changes from 1.1.0](https://github.com/0thernes/erdos-142-state-of-the-frontier/compare/v1.1.0...v1.2.0) · [Audit log](docs/RECHECK.md)

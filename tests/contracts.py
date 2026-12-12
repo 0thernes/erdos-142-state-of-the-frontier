@@ -5,9 +5,15 @@ import json
 import math
 import os
 import random
+import re
+import shutil
+import subprocess
+import sys
 from fractions import Fraction as Q
 from itertools import combinations, product
 from pathlib import Path
+from types import SimpleNamespace
+from urllib.parse import urlsplit
 
 root = Path(__file__).resolve().parents[1]
 
@@ -81,7 +87,7 @@ def properties():
         math.isclose(6 * math.log2(5 / 3) ** (1 / 3), 5.41959692926, rel_tol=1e-10),
         "coefficient",
     )
-    S = set(sum(v * 3**i for i, v in enumerate(t)) for t in product(range(2), repeat=3))
+    S = {sum(v * 3**i for i, v in enumerate(t)) for t in product(range(2), repeat=3)}
     require(
         all(
             any(2 * y - z == n for z, y in combinations(sorted(S), 2))
@@ -92,22 +98,137 @@ def properties():
     require(all(2 * y - z != 27 for z, y in combinations(sorted(S), 2)), "last point")
 
 
-def edition():
-    v = (root / "VERSION").read_text().strip()
-    for file in [
-        "README.md",
-        "CITATION.cff",
-        "Report.md",
-        "CHANGELOG.md",
-        "Dossier.md",
-        "paper/edition.tex",
-        "Lab.html",
-        "Atlas.html",
-    ]:
-        require(v in (root / file).read_text(encoding="utf8"), file)
+def version_fields(v, read):
+    require(re.fullmatch(r"\d+\.\d+\.\d+", v), "VERSION")
+    release = (
+        "https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v" + v
+    )
+    cff = read("CITATION.cff")
+    require(cff.splitlines()[0] == "cff-version: 1.2.0", "CFF schema")
+    # Match the two release fields, never the independent cff-version schema.
+    for field, value in (("version", v), ("url", release)):
+        matches = re.findall(rf'^( *){field}: "([^"]+)"$', cff, re.MULTILINE)
+        require(matches == [("", value), ("  ", value)], ("CITATION.cff", field))
+    headings = re.findall(r"^## (.+)$", read("CHANGELOG.md"), re.MULTILINE)
+    require(
+        len(headings) >= 2
+        and headings[0] == "Unreleased"
+        and headings[1].split()[0] == v,
+        "newest CHANGELOG heading",
+    )
+    readme = read("README.md")
+    require(f"[![Edition {v}](docs/edition.svg)]({release})" in readme, "badge link")
+    require(f"Research edition **{v}**" in readme, "README edition")
+    require(
+        read("paper/edition.tex").strip() == r"\def\edition{" + v + "}", "TeX edition"
+    )
+    for filename in ("Report.md", "Dossier.md"):
+        require(
+            re.findall(r"Edition (\d+\.\d+\.\d+)", read(filename).splitlines()[2])
+            == [v],
+            (filename, "opening edition"),
+        )
+    require(f"EDITION {v}</span>" in read("Lab.html"), "lab heading")
+    require(f"&nbsp; v{v}</span>" in read("Atlas.html"), "atlas heading")
+    badge = read("docs/edition.svg")
+    require(
+        f"<title>edition {v}</title>" in badge
+        and f">{v}</text>" in badge
+        and f'aria-label="edition {v}"' in badge,
+        "edition badge",
+    )
+
+
+def tag_check(v):
     tag = os.environ.get("GITHUB_REF", "")
     if tag.startswith("refs/tags/"):
         require(tag == "refs/tags/v" + v, tag)
+    # A portable ZIP has no Git metadata. Pre-release checkouts may have a
+    # new VERSION staged while HEAD still denotes the preceding tagged release.
+    if not (root / ".git").exists() or not shutil.which("git"):
+        return
+
+    def git(*args):
+        return subprocess.check_output(["git", *args], cwd=root, text=True).strip()
+
+    if git("show", "HEAD:VERSION") != v:
+        return
+    tags = git("tag", "--points-at", "HEAD", "--list", "v[0-9]*").splitlines()
+    if tags:
+        require(tags == ["v" + v], ("tags at HEAD", tags))
+        latest = git(
+            "tag", "--merged", "HEAD", "--sort=-v:refname", "--list", "v[0-9]*"
+        )
+        require(latest.splitlines()[0] == "v" + v, "latest reachable version tag")
+
+
+def compare_sources(row):
+    sources = row["sources"]
+    require(isinstance(sources, list) and sources, (row["id"], "missing sources"))
+    require(len(set(sources)) == len(sources), (row["id"], "duplicate source"))
+    for url in sources:
+        parts = urlsplit(url)
+        require(
+            parts.scheme == "https"
+            and parts.hostname
+            and parts.username is None
+            and not any(c.isspace() for c in url),
+            (row["id"], "invalid source"),
+        )
+
+
+def negative_controls():
+    # These fixtures run without openpyxl, Git metadata, browsers or writes.
+    sys.path.insert(0, str(root))
+    from verify import check_sheet
+
+    def rejects(fn, *args):
+        try:
+            fn(*args)
+        except ValueError:
+            return
+        raise ValueError(f"{fn.__name__} accepted a damaged fixture")
+
+    rejects(compare_sources, {"id": "F17", "sources": ["https://example.org"] * 2})
+    rejects(compare_sources, {"id": "F17", "sources": ["https://"]})
+    v = (root / "VERSION").read_text().strip()
+    for file, field in (
+        ("CITATION.cff", 'version: "' + v + '"'),
+        ("CHANGELOG.md", "## " + v),
+    ):
+
+        def altered(name, file=file, field=field):
+            text = (root / name).read_text(encoding="utf8")
+            return (
+                text.replace(field, field.replace(v, "0.0.0"), 1)
+                if name == file
+                else text
+            )
+
+        rejects(version_fields, v, altered)
+
+    def cell(value, kind="s"):
+        return SimpleNamespace(value=value, data_type=kind)
+
+    def sheet(header, row):
+        return SimpleNamespace(title="Fixture", iter_rows=lambda: iter([header, row]))
+
+    records = [{"id": 1, "flag": False}]
+    names = [cell("id"), cell("flag")]
+    values = [cell(1, "n"), cell(False, "b")]
+    check_sheet(sheet(names, values), records)
+    rejects(check_sheet, sheet(names[:1], values[:1]), records)
+    rejects(check_sheet, sheet(names[:1] * 2, values[:1] * 2), records)
+    rejects(check_sheet, sheet(names, [cell(True, "b"), values[1]]), records)
+    rejects(check_sheet, sheet(names, [values[0], cell(0, "n")]), records)
+    rejects(check_sheet, sheet(names, [cell("=1", "f"), values[1]]), records)
+    print("PASS nine negative controls for sources, release fields and record sheets")
+
+
+def edition():
+    v = (root / "VERSION").read_text().strip()
+    version_fields(v, lambda name: (root / name).read_text(encoding="utf8"))
+    tag_check(v)
     for k, n in [
         ("inputs", 14),
         ("corrections", 23),
@@ -116,10 +237,10 @@ def edition():
     ]:
         records = data(k)
         require(len(records) == len({r["id"] for r in records}) == n, k)
-    for badge, word in [("edition", v), ("license", "Apache 2.0")]:
-        require(
-            word in (root / "docs" / (badge + ".svg")).read_text(encoding="utf8"), badge
-        )
+    require(
+        "Apache 2.0" in (root / "docs/license.svg").read_text(encoding="utf8"),
+        "license",
+    )
     for name, limit in [("Atlas.html", 10 * 1024 * 1024), ("Lab.html", 100 * 1024)]:
         n = (root / name).stat().st_size
         print(
@@ -148,12 +269,8 @@ def edition():
         "field coverage",
     )
     for i, r in enumerate(comparisons, 1):
-        require(
-            r["id"] == f"F{i:02d}"
-            and r["sources"]
-            and all(s.startswith("https://") for s in r["sources"]),
-            r["id"],
-        )
+        require(r["id"] == f"F{i:02d}", r["id"])
+        compare_sources(r)
     for n in [
         "findings",
         "bounds",
@@ -178,3 +295,4 @@ def edition():
 if __name__ == "__main__":
     properties()
     edition()
+    negative_controls()

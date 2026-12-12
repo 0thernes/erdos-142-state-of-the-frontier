@@ -23,12 +23,12 @@ Use a clean environment without optimization flags or secrets. The optional repl
 
 ## Advisory size budgets
 
-These limits flag growth in the uncompressed standalone pages. Measurements are from the 1.2.0 working build on 12 December 2026. Recheck after regeneration. These are local observations with no claim about page latency or continuous monitoring.
+These limits flag growth in the uncompressed standalone pages. Measurements are from the 1.3.0 working build on 12 December 2026. Recheck after regeneration. These are local observations with no claim about page latency or continuous monitoring.
 
 | File | Review above | Observed bytes |
 |---|---:|---:|
-| Atlas.html | 10 MiB | 7,822,919 |
-| Lab.html | 100 KiB | 47,375 |
+| Atlas.html | 10 MiB | 7,842,062 |
+| Lab.html | 100 KiB | 48,082 |
 
 ~~~sh
 python -c "from pathlib import Path; print({p: Path(p).stat().st_size for p in ('Atlas.html','Lab.html')})"
@@ -38,7 +38,7 @@ If a page exceeds its budget, compare the embedded record counts and check for d
 
 ## Preservation, rollback and upgrades
 
-Keep the tagged v1.0.0, v1.1.0 and v1.2.0 editions separate. Extract an upgrade into a new directory, check its checksum and manifest, then switch the entry point. Roll back by reopening a verified older directory. No database migration is involved. Catalogue consumers can retain the same three historical exports across those editions. Read [changes](../CHANGELOG.md) and [corrections](../Corrections.md) before carrying conclusions forward. Document a future field or command replacement and its migration example before removing the old form.
+Keep the tagged v1.0.0, v1.1.0, v1.2.0 and v1.3.0 editions separate. Extract an upgrade into a new directory, check its checksum and manifest, then switch the entry point. Roll back by reopening a verified older directory. No database migration is involved. Catalogue consumers can retain the same three historical exports across those editions. Read [changes](../CHANGELOG.md) and [corrections](../Corrections.md) before carrying conclusions forward. Document a future field or command replacement and its migration example before removing the old form.
 
 For an independent backup, retain the tagged source history, release archive and checksum on separate storage. Restore into an empty directory and rerun the portable check. Record the tag, digest and result. This guide does not establish an offsite mirror or a completed restore test.
 

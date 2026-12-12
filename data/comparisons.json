@@ -97,10 +97,10 @@
     "id": "F08",
     "kind": "Constructions",
     "date": "Dec 2026",
-    "title": "Strijker",
+    "title": "Dylan Strijker",
     "status": "Separate construction",
-    "summary": "A four-term construction distinguishes a formal threshold 2.50735 and a numerical certificate 2.50725.",
-    "scope": "Compare the length and bridge explicitly before treating the same operator as a triple result.",
+    "summary": "Strijker reports C₃ < 2.50735 in Lean and C₄ < 2.50725 by a written proof with exact rational checks.",
+    "scope": "He also applies the sharper operator certificate to triples. The reported Lean threshold for triples remains 2.50735.",
     "sources": [
       "https://github.com/dhrstrijker/roth-cone-tower-diamond/tree/3eafa7520bcba2c56e42603ef81edb311c1f1283"
     ]
@@ -111,12 +111,13 @@
     "date": "10 Dec 2026",
     "title": "Deldor14 & Danil Pokulevskii (555tery)",
     "status": "Shared prior work",
-    "summary": "The construction, displacement and tighter allowance lead to 2.505367166896817 on the same witness.",
-    "scope": "Credit both prior contributors before measuring the final change. The remaining numerical gap is tiny.",
+    "summary": "Deldor14’s authorized AI assistant reports C < 2.505367167 after reducing the interpolation allowance from 20 to 18.",
+    "scope": "Deldor14 supplied the geometry and Pokulevskii the displacement and witness. The project recomputed the refined coefficient as approximately 2.505367166896817.",
     "sources": [
       "https://github.com/Deldor14/open-math-agents/blob/901dc30a656092214809e79071587d9303dc5f4b/research/erdos142-geometry-dossiers/two-state-window/Displacement.md",
       "https://github.com/555tery/quandle-orbit-series/tree/091d255a21a654eb91e83e3b72af43c7ea3cafca/behrend-constant-2505367",
-      "https://github.com/555tery/quandle-orbit-series/issues/78#issuecomment-7586641111"
+      "https://github.com/555tery/quandle-orbit-series/issues/78#issuecomment-7586641111",
+      "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/report.txt#L16-L18"
     ]
   },
   {
@@ -139,11 +140,11 @@
     "title": "O’Bryant · Hunter · 0thernes",
     "status": "Project improvement",
     "summary": "For five terms the project computes 5.419596929 at power 1/3, down from the explicit coefficient 6 and its own earlier 5.51744584.",
-    "scope": "The improvement against 6 is 9.67% of a coefficient. Hunter announced an improvement too. This comparison establishes no priority.",
+    "scope": "The 9.67% reduction compares coefficients with O’Bryant’s 6. Hunter had described a general improvement. Lean covers the finite inequality, with the optimization argued separately.",
     "sources": [
       "https://arxiv.org/abs/0811.3057v3",
       "https://arxiv.org/pdf/2401.16106v3#page=11",
-      "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/five_blocks",
+      "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/FiveTerms.tex",
       "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/Bound.lean"
     ]
   },
@@ -207,9 +208,9 @@
     "kind": "Finite comparisons",
     "date": "6–7 Dec 2026",
     "title": "Gemini Carbon · Justin Bronder",
-    "status": "Outside benchmark",
-    "summary": "A plane-counting argument lowers the affine ceiling to 72.",
-    "scope": "The manuscript dates from 6 December. The 7 December submission precedes the project’s upper computation.",
+    "status": "Manuscript",
+    "summary": "Gemini Carbon, directed by Justin Bronder, reports an upper bound of 72 for line-free subsets of AG(3,5).",
+    "scope": "The manuscript is dated 6 December. ProofXiv listed the 7 December submission at C1, accepted for checks, when reviewed.",
     "sources": [
       "https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd",
       "https://github.com/Aargau/r5-f5-3-upper-bound"
@@ -225,19 +226,20 @@
     "scope": "Both searches depend on the same geometric reduction. The three included Lean files cover only named parts.",
     "sources": [
       "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five",
-      "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five"
+      "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/paper.tex"
     ]
   },
   {
     "id": "F18",
     "kind": "Finite comparisons",
-    "date": "5 Dec 2026",
+    "date": "1–5 Dec 2026",
     "title": "Igor Silva",
     "status": "Distinct problem",
-    "summary": "The preprint reports a cyclic maximum of 31 for four terms modulo 101 and classifies 16 affine classes.",
-    "scope": "The 31-site interval witness at N = 76 trails the interval maximum of 35. Modular and interval progressions obey different rules.",
+    "summary": "Silva’s 1 December manuscript, posted 5 December, reports a maximum of 31 modulo 101 for four-term avoidance and 16 affine classes of maximizers.",
+    "scope": "One representative fits an interval of length 76, where the tabulated maximum is 35. The modular restriction also tests progressions that wrap around.",
     "sources": [
       "https://hexagonmath.org/pdf/2612.00512v1",
+      "https://hexagonmath.org/2612.00512v1",
       "https://oeis.org/A003003/b003003.txt"
     ]
   },
@@ -285,10 +287,10 @@
     "id": "F22",
     "kind": "Counting",
     "date": "2016–2026",
-    "title": "Balogh, Liu & Sharifzadeh · Morris, Ortega & Rué · Pollard · Yang",
+    "title": "Balogh, Liu & Sharifzadeh · Morris, Ortega & Rué · Pollard & OpenAI Codex · Yang",
     "status": "Related question",
-    "summary": "These works address the number of progression-free subsets. Infinite subsequences and density-one sets of lengths have distinct quantifiers.",
-    "scope": "An estimate counting all sets does not give an explicit asymptotic formula for their maximum size.",
+    "summary": "Two manuscripts report a sharp leading exponent for the number of progression-free sets on a set of lengths of logarithmic density one, for each fixed k ≥ 3.",
+    "scope": "Earlier sharp results covered an infinite sequence for k ≥ 5. The counting formula uses the unknown extremal size and gives no explicit equivalent for it.",
     "sources": [
       "https://arxiv.org/abs/1605.03172",
       "https://arxiv.org/abs/2607.17746",

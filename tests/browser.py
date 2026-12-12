@@ -136,6 +136,27 @@ def run(base):
                 p.input_value("#q") == "=F22" and p.locator(".result").count() == 1,
                 "field lookup",
             )
+            p.click("#indexLink")
+            p.wait_for_function(
+                "document.getElementById('count').textContent.endsWith('of 31')"
+            )
+            p.fill("#q", "=G08")
+            check(
+                p.locator(".result").count() == 1
+                and "ProofMesh" in p.inner_text("#rows")
+                and p.locator("#rows a")
+                .get_attribute("href")
+                .endswith("/erdos142.lean"),
+                "proof node scope",
+            )
+            p.fill("#q", "")
+            p.select_option("#filter", "Excluded")
+            check(
+                "Sundai" in p.inner_text("#rows") and p.locator(".result").count() == 1,
+                "classification of numeric collision",
+            )
+            p.click("#indexLink")
+            check("of 31" in p.inner_text("#count"), "repeat index navigation")
             p.click("#reviewLink")
             p.wait_for_function(
                 "document.getElementById('count').textContent.endsWith('of 30')"
@@ -178,7 +199,7 @@ def run(base):
             p.close()
         browser.close()
     print(
-        "PASS 22 comparisons, 30-tier navigation, quiz, witnesses, keyboard, deep links and exports at 390 and 1440"
+        "PASS 31-source navigation, 22 comparisons, 30-tier navigation, quiz, witnesses, keyboard, deep links and exports at 390 and 1440"
     )
 
 

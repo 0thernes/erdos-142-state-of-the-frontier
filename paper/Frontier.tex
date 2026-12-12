@@ -37,9 +37,9 @@ Independent Researcher, Spokane, Washington\quad $\cdot$ \quad Unrefereed review
 How large can a subset of $N$ consecutive integers be if it contains no
 arithmetic progression of length $k$? The strongest exact comparison
 in this review concerns a related finite problem. A known set of 70 points
-in $\G$ contains no full line. The published upper bound of 73 fell to 72
-in a December manuscript. We examine a project calculation excluding
-71. A separate enumeration of planar masks recovers the necessary
+in $\G$ contains no full line. A December manuscript reports an upper
+bound of 72, improving on the published 73. We examine the project's
+exclusion of 71. A separate enumeration of planar masks recovers the necessary
 weight minima. Two overlapping searches returned zero candidates. The
 conclusion depends on the coverage of a shared reduction. We describe
 what can be checked independently, quantify two changes to construction
@@ -77,8 +77,8 @@ is called a blocker.
 Source & Line-free maximum & Minimum blocker\\
 \midrule
 Elsholtz et al.\ \cite{elsholtz} & $70$--$73$ & $52$--$55$\\
-Bronder / Gemini Carbon \cite{bronder} & $70$--$72$ & $53$--$55$\\
-Project computation \cite{project} & $70$ & $55$\\
+Gemini Carbon / Bronder \cite{bronder} & $70$--$72$ & $53$--$55$\\
+Project claim \cite{project} & $70$ & $55$\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -185,7 +185,7 @@ section must belong to the blocker in the other. A neighborhood exceeding
 the available budget excludes the branch.
 \topic{Controls and residual dependency}
 The \src{finite-check/search.txt}{primary search} returned zero candidates
-among 1,628,706,675 triples. A planted example preserved two leaves.
+among 1,628,706,675 triples. The two control leaves encode one planted example.
 The \src{finite-check/cross.txt}{second implementation} relaxed internal
 conditions in both remaining sections. It found zero hits among
 1,291,738,275 triples and agreed with brute force on 128 controls.
@@ -211,11 +211,12 @@ ratio of two, but neither lower guarantee forces convergence to two.
 With $L=\log_2N$, a construction with
 $r_3(N)\ge N2^{-(C+o(1))\sqrt L}$ has natural-log coefficient
 $C\sqrt{\ln2}$. The proposed two-state expression is approximately
-$2.50536707966$ in base two. Against the same-witness comparison
-$2.50536716690$ \cite{geometry} the difference is approximately
-$8.72\cdot10^{-8}$. A comparison against $2.5856858564$ answers a
-different question. The larger saving includes earlier contributors'
-work. The interpolation and integer transfer require separate review.
+$2.50536707966$ in base two. The earlier refinement \cite{geometry}
+reported $C<2.505367167$. The \pin{tower_envelope}{project audit}
+converts the same rate to a coefficient of about $2.50536716690$, giving
+a difference of about $8.72\cdot10^{-8}$. A comparison with
+$2.5856858564$ includes earlier contributors' gains. The interpolation
+and integer transfer require separate review.
 \topic{Five terms}
 The project's two-band construction changes the base-two coefficient
 from $6(\log_2(12/7))^{1/3}$ to
@@ -289,7 +290,7 @@ retrospective, with no preregistered sampling or inference protocol.
 \renewcommand{\refname}{Selected primary sources}
 \begin{thebibliography}{9}
 \setlength{\itemsep}{2pt}
-\bibitem{erdos} P. Erd\H os, \href{https://www.renyi.hu/~p_erdos/1981-16.pdf}{Problems and results in additive number theory}, 1981, II.1.
+\bibitem{erdos} P. Erd\H os, \href{https://www.renyi.hu/~p_erdos/1981-16.pdf}{On the combinatorial problems which I would most like to see solved}, 1981, II.1.
 \bibitem{elsholtz} C. Elsholtz, J. F\"uhrer, E. F\"uredi, B. Kov\'acs,
 P. P. Pach, D. G. Simon and N. Velich,
 \href{https://arxiv.org/pdf/2310.03382v2}{Maximal line-free sets in $\mathbb{F}_p^n$}, Theorem 1.5 and Figure 4.
@@ -297,7 +298,8 @@ P. P. Pach, D. G. Simon and N. Velich,
 \href{https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd}{An Elementary Proof of $r_5(\mathbb{F}_5^3)\le72$}, submitted 7 December 2026.
 \bibitem{project} A. S. Donahue,
 \pin{h5_five}{The maximum size of a line-free set in affine three-space over five elements}, 11 December 2026. Computational work assisted by Codex.
-\bibitem{geometry} Deldor14 and 555tery, \href{https://github.com/555tery/quandle-orbit-series/issues/78\#issuecomment-7586641111}{two-state construction and correction}, December 2026. See \pin{tower_envelope}{the project audit}.
+\bibitem{geometry} Deldor14 and D. Pokulevskii (555tery), two-state construction.
+\href{https://github.com/555tery/quandle-orbit-series/issues/78\#issuecomment-7586641111}{Refinement by Deldor14's authorized AI assistant}, 10 December 2026.
 \bibitem{obryant} K. O'Bryant, \href{https://arxiv.org/abs/0811.3057v3}{Sets of integers that do not contain long arithmetic progressions}, 2011. See \pin{scale_stability}{the project comparison}.
 \bibitem{raghavan} \href{https://arxiv.org/pdf/2603.27045v3}{R. Raghavan, Improved Bounds for 3-Progressions, v3}, Theorems 1.4 and 4.9, 2026.
 \end{thebibliography}

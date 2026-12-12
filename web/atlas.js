@@ -41,6 +41,18 @@ function showArea(area, selected) {
     : options[0].id;
   showContribution();
 }
+function sourceLink(url, position, record) {
+  const destination = new URL(url);
+  const host = destination.hostname.replace(/^www\./, "");
+  const path = destination.pathname.split("/");
+  const label = host === "github.com" && path[1]
+      ? path[1] + " · " + (path[3] === "issues" ? "discussion" : path.at(-1))
+      : host;
+  const link = a(position + 1 + " · " + label + " ↗", url);
+  link.title = url;
+  link.setAttribute("aria-label", link.textContent + " · " + record.title);
+  return link;
+}
 function showContribution() {
   const list = $("people"),
     idx = list.selectedIndex,
@@ -51,7 +63,7 @@ function showContribution() {
   $("fieldNext").disabled = idx === list.length - 1;
   const sources = el("div", null, "evidence");
   for (const [i, ref] of record.sources.entries())
-    sources.append(a("Source " + (i + 1) + " ↗", ref));
+    sources.append(sourceLink(ref, i, record));
   const details = el("button", "Inspect " + record.id + " in the evidence");
   details.onclick = () => {
     choose("comparisons", record.id);
@@ -328,6 +340,7 @@ cut();
 const names = {
   roadmap: "28 decisions",
   comparisons: "Outside comparisons",
+  publicmap: "GitHub index",
   tiers: "Repository review",
   corrections: "Historical review",
   ratios: "Doubling ratios",
@@ -352,6 +365,8 @@ const names = {
   zenodo: "Zenodo checks",
 };
 const notes = {
+  publicmap:
+    "31 public records screened on 12 December 2026. Dates are commit dates. Search by author or topic, or filter by contribution. Forks, empty listings and exclusions remain visible. The linked files document the scope we inspected.",
   comparisons:
     "A dated comparison by question. Status indicates the type of evidence. Open a source to see its hypotheses and authorship.",
   tiers:
@@ -483,7 +498,7 @@ function render() {
         "span",
         st,
         "status" +
-          (/open|partial|withdrawn|retract|unverified|pending|conditional|404|410|draft|todo|mismatch|candidate|manuscript/i.test(
+          (/open|partial|withdrawn|retract|unverified|pending|conditional|404|410|draft|todo|mismatch|candidate|manuscript|excluded|no tip|mirror|harness|correction/i.test(
             st,
           )
             ? " warn"
@@ -556,7 +571,18 @@ function render() {
       .filter(Boolean)
       .forEach((u, i) =>
         links.append(
-          a(urls.length > 1 ? "Source " + (i + 1) : "Open source ↗", u),
+          group === "comparisons"
+            ? sourceLink(u, i, r)
+            : a(
+                group === "publicmap"
+                  ? r.revision
+                    ? "Inspect " + r.revision.slice(0, 8) + " ↗"
+                    : "Repository listing ↗"
+                  : urls.length > 1
+                    ? "Source " + (i + 1)
+                    : "Open source ↗",
+                u,
+              ),
         ),
       );
     if (group === "corrections")
@@ -598,9 +624,11 @@ for (let [g, n] of [
 }
 $("mobileGroup").onchange = () => choose($("mobileGroup").value);
 $("allDecisions").onclick = () => choose("roadmap", "");
-for (const jump of document.querySelectorAll('a[href="#tiers"]'))
+for (const jump of document.querySelectorAll(
+  'a[href="#tiers"], a[href="#publicmap"]',
+))
   jump.onclick = () => {
-    choose("tiers", "");
+    choose(jump.hash.slice(1), "");
     $("explore").scrollIntoView();
   };
 $("prev").onclick = () => {

@@ -1,5 +1,9 @@
 [
  {
+  "url": "https://0thernes.github.io/erdos-142-state-of-the-frontier/#publicmap",
+  "result": "200"
+ },
+ {
   "url": "https://aiproofwatch.com/problems/line-free-sets-in-three-dimensional-space-over-five-elements",
   "result": "200"
  },
@@ -161,6 +165,10 @@
  },
  {
   "url": "https://arxiv.org/pdf/2611.40206v1#page=26",
+  "result": "200"
+ },
+ {
+  "url": "https://arxiv.org/pdf/2611.40206v1#page=30",
   "result": "200"
  },
  {
@@ -704,6 +712,10 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/report.txt#L16-L18",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/uniform_doubling/README.md",
   "result": "Pinned path"
  },
@@ -1052,47 +1064,55 @@
   "result": "200"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Finite.md",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/23e022e8dcaf09fef3ccd245447282ae5c0a9c30/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Finite.md",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Literature.md",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Literature.md",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/cross.txt",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/data/publicmap.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/evidence.json",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/cross.txt",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/oeis.json",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/evidence.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/positive.txt",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/oeis.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/receipt.json",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/positive.txt",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/search.txt",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/receipt.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/supplement.json",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/search.txt",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/formal/README.md",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/supplement.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/paper/Frontier.tex",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/formal/README.md",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/paper/Frontier.tex",
   "result": "Edition path"
  },
  {
@@ -1244,7 +1264,15 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/555tery/quandle-orbit-series/blob/862d518b88cbc6eaad431762b797532d8ace5d12/EXTERNAL_MENTIONS.md",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/555tery/quandle-orbit-series/blob/b5741cbf519bfdd39a075be5c543ffe9eed05ffa/lean/QuandleResearch/Proofs/Erdos142/Geometry.lean#L1754",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/555tery/quandle-orbit-series/commit/091d255a21a654eb91e83e3b72af43c7ea3cafca",
   "result": "200"
  },
  {
@@ -1264,6 +1292,14 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/Aargau/r5-f5-3-upper-bound/blob/cfe4f2fa250f9c355ac55451b7df5f0675b75b61/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/Bush-turkey-labs/erdos142-lean-certificate/blob/f544f26b30fc8478bd6f936a73ca6a9344491a72/README.md",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/Deldor14/open-math-agents/blob/901dc30a656092214809e79071587d9303dc5f4b/research/erdos142-geometry-dossiers/two-state-window/Displacement.md",
   "result": "200"
  },
@@ -1272,7 +1308,19 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/PalomarArchive/0thernes--erdos-142-ten-frontiers--69a653e0f850/blob/e7743b1411dc194a021fafdba294d45f6f43f677/README.md",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/48825081218",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/Pantoria/problem-um-ep-142-erd-s-problem-142-c2a5cdac/blob/19265ea02171593bef5fa6fe1d7ffa937278e957/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/Zamirk/density-threshold-lean/blob/3dc77e09d74bd546519416d63269efd980892eb8/README.md",
   "result": "200"
  },
  {
@@ -1280,7 +1328,35 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/alexanderlvdi/verified-results/blob/43d4da9349df48172f8e8ee591d86e3e241bc62e/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/chaplinkyle/erdos142-lean/blob/9a479135173f2a5ca7362db35bcd73635e5c2220/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/csz-2301/erdos142-proof/blob/6c4285c596514a7af14504992a4f222ebacb4f6c/erdos142.lean",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/dhrstrijker/erdos-142-d4-block/blob/ee2f77f47e4a74830e7e43e2b83f66dc86581ffa/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/dhrstrijker/roth-cone-tower-diamond/blob/3eafa7520bcba2c56e42603ef81edb311c1f1283/README.md",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/dhrstrijker/roth-cone-tower-diamond/blob/3eafa7520bcba2c56e42603ef81edb311c1f1283/paper/main.tex#L126-L154",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/dhrstrijker/roth-cone-tower-diamond/blob/3eafa7520bcba2c56e42603ef81edb311c1f1283/paper/main.tex#L136-L154",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/dhrstrijker/roth-cone-tower-diamond/blob/3eafa7520bcba2c56e42603ef81edb311c1f1283/paper/main.tex#L35-L39",
   "result": "200"
  },
  {
@@ -1292,11 +1368,19 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/failediea/erdos142-n117-search/blob/8ab8fe9cfd8dcef5219e9c571a6466f0e846ec41/README.md",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/google-deepmind/formal-conjectures/blob/26633558c2ae9571bcfbe754c0ec0f0d2f21cb22/FormalConjectures/ErdosProblems/142.lean",
   "result": "200"
  },
  {
   "url": "https://github.com/google-deepmind/formal-conjectures/blob/2f313cb05af25fe66b01b2e665291b4dd89dd345/FormalConjectures/ErdosProblems/142.lean",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/9bc65daced6ad17f08f3fada894af359ce75c38b/FormalConjectures/ErdosProblems/142.lean",
   "result": "200"
  },
  {
@@ -1308,6 +1392,18 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/jaredwilder/erdos-close-campaigns/blob/20d694d31953ed2c5de1174cf0efcdf5cae6700c/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/jaredwilder/erdos142-progression-free/blob/5f2849592d7bfaf0fc96eac73e9affabb319dca6/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/jmullings/ERDOS_142",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/lefttosolve2/open-math-agents/pull/14031",
   "result": "200"
  },
@@ -1316,7 +1412,23 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/lluiseriksson/erdos-142-ap-free-behrend-barriers/blob/a2dd06b9b2eb44a02b44f56695eedca5195cb76e/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/mangeshraut712/erdos142/blob/67f997e1dbe4513f34f4f9f7a5782de130f6d6ae/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/mucoucah/erdos142-lower-palomar/blob/0c197dc24d89d414b0843516820da2d273835ba8/Solution.lean",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/mvanhorn/beat-alphaevolve/blob/dbb6979f2f8b2b7424c89ee51ee9296e32f93aa3/c4c_behrend_optimal/BehrendOptimal.lean#L1824",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/oneor11/erdos-142/blob/52774d8fc02405727b96866b5fff803b56c6a546/introduction.md",
   "result": "200"
  },
  {
@@ -1356,7 +1468,19 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/pw/erdosproblemaday-verification/blob/ba9aa1b21145a4e5c78d0dfbe7ecb99dd4d51818/142/kawane-v4-depth-four-tower/README.md",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/teorth/erdosproblems/blob/aa28384f2d466afbbd8b615f5d867517958f97e2/data/problems.yaml#L2622-L2639",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/teorth/optimizationproblems/blob/b722cb9a4c2be0b59fc336291be9da67b2c5f676/constants/4c.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/teorth/optimizationproblems/blob/b722cb9a4c2be0b59fc336291be9da67b2c5f676/constants/4c.md#L13-L27",
   "result": "200"
  },
  {
@@ -1373,6 +1497,26 @@
  },
  {
   "url": "https://github.com/tianchi-yang/tianchi-yang.github.io/blob/ed337de7f734c1159af4c79864a0122cf1dc4fc6/papers/counting-sets-without-arithmetic-progressions.pdf",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/vibemathing/problem-erdosproblems-142/blob/4bce5b6703b5caf95559158e13eb2d9f9a0dd05c/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/vibemathing/problem-um-ep-142-erd-s-problem-142-c2a5cdac/blob/70b969443f046c9761649c83006795bf2a66810e/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/vynet-ai/erdos-142-lower-bound/blob/8bbf4e1b22b171cdcaff902c5b16a23ad574ac8e/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/wilsonwu-ai/sundai-erdos-3/blob/ca3cd75e1bc8a62226efdeae41de39de61571931/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://hexagonmath.org/2612.00512v1",
   "result": "200"
  },
  {
@@ -1557,6 +1701,10 @@
  },
  {
   "url": "https://zenodo.org/records/24851292",
+  "result": "200"
+ },
+ {
+  "url": "https://zenodo.org/records/25081227",
   "result": "200"
  },
  {

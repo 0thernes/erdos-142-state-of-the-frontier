@@ -27,7 +27,7 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/README.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/README.md"
     ]
   },
   {
@@ -58,8 +58,8 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/README.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Preview.png"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/README.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Preview.png"
     ]
   },
   {
@@ -90,9 +90,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/LICENSE",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/CITATION.cff",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/THIRD_PARTY_NOTICES.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/LICENSE",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/CITATION.cff",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/THIRD_PARTY_NOTICES.md"
     ]
   },
   {
@@ -123,9 +123,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/CHANGELOG.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/VERSION",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.github/workflows/verify.yml"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/CHANGELOG.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/VERSION",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.github/workflows/verify.yml"
     ]
   },
   {
@@ -156,8 +156,8 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/verify.py",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.github/workflows/verify.yml"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/verify.py",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.github/workflows/verify.yml"
     ]
   },
   {
@@ -188,9 +188,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.gitignore",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.gitattributes",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/CHANGELOG.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.gitignore",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.gitattributes",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/CHANGELOG.md"
     ]
   },
   {
@@ -221,9 +221,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/CONTRIBUTING.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/CODE_OF_CONDUCT.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/SUPPORT.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/CONTRIBUTING.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/CODE_OF_CONDUCT.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/SUPPORT.md"
     ]
   },
   {
@@ -254,9 +254,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/SECURITY.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.github/ISSUE_TEMPLATE/config.yml",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/labels.tsv"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/SECURITY.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.github/ISSUE_TEMPLATE/config.yml",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/labels.tsv"
     ]
   },
   {
@@ -287,22 +287,22 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/README.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.github/workflows/verify.yml"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/README.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.github/workflows/verify.yml"
     ]
   },
   {
     "id": "T10",
     "title": "Are structure and decisions documented?",
-    "status": "done",
+    "status": "partial",
     "kind": "Repository review",
-    "summary": "A20 docs/ folder [done] · A21 Architecture Decision Records [done] · A44 FAQ and glossary [done]",
-    "scope": "Project-specific instructions or metadata. See the linked file and the verification guide.",
+    "summary": "A20 docs/ folder [partial] · A21 Architecture Decision Records [done] · A44 FAQ and glossary [partial]",
+    "scope": "The architecture diagram and reader links are available. The file uses uppercase letters while the supplied path is lowercase. Project-specific instructions or metadata. See the linked file and the verification guide. See docs/faq.md for five linked questions. The glossary covers core terminology, with no automated test of every term in the README.",
     "checks": [
       {
         "id": "A20",
         "criterion": "docs/architecture.md exists, includes a diagram, and every docs link from the README resolves.",
-        "disposition": "done",
+        "disposition": "partial",
         "evidence": "docs/ARCHITECTURE.md"
       },
       {
@@ -314,14 +314,14 @@
       {
         "id": "A44",
         "criterion": "docs/faq.md exists with at least 5 real questions answered with links to evidence or docs, and every project-specific term used in the README is defined in docs/glossary.md.",
-        "disposition": "done",
-        "evidence": "docs/faq.md"
+        "disposition": "partial",
+        "evidence": "docs/glossary.md"
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/ARCHITECTURE.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/adr/README.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/faq.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/ARCHITECTURE.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/adr/README.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/glossary.md"
     ]
   },
   {
@@ -352,9 +352,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/SECURITY.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.env.example",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/privacy.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/SECURITY.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.env.example",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/privacy.md"
     ]
   },
   {
@@ -385,9 +385,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/requirements.txt",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/ROADMAP.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/CHANGELOG.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/requirements.txt",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/ROADMAP.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/CHANGELOG.md"
     ]
   },
   {
@@ -418,9 +418,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/tasks.py",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/AGENTS.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/examples/README.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/tasks.py",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/AGENTS.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/examples/README.md"
     ]
   },
   {
@@ -451,8 +451,8 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/operations.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.github/workflows/verify.yml"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/operations.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.github/workflows/verify.yml"
     ]
   },
   {
@@ -483,9 +483,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/operations.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/web/atlas.css",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Audit.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/operations.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/web/atlas.css",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Audit.md"
     ]
   },
   {
@@ -516,7 +516,7 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/REPLICATION.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/REPLICATION.md"
     ]
   },
   {
@@ -547,7 +547,7 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/CLAIMS.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/CLAIMS.md"
     ]
   },
   {
@@ -578,8 +578,8 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/tests/browser.py",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/tests/contracts.py"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/tests/browser.py",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/tests/contracts.py"
     ]
   },
   {
@@ -610,8 +610,8 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/supplement.json",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/tests/contracts.py"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/supplement.json",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/tests/contracts.py"
     ]
   },
   {
@@ -642,8 +642,8 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/tests/contracts.py",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/supplement.json"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/tests/contracts.py",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/supplement.json"
     ]
   },
   {
@@ -674,7 +674,7 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/tests/contracts.py"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/tests/contracts.py"
     ]
   },
   {
@@ -705,8 +705,8 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/LIMITATIONS.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.github/workflows/verify.yml"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/LIMITATIONS.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.github/workflows/verify.yml"
     ]
   },
   {
@@ -737,7 +737,7 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/LIMITATIONS.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/LIMITATIONS.md"
     ]
   },
   {
@@ -768,9 +768,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/formal/README.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/LIMITATIONS.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/PAPER_REVIEW.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/formal/README.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/LIMITATIONS.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/PAPER_REVIEW.md"
     ]
   },
   {
@@ -801,7 +801,7 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Audit.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Audit.md"
     ]
   },
   {
@@ -832,7 +832,7 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Audit.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Audit.md"
     ]
   },
   {
@@ -863,8 +863,8 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Audit.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/CLAIMS.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Audit.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/CLAIMS.md"
     ]
   },
   {
@@ -895,9 +895,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/SECURITY.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/threat-model.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/SHA256SUMS"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/SECURITY.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/threat-model.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/SHA256SUMS"
     ]
   },
   {
@@ -928,9 +928,9 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/.github/workflows/verify.yml",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/SHA256SUMS",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/data/replays.json"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/.github/workflows/verify.yml",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/SHA256SUMS",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/data/replays.json"
     ]
   },
   {
@@ -961,8 +961,8 @@
       }
     ],
     "sources": [
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/REPLICATION.md",
-      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/docs/PAPER_REVIEW.md"
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/REPLICATION.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/docs/PAPER_REVIEW.md"
     ]
   }
 ]

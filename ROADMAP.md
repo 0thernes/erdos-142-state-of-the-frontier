@@ -4,6 +4,7 @@ This is a dated research edition. [The 28-item dossier](Dossier.md) measures the
 
 ## Now
 
+- [Edition 1.3.0](docs/PATCH_AUDIT.md) separates public projects from results and repairs the affected comparison records.
 - [Edition 1.2.0](docs/RECHECK.md) updates competing claims, resolves citation and navigation defects, and adds a thirty-question review.
 - [Release integrity](https://github.com/0thernes/erdos-142-state-of-the-frontier/issues/1) closed after the 1.1.0 publication, attribution and clean-download tests.
 

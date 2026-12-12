@@ -1,6 +1,6 @@
 # Finite frontiers and what actually moved
 
-**Comparative audit · Edition 1.2.0 · 12 December 2026 · AI-assisted, unrefereed**
+**Comparative audit · Edition 1.3.0 · 12 December 2026 · AI-assisted, unrefereed**
 
 The strongest direct comparison in this audit is a problem on **125 points**. In three-dimensional affine space over the field with five elements, the project reports a maximum line-free set of **70**. The published interval was 70–73. A December preprint had lowered the ceiling to 72. The new upper argument would eliminate the remaining two possibilities. The numerical witness of size 70 was already known. A separate prime-length result addresses a published conjecture, and a separate family of bounded-step problems admits an unusually broad numerical comparison. These results have different definitions and require different proofs.
 

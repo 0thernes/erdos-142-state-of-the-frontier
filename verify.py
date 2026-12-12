@@ -41,8 +41,79 @@ def integrity():
     print("PASS manifest", len(rows))
 
 
-def browser_test():
+def check_sheet(sheet, records):
+    # The source defines all columns, including fields that first appear late.
+    fields = list(dict.fromkeys(key for row in records for key in row))
+    rows = sheet.iter_rows()
+    header = next(rows, ())
+    ok(
+        [cell.value for cell in header] == fields
+        and all(cell.data_type == "s" for cell in header),
+        (sheet.title, "column names, order or header types"),
+    )
+    for number, (record, row) in enumerate(zip(records, rows, strict=True), 2):
+        for field, cell in zip(fields, row, strict=True):
+            value = record.get(field)
+            if isinstance(value, (dict, list)):
+                value = json.dumps(value, ensure_ascii=False)
+            if value in ("", None):
+                # An empty string is written as an empty inline text cell.
+                value, kind = None, "inlineStr"
+            elif isinstance(value, bool):
+                kind = "b"
+            elif isinstance(value, (int, float)):
+                kind = "n"
+            elif isinstance(value, str):
+                kind = "s"
+            else:
+                raise ValueError((sheet.title, number, field, type(value)))
+            ok(
+                cell.data_type == kind and cell.value == value,
+                (
+                    sheet.title,
+                    number,
+                    field,
+                    "expected",
+                    kind,
+                    "found",
+                    cell.data_type,
+                    str(value)[:50],
+                    str(cell.value)[:50],
+                ),
+            )
+
+
+def check_workbook(data):
     from openpyxl import load_workbook
+
+    sheets = {k.capitalize(): records for k, records in data.items()}
+    with (out / "checklist.csv").open(encoding="utf-8-sig", newline="") as f:
+        sheets["Checklist"] = list(csv.DictReader(f))
+    for k in ("release-review", "citations"):
+        sheets[k.title()] = get(k)
+    ok(
+        len(sheets) == len(data) + 3
+        and len(sheets["Comparisons"]) == 22
+        and len(sheets["Tiers"]) == 30
+        and len(sheets["Checklist"]) == 90
+        and len(sheets["Release-Review"]) == 43,
+        "workbook source coverage",
+    )
+    wb = load_workbook(root / "Evidence.xlsx", read_only=True, data_only=False)
+    try:
+        ok(wb.sheetnames == ["Read first", *sheets], "sheet names or order")
+        ok(
+            wb.properties.title == "Erdős 142 · Evidence · " + VERSION,
+            "workbook edition",
+        )
+        for title, records in sheets.items():
+            check_sheet(wb[title], records)
+        print("PASS workbook", len(sheets), "record sheets, headers, types and values")
+    finally:
+        wb.close()
+
+
+def browser_test():
     from pypdf import PdfReader
 
     from build import load_records, make_browser, sync_playwright
@@ -223,49 +294,7 @@ def browser_test():
         ok(not errors, errors)
         ok(not net, net)
         print("PASS desktop and phone interactions, zero external requests")
-    wb = load_workbook(root / "Evidence.xlsx", read_only=True)
-    for k, records in data.items():
-        sheet = wb[k.capitalize()]
-        it = sheet.iter_rows()
-        keys = [x.value for x in next(it)]
-        for record, row in zip(records, it, strict=True):
-            for c, field in zip(row, keys, strict=True):
-                v = record.get(field)
-                if isinstance(v, (dict, list)):
-                    v = json.dumps(v, ensure_ascii=False)
-                if v == "":
-                    v = None
-                ok(
-                    c.data_type != "f" and c.value == v,
-                    (k, field, str(v)[:50], str(c.value)[:50]),
-                )
-    ok(
-        wb["Comparisons"].max_row == 23
-        and wb["Tiers"].max_row == 31
-        and wb["Checklist"].max_row == 91
-        and wb["Release-Review"].max_row == 44
-        and len(wb.sheetnames) == len(data) + 4,
-        "checklist and review",
-    )
-    for k in ("release-review", "citations", "checklist"):
-        records = (
-            get(k)
-            if k != "checklist"
-            else list(
-                csv.DictReader((out / "checklist.csv").open(encoding="utf-8-sig"))
-            )
-        )
-        it = wb[k.title()].iter_rows()
-        fields = [c.value for c in next(it)]
-        for r, row in zip(records, it, strict=True):
-            for key, c in zip(fields, row, strict=True):
-                ok(
-                    (c.value or "") == (r.get(key) or "") and c.data_type != "f",
-                    (k, key),
-                )
-
-    print("PASS workbook", len(wb.sheetnames), "sheets and full record parity")
-    wb.close()
+    check_workbook(data)
 
 
 def verify():
@@ -322,7 +351,7 @@ def verify():
         ("zenodo", 35),
     ]:
         ok(len(get(k)) == n, k)
-    ok(len(set((r["k"], r["D"]) for r in get("cutoffs"))) == 226, "cutoff uniqueness")
+    ok(len({(r["k"], r["D"]) for r in get("cutoffs")}) == 226, "cutoff uniqueness")
     for r in get("cutoffs"):
         w = r["word"]
         ok(Q(w.count("1"), len(w)) == Q(r["density"]), r["title"])
@@ -335,7 +364,7 @@ def verify():
             r["title"],
         )
     text = (root / "Report.html").read_text(encoding="utf8")
-    urls = set(unescape(s) for s in re.findall('href="(https:.+?)"', text))
+    urls = {unescape(s) for s in re.findall('href="(https:.+?)"', text)}
     checked = 0
     for url in urls:
         v = unquote(urlsplit(url).path).split("/")
@@ -380,6 +409,7 @@ def verify():
     for cmd in [
         ["edition.py"],
         ["review.py"],
+        ["research_index.py"],
         ["tests/contracts.py"],
         ["formal/replay.py", "--records"],
         ["examples/ratios.py"],

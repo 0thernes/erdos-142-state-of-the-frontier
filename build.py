@@ -24,6 +24,7 @@ def load_records():
         for k in (
             "roadmap",
             "comparisons",
+            "publicmap",
             "tiers",
             "studies",
             "cutoffs",
@@ -330,6 +331,11 @@ def documents(data):
                     "docs/FORMAL_LANDSCAPE",
                     "Proofs, platforms and AI",
                     "Formal targets, accepted artifacts and statement mismatches.",
+                ),
+                (
+                    "docs/PUBLIC_MAP",
+                    "Public repository index",
+                    "Thirty-one GitHub records, their contributions and their limits.",
                 ),
             ]
         )

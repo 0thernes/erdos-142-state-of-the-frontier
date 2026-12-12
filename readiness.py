@@ -69,12 +69,23 @@ record(
     ".gitattributes",
     "Seven hash-bound native verification kit sources retain mixed line endings to preserve run evidence. Byte-preserving checkout is intentional.",
 )
+record(
+    "A20",
+    "partial",
+    "docs/ARCHITECTURE.md",
+    "The architecture diagram and reader links are available. The file uses uppercase letters while the supplied path is lowercase.",
+)
+record(
+    "A44",
+    "partial",
+    "docs/glossary.md",
+    "See docs/faq.md for five linked questions. The glossary covers core terminology, with no automated test of every term in the README.",
+)
 for i, p in {
     "14": "CONTRIBUTING.md",
     "15": "CODE_OF_CONDUCT.md",
     "16": "SECURITY.md",
     "17": "SUPPORT.md",
-    "20": "docs/ARCHITECTURE.md",
     "21": "docs/adr/README.md",
     "22": "CITATION.cff",
     "29": "ROADMAP.md",
@@ -82,7 +93,6 @@ for i, p in {
     "32": "AGENTS.md",
     "33": ".env.example",
     "43": "examples/README.md",
-    "44": "docs/faq.md",
 }.items():
     record(
         "A" + i,

@@ -1,6 +1,6 @@
 # The wider 0thernes mathematics portfolio
 
-**Edition 1.2.0 · 12 December 2026**
+**Edition 1.3.0 · 12 December 2026**
 
 Public repositories of Alexander Stephen Donahue and collaborators. Comparisons, the new crosswalk and computational spot checks were prepared with AI assistance. The public repository sample predates publication of this review. The original catalogues, ledger extracts and reference positions are frozen. An archive verdict is the research team's assessment unless a separate check is described.
 

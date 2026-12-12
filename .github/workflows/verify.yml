@@ -78,6 +78,7 @@ jobs:
             Lab.html
             SHA256SUMS
             data/comparisons.json
+            data/publicmap.json
             data/tiers.json
             REVIEW.md
             formal/*.txt
