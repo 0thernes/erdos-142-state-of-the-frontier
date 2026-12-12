@@ -1,6 +1,6 @@
 # The state of Erdős 142
 
-**12 December 2026 · Comparative research audit · Edition 1.1.0**
+**12 December 2026 · Comparative research audit · Edition 1.2.0**
 
 Research program directed by [Alexander Stephen Donahue](https://orcid.org/0009-0006-8168-9648), Independent Researcher, Spokane, Washington, with the 0thernes collaboration. This comparative edition was prepared with OpenAI Codex. Source papers retain their own authorship and credit. It is an unrefereed assessment of existing work.
 
@@ -66,7 +66,7 @@ The project has a second, historical layer. The [Opus dossier](https://github.co
 
 # Where the interval bounds stand
 
-**Literature and attribution audit · Edition 1.1.0 · 12 December 2026**
+**Literature and attribution audit · Edition 1.2.0 · 12 December 2026**
 
 Erdős problem 142 · Alexander Stephen Donahue and the 0thernes research collection · AI-assisted comparative analysis
 
@@ -343,7 +343,7 @@ A candidate equivalent has to predict the size at every sufficiently large lengt
 
 # Finite frontiers and what actually moved
 
-**Comparative audit · Edition 1.1.0 · 12 December 2026 · AI-assisted, unrefereed**
+**Comparative audit · Edition 1.2.0 · 12 December 2026 · AI-assisted, unrefereed**
 
 The strongest direct comparison in this audit is a problem on **125 points**. In three-dimensional affine space over the field with five elements, the project reports a maximum line-free set of **70**. The published interval was 70–73. A December preprint had lowered the ceiling to 72. The new upper argument would eliminate the remaining two possibilities. The numerical witness of size 70 was already known. A separate prime-length result addresses a published conjecture, and a separate family of bounded-step problems admits an unusually broad numerical comparison. These results have different definitions and require different proofs.
 
@@ -355,7 +355,7 @@ An affine line in AG(3,5) consists of the five points a + td as t runs over the 
 |---|---:|---:|
 | Elsholtz, Führer, Füredi, Kovács, Pach, Simon and Velich, [published paper](https://link.springer.com/article/10.1007/s10998-024-00617-x) and [Figure 4](https://arxiv.org/pdf/2310.03382v2#page=15) | 70–73 | 52–55 |
 | Gemini Carbon directed by Justin Bronder, [7 December preprint](https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd) | 70–72 | 53–55 |
-| Donahue and Codex collaborators, [11 December paper and computation](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five) | 70 | 55 |
+| Donahue, with Codex assistance, [11 December paper and computation](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five) | 70 | 55 |
 
 **Where the advance lies.** A 71-point line-free set would yield a blocker of size 54. A smaller blocker could be enlarged to 54. Exclusion of this single size therefore proves the upper bound, with the previously published witness supplying equality. Relative to the two sources, the upper endpoint falls by three and two points respectively. Calling this a gain in the construction would misattribute the result. The project explicitly builds on the December preprint's line–plane counting idea. The [independent tracking page](https://aiproofwatch.com/problems/line-free-sets-in-three-dimensional-space-over-five-elements) still listed 72 in the search for this audit. A targeted search using both blocking and line-free terminology did not locate an external exact 70. Independent discovery, scholarly priority and peer review remain unverified.
 
@@ -442,7 +442,7 @@ For p ≥ 29 the argument uses p − 1 disjoint blocks of length p. A budget of 
 
 Write f(k,D,n) for the maximum number of ones in a length-n word avoiding an occupied k-term progression of step from 1 through D. The limit βₖ(D) of f(k,D,n)/n exists by subadditivity. Here D is held fixed before n goes to infinity. Every fixed D admits a positive periodic construction. For unrestricted steps, rₖ(n)/n tends to zero for fixed k. A larger bounded-step table is a measurable computational advance on a related problem.
 
-The comparison below uses the same eight columns in [Raff and Zeilberger's printed 2009 table, page 2](https://arxiv.org/pdf/0907.2831v2#page=2) and the [Atlas register](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/BOUND_ZOO.csv), reconciled with the individual lab results. The [authors' online supplement](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/szemeredi.html) includes a separate collection of periodic constructions. A construction alone supplies a lower bound. The comparison uses printed exact entries and makes no claim that everyone else's work stopped at that table.
+The comparison below uses the same eight columns in [Raff and Zeilberger’s 2009 preprint table, page 2, published in 2010](https://arxiv.org/pdf/0907.2831v2#page=2) and the [Atlas register](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/BOUND_ZOO.csv), reconciled with the individual lab results. The [authors' online supplement](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/szemeredi.html) includes a separate collection of periodic constructions. A construction alone supplies a lower bound. The comparison uses printed exact entries and makes no claim that everyone else's work stopped at that table.
 
 | k | Printed last D | Project last D | Added cells | Prefix pass | Additional upper checks |
 |---:|---:|---:|---:|---:|---:|
@@ -511,6 +511,8 @@ These period cutoffs come from the [three- and four-term search](https://github.
 
 The four OEIS numerical tables retrieved for this audit end at [r₃(211) = 43](https://oeis.org/A003002/b003002.txt), [r₄(142) = 58](https://oeis.org/A003003/b003003.txt), [r₅(115) = 67](https://oeis.org/A003004/b003004.txt) and [r₆(147) = 95](https://oeis.org/A003005/b003005.txt). These are tabulation endpoints. I found no certified extension past them in the pinned project sources for these lengths. The archived hashes support checking for later revisions.
 
+**Construction credit.** [Fausto A. C. Cariboni’s 2018 list](https://oeis.org/A003002/a003002.txt) already gives 43 sites on 209 positions. Any longer interval can contain this example. The later campaign supplies a particular witness and investigates an upper exclusion.
+
 **At 212 the gap is one point.** Mehmet Ergezer's [paper](https://arxiv.org/abs/2606.04016) and [later campaign archive](https://zenodo.org/records/21413746) support 43 ≤ r₃(212) ≤ 44. The later archive reports certificates for all 20 of the earlier difficult subproblems, yet also records 26 unresolved cases in another residual set and lacks a fully certified cover. Repeating only the original paper's two remaining hard cases would give a stale account. The [project witness replay](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/witness211) credits Ergezer. The fresh check tested 11,025 progressions of length three in the 211-site interval and all 12,341 triples of his 43 sites. The coordinates span 3 through 211, so translation also fits them into 209 sites. The upper bound 44 follows from the tabulated value at 211 by deleting one endpoint.
 
 **At 365 the exclusion is local.** The 64-site seed consists of 1 plus all six-digit ternary numbers using digits 0 and 1. The audit verified the seed and recomputed histogram totals from the [seven-deletion census](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/szekeres365-neighborhood). The archived search covered 704,494,193 deletion choices. Of these 560,940 left enough individually eligible outsiders for a complete 65-site candidate. All 4,893,284 combinations tested failed. Thus any solution can share at most 56 points with this seed. A fresh run of the project’s deletion program reproduced all 50 histogram bins. An independent check through four deletions reversed the search. For each outsider, list all seed pairs forming a triple with it. A deletion set permits that outsider exactly when it hits every listed pair. This recovered the distribution for 679,121 deletion sets and independently rejected all 136 complete candidates at those depths. The later [Attack 18 study](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/attack18/README.md) reports exclusion through twelve deletions, hence overlap at most 51. Budgets 11 and 12 rely on one C++ implementation. This audit did not repeat that search. Existence elsewhere remains open.
@@ -533,7 +535,7 @@ The finite-check directory contains the original receipt and a separate edition 
 
 # The wider 0thernes mathematics portfolio
 
-**Edition 1.1.0 · 12 December 2026**
+**Edition 1.2.0 · 12 December 2026**
 
 Public repositories of Alexander Stephen Donahue and collaborators. Comparisons, the new crosswalk and computational spot checks were prepared with AI assistance. The public repository sample predates publication of this review. The original catalogues, ledger extracts and reference positions are frozen. An archive verdict is the research team's assessment unless a separate check is described.
 
@@ -849,11 +851,11 @@ For the main problem the required evidence is an independently specified asympto
 | H22 | Implication order (50) | Keep only the corrected direction for a fixed diverging scale and matched coefficient conventions. Ratio one implies bounded factor, then leading coefficient, then power. |
 | H23 | Restriction on the little-o target (19, 42) | For k = 2 the maximum is one and 1 = o(N/log N). The k > 1 restriction is compatible with that variant. The substantive fixed-length formula question starts at three. |
 
-The [review of the literature](Literature.md) distinguishes authorship of an existing question from a project's formulation of a research target. Corrections to the historical text here leave the original supplied files intact. The numerical examples can be varied in the verification lab.
+The [review of the literature](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Literature.md) distinguishes authorship of an existing question from a project's formulation of a research target. Corrections to the historical text here leave the original supplied files intact. The numerical examples can be varied in the verification lab.
 
 # Dossier · 28 decisions against the original plan
 
-**Edition 1.1.0 · 12 December 2026.** The first seven items concern verification and dissemination. Items 8–28 are the 21 research targets in the December 8 plan. Status refers to the stated target. Each entry distinguishes the strongest located result from what would still have to be established. The thresholds are intentionally strict. A conjunction needs both parts. For alternatives, a single demonstrated branch can suffice. A preprint with a claimed proof receives a draft label if its central argument is still at manuscript level.
+**Edition 1.2.0 · 12 December 2026.** The first seven items concern verification and dissemination. Items 8–28 are the 21 research targets in the December 8 plan. Status refers to the stated target. Each entry distinguishes the strongest located result from what would still have to be established. The thresholds are intentionally strict. A conjunction needs both parts. For alternatives, a single demonstrated branch can suffice. A preprint with a claimed proof receives a draft label if its central argument is still at manuscript level.
 
 **How to read the decisions.** Met means the specified milestone has supporting evidence at the level described. Partial means the work established a component or reached a weaker scope. Conditional means a comparison depends on a transfer beyond the demonstrated checks. Draft identifies an affirmative argument in a paper. Refuted target records negative evidence against the proposed answer. Open means the central choice remains undecided. Unconfirmed denotes a missing external confirmation.
 
@@ -1293,3 +1295,136 @@ The rows below use only the three commits in the corpus index. Multiple triggers
 | dossier | [Complete dyadic blocks · 48973785493](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/48973785493) | success |
 | dossier | [CI — Lean 4.35.0, Zero-Unsafe Rust, Cross-Platform Parity & Provenance · 48973785521](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/48973785521) | success |
 | ten | [CI · 48939822565](https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/48939822565) | success |
+
+# Interval bounds and priority audit
+
+**12 December 2026 · Fixed k ≥ 3 · Integer intervals · Follow-up to the literature chapter**
+
+**Verdict.** The search found no stronger directly comparable calculation than the project’s proposed fixed-tower threshold, and no independent certification of the entire argument. The closest external estimate differs by just **0.00000008724** in a binary coefficient. The five-term gain of **1.77345%** compares two constructions in the same project. No worldwide ranking follows from either comparison.
+
+The [12 December registry snapshot, entry 142](https://github.com/teorth/erdosproblems/blob/aa28384f2d466afbbd8b615f5d867517958f97e2/data/problems.yaml#L2622-L2639) lists the problem as open. The entry’s status date is 31 August 2025. A snapshot taken today need not reflect a fresh assessment of every 2026 manuscript. The database also records a [formal question](https://github.com/google-deepmind/formal-conjectures/blob/26633558c2ae9571bcfbe754c0ec0f0d2f21cb22/FormalConjectures/ErdosProblems/142.lean). That template leaves the answer to be supplied.
+
+## Comparison rules
+
+Let rₖ(N) be the largest size of a subset of [1,N] containing no k-term arithmetic progression with positive difference. Write L = log₂ N and D = log₂(N/rₖ(N)). An eventual construction with density at least 2^(−(C+o(1)) L^β) gives an upper estimate on D. Its natural-log coefficient is C(ln 2)^(1−β). A smaller coefficient improves this lower bound at fixed β. The [4c definition and benchmark table](https://github.com/teorth/optimizationproblems/blob/b722cb9a4c2be0b59fc336291be9da67b2c5f676/constants/4c.md#L3-L27) use limsup D/√L for triples. They give zero as the only known lower bound on that optimum. The upper bounds on density below point in the opposite direction.
+
+## Upper bounds on density
+
+| Population | Source check | Decision |
+|---|---|---|
+| Three terms | [Kelley–Meka](https://arxiv.org/abs/2302.05537v6) and [Bloom–Sisask, Theorem 1](https://arxiv.org/pdf/2309.02353#page=1) give powers 1/12 and 1/9 in exp(−c(ln N)^β). [Raghavan v3, Theorem 1.4](https://arxiv.org/pdf/2603.27045v3#page=2) states exp(−c(ln N/ln ln N)^(1/6)). | Use Raghavan as a manuscript benchmark with the auxiliary-lemma warning below. Its sharper theorem statement governs the comparison. |
+| Four and longer | [Green–Tao](https://arxiv.org/abs/1705.01703v3) give O((ln N)^(−c)) for four terms. [Leng–Sah–Sawhney on five terms](https://doi.org/10.1017/S0305004124000264) appeared in 2024. Their [general paper](https://arxiv.org/abs/2402.17995v2) gives Oₖ(exp(−(ln ln N)^cₖ)) for fixed k ≥ 5. | Keep these baselines separate from the stronger 2026 manuscript claim. |
+| Every fixed k ≥ 3 | [OpenAI’s September paper](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf) states Cₖ exp(−cₖ(ln N)^εₖ) with positive constants. At the [5 December repository revision](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/README.md), the [Lean definition](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Combinatorics/Progressions/Model.lean#L31-L42) and [conclusions](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L26-L39) still have C exp(−c(ln ln N)^(1+η)). | The [selected comparison](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/159.md) concerns the reciprocal-sum consequence. The repository attributes the work to an unnamed internal model. The stronger quantitative claim remains a separate proof obligation. |
+
+**A second text for the sixth-root estimate.** Rushil Raghavan’s [UCLA dissertation, 27 May 2026](https://escholarship.org/uc/item/3f10x5g1) repeats the stronger exponent in [Theorem 3.1.4](https://escholarship.org/content/qt3f10x5g1/qt3f10x5g1.pdf#page=52). It also repeats the disputed convolution formulation in [Theorem 3.4.9](https://escholarship.org/content/qt3f10x5g1/qt3f10x5g1.pdf#page=74), corresponding to [v3, Theorem 4.9](https://arxiv.org/pdf/2603.27045v3#page=19). The source [Schoen–Sisask, Theorem 5.1](https://arxiv.org/pdf/1408.2568#page=12) controls differences in kT−kT. These versions share the same argument. The thesis therefore supplies no independent repair. The [project’s P9 proposal](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9/README.md) needs review of the downstream applications.
+
+**Two leads excluded.** The [Zenodo tombstone](https://zenodo.org/api/records/24643030) returned HTTP 410 with a retraction dated 2 December. The surviving [aiXiv index](https://aixiv.online/abs/2611.03316) for Berke Can Kıral’s proposed removal of the logarithmic loss cannot reinstate that bound. A [separate transverse-energy investigation](https://github.com/thatnealpatel/proofs/issues/62) explicitly leaves its needed estimate open. Its conditional reduction supplies no new unconditional upper exponent.
+
+## Construction benchmarks and who did what
+
+1. **Published catalogue versus active research.** The [12 December 4c snapshot](https://github.com/teorth/optimizationproblems/blob/b722cb9a4c2be0b59fc336291be9da67b2c5f676/constants/4c.md#L15-L21) ends with Kawane’s starred 2.5856858564, following [Elsholtz–Roth’s tower](https://arxiv.org/abs/2611.40206) and later refinements. Several public repositories contain smaller proposed thresholds. The catalogue alone would substantially exaggerate the project’s incremental advantage.
+2. **An additional verification record.** Danil Pokulevskii’s [11 December C-96 port](https://github.com/555tery/palomar-formalization/blob/8ec30758cead60a42d72e5df17a99152e5d128c9/README.md) identifies his AI-assisted 73/250 construction and links a [successful Palomar verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/48825081218). This checks the older threshold 2√log₂(250/73) ≈ 2.665303. The author distinguishes the prior run from the corrected submission and reports no independent human review. Its scope excludes the later two-state result.
+3. **A direct four-term comparator.** [Dylan Strijker’s manuscript](https://github.com/dhrstrijker/roth-cone-tower-diamond/blob/3eafa7520bcba2c56e42603ef81edb311c1f1283/paper/main.tex#L126-L154) gives the triple threshold 2.50735 in its formalized part. Its separate four-term construction uses a rate of 0.580036 to give 2.50725. The author explicitly reuses the same operator certificate for triples. Thus the earlier literature table can retain that triple comparison, and the four-term discussion should credit the direct route as well. The sharper argument combines a paper and exact computation. [Strijker’s disclosure](https://github.com/dhrstrijker/roth-cone-tower-diamond/blob/3eafa7520bcba2c56e42603ef81edb311c1f1283/paper/main.tex#L478-L480) credits AI assistance with exploration, checking, writing and Lean.
+4. **The closest shared construction.** [Deldor14’s geometry](https://github.com/Deldor14/open-math-agents/blob/901dc30a656092214809e79071587d9303dc5f4b/research/erdos142-geometry-dossiers/two-state-window/Displacement.md) underlies [Pokulevskii’s displacement and witness](https://github.com/555tery/quandle-orbit-series/tree/091d255a21a654eb91e83e3b72af43c7ea3cafca/behrend-constant-2505367). [Pokulevskii’s request](https://github.com/555tery/quandle-orbit-series/issues/78#issuecomment-7586043826) discloses substantial AI participation. [Deldor14’s authorized AI assistant](https://github.com/555tery/quandle-orbit-series/issues/78#issuecomment-7586641111) reports reducing the allowance from 20 to 18, giving rate 679229575/1170057365. Under B(λ) = √(8 log₂(1/λ)) this is about 2.50536716690. Use this comparison ahead of the original 0.58050963 rate.
+5. **The project’s narrower claim.** [Donahue and collaborators](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/README.md) use corrections to that witness to bound the supremum of the untrimmed volume roots at the fixed displacement between 0.58050965794 and 0.58050965873. The smaller rate gives B ≈ 2.50536707966. The larger rate limits further improvement within this model. The [Lean file](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/Certificate.lean) requires operator hypotheses. The [AI-assisted manuscript](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/Envelope.tex) supplies the continuous estimates, geometry and integer passage. Numerical replication shares those assumptions.
+
+## Five through sixteen terms
+
+[O’Bryant, Corollary 1](https://arxiv.org/pdf/0811.3057v3#page=2) gives s · 2^((s−1)/2) at β = 1/s, where s = ⌈log₂ k⌉, with a power of L in the prefactor. [Hunter, §5.2](https://arxiv.org/pdf/2401.16106v3#page=11) already describes a fractional improvement for general lengths. No explicit competing coefficient for each row was located there. Consequently the [project’s table](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/paper.tex) measures gains against a named formula. It does not establish first improvement or best possible constants.
+
+For k = 5 the [constant-weight manuscript](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/FiveTerms.tex) reduces the binary coefficient at β = 1/3 from 6(log₂(12/7))^(1/3) ≈ 5.51744584 to 6(log₂(5/3))^(1/3) ≈ 5.41959693. The comparison with O’Bryant’s 6 yields 9.67338%. Both percentages refer to the leading coefficient. The [acknowledgments](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/FiveTerms.tex#L377-L381) name Donahue’s use of Codex agents in the search, argument, formalization, checks and writing. Finite formal results leave the asymptotic optimization to the paper.
+
+**Search limits.** This pass revisited primary papers and repository revisions, searched the web and public GitHub issues and commits for Roth, Raghavan, Behrend 4c, two-state towers, the numerical thresholds, Rankin, Hunter and five-term improvements, and reread the public discussion through the 10 December allowance refinement. The live registry webpage remained inaccessible, so the status check used its repository. Search omissions, unindexed work and subsequent changes remain possible. This is a comparison of source statements and proof scope. It adds no mathematical result, fresh kernel replay or priority certification.
+
+# Finite extremal results against outside evidence
+
+**12 December 2026 · Source and statement audit** of the [short paper](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/paper/Frontier.tex) and [finite chapter](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Finite.md). This assessment checks attribution, scope and supporting records. No new theorem, native search or independent referee report is claimed here.
+
+**The strongest candidate advance is the upper bound of 70 in affine three-space over five elements.** The lower construction was public years earlier. The closest later external submission located gives 72. The project reports an exhaustive exclusion at 71. Acceptance of that computation would close the remaining two-point interval. The narrower bounded-step comparison also holds against its stated baseline. For ordinary intervals the endpoint records below belong to earlier contributors.
+
+## What changed in affine space?
+
+A line here contains all five points of a nonconstant affine progression. Its complement condition requires a blocker to meet every line. The translation between maximum and minimum uses the same 125 points throughout.
+
+| Dated record | Line-free maximum | Minimum blocker | Verification boundary |
+|---|---:|---:|---|
+| Elsholtz, Führer, Füredi, Kovács, Pach, Simon and Velich, [Theorem 1.5](https://link.springer.com/article/10.1007/s10998-024-00617-x), 4 January 2025 | 70–73 | 52–55 | [Figure 4](https://arxiv.org/pdf/2310.03382v2#page=15) supplies the example. The authors exclude 74. |
+| Gemini Carbon directed by Justin Bronder, [ProofXiv submission](https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd), 7 December 2026 | 70–72 | 53–55 | The manuscript reports a parity argument and weighted line–plane incidences excluding 73. The platform showed C1, accepted for checks, at inspection. |
+| Alexander Stephen Donahue, [project manuscript](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/paper.tex), 11 December 2026 | 70 claimed | 55 claimed | Different weights and two computational searches exclude a 54-point blocker, conditional on complete coverage and correct execution. |
+
+**Citation details.** The [companion repository](https://github.com/Aargau/r5-f5-3-upper-bound) dates *An Elementary Proof of r₅(𝔽₅³) ≤ 72* to 6 December. The 7 December date refers to submission. The later manuscript is *The maximum size of a line-free set in affine three-space over five elements*. It lists Donahue as author and explicitly credits assistance by OpenAI Codex agents with the reduction, implementation, formal checks and writing.
+
+**What could change the conclusion?** The [formal record](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/formal/README.md) covers a lower witness, a coordinate transformation and arithmetic implications. The [two](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/search.txt) [searches](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/cross.txt) have different counts and overlapping coverage. Both rely on the same geometric reduction. Orbit counts test the sizes of the lists. They cannot establish by themselves that every equivalence class was represented. The [positive control](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/positive.txt) prints the same completion twice. Its two surviving leaves describe one example. A missed class would undermine the exclusion. A valid set of 71 would refute it. An earlier proof of 70 would change the credit assessment.
+
+**Other groups are pursuing different targets.** [Kovács](https://arxiv.org/abs/2605.23437v2) improves a construction as the prime varies. A [November submission by the operator bay](https://proofxiv.org/papers/a227998f-c32d-4ead-b321-9aadc1762dd1) reported examples of 227 and 1,010 points for primes 7 and 11. Its machine checks and the platform’s negative review of that version are separate outcomes. A [December submission by Gemini operated by go6602](https://proofxiv.org/papers/73f03902-2c09-4925-9572-57ea8d6b67bf) reports 228, 1,020 and 1,752 points for primes 7, 11 and 13, with platform verification dated 10 December. These supply lower bounds in larger spaces. None excludes a 71-point example at prime 5.
+
+## Ordinary intervals and the attribution of 43 points
+
+On 12 December all four live OEIS numerical files matched the SHA-256 values in the [stored extract](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/oeis.json). A separate read of the linked construction files checked each final listed support by scanning every positive step and admissible start. Each had its stated size and zero forbidden progressions. These checks verify the lower examples. The upper endpoints below are tabulated values.
+
+| Progression length | Last numerical entry | Last explicit set in the separate construction file |
+|---:|---|---|
+| 3 | [43 at 211](https://oeis.org/A003002/b003002.txt) | [43 at 209](https://oeis.org/A003002/a003002.txt), also usable at 211 and 212 |
+| 4 | [58 at 142](https://oeis.org/A003003/b003003.txt) | [58 at 142](https://oeis.org/A003003/a003003_1.txt) |
+| 5 | [67 at 115](https://oeis.org/A003004/b003004.txt) | [67 at 115](https://oeis.org/A003004/a003004.txt) |
+| 6 | [95 at 147](https://oeis.org/A003005/b003005.txt) | [95 at 147](https://oeis.org/A003005/a003005.txt) |
+
+The files credit these final examples to **Fausto A. C. Cariboni in 2018**. For the longer progressions they also credit earlier ranges to Wagstaff and [Shao, Deng, Liang and Xu](https://www.sciencedirect.com/science/article/pii/S0022000011001024). Subtracting two from every coordinate in the [retained Ergezer example](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/evidence.json) puts it in the same 209-site interval as Cariboni’s. They share 42 points. Cariboni has 142 where Ergezer has 154. Credit the earlier lower bound and the later specific example separately.
+
+**At 212 the evidence still supports 43–44.** [Ergezer’s paper](https://arxiv.org/abs/2606.04016) describes a difficult residual search. The [later campaign archive](https://zenodo.org/records/21413746) reports proof chains for 20 audited cases. A different collection has 6,045 solver closures without proof logs out of 6,071, with 26 unknown. The archive explicitly disclaims a complete proof. Closing all 26 alone would still leave a verification obligation for the other cases. At 365, the [neighborhood exclusions](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/attack18/README.md) concern overlap with a designated seed. The full interval problem permits unrelated sets.
+
+## Bounded steps and the denominator of the comparison
+
+[Raff and Zeilberger, pages 1–2](https://arxiv.org/pdf/0907.2831v2#page=2) fix the maximum step D before taking the interval length to infinity. Their α is the chapter’s β. The table is in the **2009 preprint**, published in **2010** according to the [authors’ page](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/szemeredi.html). That page also describes an August 2024 supplement of repeating words for three terms through D = 13, skipping 12. Such words give lower constructions.
+
+For k from 3 through 10, the respective last printed cutoffs are 17, 8, 5, 5, 5, 4, 4 and 4. In particular, the six-term entry at D = 5 is 22/30. The [original receipt](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/receipt.json) and [supplement](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/supplement.json) together document 226 pairs against 52 printed pairs, an increase of 174. The figure 4.35 compares table sizes. The 226 cells share 59 constant ranges, so this multiplier measures neither distinct discoveries nor progress toward an asymptotic for unrestricted intervals.
+
+**Search limits.** The public search used line-free and blocking-set formulations, affine and field notation, the competing authors and platform records, arithmetic-progression sequence numbers, the 212-site campaign, bounded differences and repeating words. It located no outside exact 70 or complete 212-site closure. The [public problem listing](https://proofxiv.org/problems/large-line-free-sets-in-f-p-3-for-small-primes-p) and [independent tracker](https://aiproofwatch.com/problems/line-free-sets-in-three-dimensional-space-over-five-elements) are discovery aids. Their inclusion criteria and update timing differ. Unindexed work, unpublished manuscripts and future revisions could alter the comparison. Worldwide priority remains unverified.
+
+# What the public Lean and AI records establish for Erdős #142
+
+**Public evidence review · 12 December 2026**
+
+**The main problem remains open in the records reviewed.** The most instructive apparent solution passed a Lean check. Its author disclosed that it enumerated the original search space. The platform then separated formal acceptance from mathematical resolution. A second finding goes in the other direction. Two files from the 0thernes Ten Frontiers project still match their registered digests even though the project has since changed its Lean version.
+
+## What would settle the question?
+
+[Erdős in 1980, pp. 91–92](https://www.renyi.hu/~p_erdos/1980-03.pdf#page=3) used the smallest cardinality forcing a progression. That threshold is one above the largest progression-free cardinality used here. [His 1981 account, §II.1](https://www.renyi.hu/~p_erdos/1981-16.pdf#page=4) asks first about triples and then about general length. For fixed k ≥ 3 the modern target is an independently informative function fₖ(N) with rₖ(N)/fₖ(N) tending to one. The set consists of N consecutive integers and the progression has positive step. A constant-factor estimate, a vanishing density or a finite maximum answers a different question.
+
+[Google DeepMind’s Formal Conjectures file at 2f313cb](https://github.com/google-deepmind/formal-conjectures/blob/2f313cb05af25fe66b01b2e665291b4dd89dd345/FormalConjectures/ErdosProblems/142.lean) contains four challenges. The general equivalent, the equivalent for triples and the order-of-magnitude variant all have blank answers. The fourth target, `variants.lower`, specifies the upper estimate rₖ(N) = o(N/log N) for k > 1. All four proof bodies contain placeholders. The main Lean declaration quantifies over every natural k, broader than the nontrivial range above. The [12 September correction](https://github.com/google-deepmind/formal-conjectures/commit/7f64240c3d8ba56697f5f4f0f73b411982e0ac55) explains why older descriptions using Θ for the main question can mislead.
+
+## How an accepted proof left the question open
+
+On 28 November, [richardsondx’s submission](https://github.com/lefttosolve2/open-math-agents/pull/14031) used a logarithm of a weighted sum over all progression-free subsets. The contributor disclosed that taking the floor recovers the exact maximum. [Left to Solve’s review](https://lefttosolve.com/p/Erdos142.erdos_142) records a successful Lean check and classifies the formal target as mis-stated. It credits the contributor and lists Codex, OpenAI and Google model assistance. The submission provides an exhaustive encoding. It gives no independent prediction of growth.
+
+Three records show the danger of copying a site’s status label. [Prove2Me’s September listing by Zexuan Liu](https://prove2.me/theorems/69f669e4-4854-4e52-b36a-667049c5b82b) displays the little-o target with a proof placeholder. [Left to Solve’s variant page](https://lefttosolve.com/p/Erdos142.erdos_142.variants.lower) now treats it as an existing result awaiting formalization on that platform. The [separate three-term question](https://lefttosolve.com/p/Erdos142.erdos_142.variants.three) still seeks a relative equivalent. These labels concern different dates, declarations and acceptance procedures.
+
+## Compare like with like
+
+| Contributor or library | Evidence inspected | Scope |
+|---|---|---|
+| Mathlib contributors | [Roth number definition](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/AP/Three/Defs.html), [Roth’s theorem](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/Corner/Roth.html) and [Behrend’s bound](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/AP/Three/Behrend.html) | The interval starts at zero. For triples the library proves density tending to zero and a lower bound N exp(−4√ln N). The 4 is an explicit library constant, unsuitable as today’s best construction benchmark. |
+| Gabriel Dahia | [Palomar record for density Hales–Jewett and Szemerédi](https://data.palomar-registry.org/entries/PALOMAR-2026-09-06-000005-v1.json) and [random differences](https://data.palomar-registry.org/entries/PALOMAR-2026-10-22-000029-v1.json) | The first formalization gives eventual progression containment for every fixed positive density and k ≥ 3, using the proof of Dodos, Kanellopoulos and Tyros. The second restricts allowed differences randomly. Neither supplies the requested equivalent. |
+| OpenAI | [Manuscript, Theorem 1.1](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf), [Lean model](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Combinatorics/Progressions/Model.lean#L31-L42), [conclusions](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L26-L39) and [comparator scope](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/159.md) | The manuscript’s exponential saving uses a positive power of ln N. The library theorem uses a power greater than one of ln ln N. The selected comparator checks the divergent reciprocal-sum consequence. A citation to the comparator alone establishes neither displayed rate. |
+| 555tery | [Cairn Commons C-58](https://cairn-commons.com/claims/C-58), [later Lean target](https://github.com/555tery/quandle-orbit-series/blob/b5741cbf519bfdd39a075be5c543ffe9eed05ffa/lean/QuandleResearch/Proofs/Erdos142/Geometry.lean#L1754) and [Optimization Problems 4c](https://teorth.github.io/optimizationproblems/constants/4c.html) | The earlier 73/250 construction gives an eventual lower bound for triples. Cairn’s live page attributes verification to review and retains a failed machine run set aside for a toolchain mismatch. These are different forms of evidence for the same contribution. The 4c label concerns triples. |
+
+## A finite result missing from a search confined to interval tables
+
+[Igor Silva’s 5 December preprint](https://hexagonmath.org/pdf/2612.00512v1#page=1), also [indexed by aiXiv](https://aixiv.online/abs/2612.02282), reports a maximum of **31** for four-term progression avoidance modulo 101, with 16 affine classes. The [reproduction section](https://hexagonmath.org/pdf/2612.00512v1#page=6) credits the Left to Solve marathon and OpenAI Codex assistance. Lean covers representative checks and an implication from a complete register. A C++ checker handled the full register. The paper explicitly leaves full kernel replay open.
+
+One representative fits inside [0,75]. The [OEIS interval sequence](https://oeis.org/A003003) lists **35** at N = 76 in its [data table](https://oeis.org/A003003/b003003.txt). The four-point difference reflects the choice of comparison. The 31-point construction attains the claimed modular optimum and falls short of the listed interval value. Count the preprint and its index entry once.
+
+## How far the 0thernes registration travels
+
+At Palomar revision 2558, the exact-repository queries for [Ten Frontiers](https://data.palomar-registry.org/api/v1/results?repo=0thernes/erdos-142-ten-frontiers), [Atlas](https://data.palomar-registry.org/api/v1/results?repo=0thernes/erdos-142-atlas) and [Dossier](https://data.palomar-registry.org/api/v1/results?repo=0thernes/erdos-142-frontier-dossier) returned one, zero and zero entries respectively. These are dated search observations. [Palomar’s documentation](https://palomar-registry.org/about) separates mechanical proof checks from automated editorial assessment.
+
+[PALOMAR-2026-12-07-000031 v1](https://data.palomar-registry.org/entries/PALOMAR-2026-12-07-000031-v1.json) credits Alexander Stephen Donahue with formalizing six statements drawn from work by Sabatini, Csajbók and Nagy, Karingula and Lovett, and Elsholtz and Roth. It records Lean 4.35.0 at e7743b1, with con-ron and nanoda named in the verification record. The [later toolchain](https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/lean-toolchain) is Lean 4.36.0.
+
+For both later files below, restoring LF line endings reproduced the recorded Git blob IDs. Their SHA-256 values match the registry’s challenge and solution digests in full.
+
+| Later file at 3052834 | Bytes | SHA-256 prefix |
+|---|---:|---|
+| [PalomarChallenge.lean](https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/PalomarChallenge.lean) | 9,726 | `27752537b1a59076` |
+| [PalomarSolution.lean](https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/PalomarSolution.lean) | 19,980 | `75927481eff2e9aa` |
+
+That comparison establishes continuity of these two files. The registration applies to the earlier project revision and excludes the later capacity study. No new Lean builds or source searches over mathematical objects were run for this note. This was a targeted public-source review, without a claim to exhaustive coverage or priority.

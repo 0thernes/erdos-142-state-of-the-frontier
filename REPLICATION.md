@@ -4,23 +4,27 @@ The edition has three levels of verification. Each answers a different question.
 
 For a clean, dependency-free portable run, use `python -B tasks.py setup` to check the interpreter and `python -B tasks.py reproduce` for the same checks as the test recipe. Rendering dependencies and long computations are separate.
 
-## What changed for 1.1.0
+## Checking the 1.2.0 audit
+
+Run `python -B review.py` to compare the three-control groups against the original review rows and the per-repository inventory. The 22 field comparisons and 30 groups are embedded in both the atlas and workbook. `python -B tests/browser.py` tests their interface as well as the lab. See [the operational audit](docs/RECHECK.md) for optional accessibility checks and remaining limits.
+
+## Evidence inherited from 1.1.0
 
 The [seven-page paper](WhitePaper.pdf) has an [editable TeX project](paper/README.md). The [lab](Lab.html) adds six interactive investigations and 12 questions. For desktop and mobile browser tests including the period-27 regression, the D = 12 boundary, answer key and both export buttons use `python -B tests/browser.py`. Use [the dossier](Dossier.md) for hypotheses and [corrections](Corrections.md) for the historical record.
 
 The new upper-bound supplement verifies 46 cells against checkpoints and one by a separate state search. See [the exact commands and resource requirements](finite-check/README.md) before starting the long native run. Use [the portfolio instructions](portfolio-check/README.md) to reconstruct 202 pinned inputs. To repeat the three formal checks, run `python -B formal/replay.py` with Lean 4.35.0. These checks are separate from the 21 earlier transcripts.
 
-After installing the renderer dependencies, use `python -B tasks.py build` in a disposable copy with the original manifest set aside. This includes a Tectonic build of the short paper. For a cached TeX bundle use `python -B paper/build.py --cached`. For a publication update, build documents first, then run `python -B citations.py --all --write` on a trusted network to refresh the HTTP observations, inspect exceptions and rebuild the workbook. Historical snapshots should keep their original observations.
+After installing the renderer dependencies, use `python -B tasks.py build` in a disposable copy without replacing the original release. This includes a Tectonic build of the short paper. For a cached TeX bundle use `python -B paper/build.py --cached`. For a publication update, build documents first, then run `python -B citations.py --all --write` on a trusted network to refresh the HTTP observations, inspect exceptions and rebuild the workbook. Historical snapshots should keep their original observations.
 
 ## 1 · Check the distributed edition
 
-Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.1.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-v1.1.0.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-v1.1.0.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
+Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.2.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-v1.2.0.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-v1.2.0.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
 
 ```sh
 python -B verify.py
 ```
 
-This uses only the standard library. It checks all entries in SHA256SUMS when present, the two registers against original bytes, the ID and decision counts, all 226 periodic witnesses, 21 receipt hashes and exit codes, the finite evidence kit, the 25- and 29-cycle constructions and other portfolio examples. It checks stored proof references and catalogue relationships. The reference links in the report are compared with [the frozen citation inventory](data/citations.json). Of 329 distinct destinations, 154 paths were checked against the three public revisions, 173 returned HTTP 200, and two intentionally point to the withdrawn record and its API response (HTTP 410). These are observations, with no assurance about future availability, peer review or the correctness of a source.
+This uses only the standard library. It checks the mandatory SHA256SUMS file and every listed entry, the two registers against original bytes, the ID and decision counts, all 226 periodic witnesses, 21 receipt hashes and exit codes, the finite evidence kit, the 25- and 29-cycle constructions and other portfolio examples. It checks stored proof references and catalogue relationships. The reference links in the report are compared with [the frozen citation inventory](data/citations.json). Of 394 distinct destinations, 11 point to files in the tagged edition, 159 paths were checked against the three public revisions, 220 returned HTTP 200, one returned 202 and one returned 403. Two intentionally point to a withdrawn record and its API response (HTTP 410). The 202 and 403 responses do not establish retrieval of the cited document. These are observations, with no assurance about future availability, peer review or the correctness of a source.
 
 In a Git checkout, run `python -B release.py --check` too. This verifies that the manifest covers exactly the tracked files except itself and checks for unstaged changes. A fresh ZIP has no Git metadata, so the default verifier is the portable option. GitHub Actions runs both tests on Linux and Windows. A green check covers this level only.
 
@@ -36,15 +40,15 @@ python -B verify.py --full
 
 Skip the browser download when setting the environment variable `CHROME` to an existing compatible executable. The builder also looks for standard Windows installations of Chrome and Edge. The full test compares the embedded atlas payload to the underlying data, exercises filtering, paging, expansion, comparison, geometry, each cutoff length, the 58/89 example and the no-results path. At widths 1440 and 390 it checks overflow and records page errors and remote requests. It extracts both PDF texts, checks all 28 decision headings and external link coverage, then compares workbook records cell by cell, including data types and the no-formula condition on record sheets. It compares the 90 controls, the 43 publication checks and the URL observations, then tests the short PDF and lab. Manual review is still needed for typography, mathematical meaning and assistive technology.
 
-To regenerate the outputs, **work in a disposable copy**. Keep the original release intact. Rename SHA256SUMS in the copy to SHA256SUMS.original so the verifier will test regenerated content independently of the release hashes. Rebuild with the same dependencies and browser.
+To regenerate the outputs, **work in a disposable copy**. Keep the original release intact. Leave the distributed manifest intact. The rendered-output check below compares regenerated content separately and never claims a digest match. Rebuild with the same dependencies and browser.
 
 ```sh
 python -B prepare.py
 python -B build.py
-python -B verify.py --full
+python -B tests/rendered.py
 ```
 
-The inputs are the seven review chapters, [roadmap.txt](roadmap.txt), [atlas template](atlas-template.html), CSS, source and catalogue extracts, finite kit and saved receipts. The preparation step derives the dossier, replay index and expanded cutoffs. The builder emits the combined report and renders the atlas, preview, PDFs, HTML and workbook. Font availability, PDF metadata, ZIP metadata, line endings and browser versions can alter bytes or pagination. For verification of the distributed bytes, use the original package. Never regenerate a manifest to make an unexpected mismatch disappear.
+The inputs are the ten review chapters, [roadmap.txt](roadmap.txt), [atlas template](atlas-template.html), CSS, source and catalogue extracts, finite kit and saved receipts. The preparation step derives the dossier, replay index and expanded cutoffs. The builder emits the combined report and renders the atlas, preview, PDFs, HTML and workbook. Font availability, PDF metadata, ZIP metadata, line endings and browser versions can alter bytes or pagination. For verification of the distributed bytes, use the original package. Never regenerate a manifest to make an unexpected mismatch disappear.
 
 ## 3 · Recompute from the research sources
 

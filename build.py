@@ -23,6 +23,8 @@ def load_records():
         k: get(k)
         for k in (
             "roadmap",
+            "comparisons",
+            "tiers",
             "studies",
             "cutoffs",
             "bounds",
@@ -60,7 +62,11 @@ def atlas(data):
         .replace("&", "\\u0026")
     )
     web = root / "web"
-    css = (web / "atlas.css").read_text(encoding="utf8")
+    css = (
+        (web / "bootstrap-flex.css").read_text(encoding="utf8")
+        + "\n"
+        + (web / "atlas.css").read_text(encoding="utf8")
+    )
     lab = json.dumps(
         dict(
             words=[c["word"] for c in data["cutoffs"] if c["k"] == 3],
@@ -305,19 +311,57 @@ def documents(data):
     css = (root / "report.css").read_text(encoding="utf8")
     for standalone in [False, True]:
         title = "Dossier" if standalone else "Report"
-        chapters_here = chapters[-1:] if standalone else chapters
+        chapters_here = (
+            chapters[-1:]
+            if standalone
+            else chapters
+            + [
+                (
+                    "docs/INTERVAL_AUDIT",
+                    "Who leads on intervals?",
+                    "External bounds, credit and recent construction claims.",
+                ),
+                (
+                    "docs/FINITE_AUDIT",
+                    "Finite records and priority",
+                    "Dates, source attribution and what each example establishes.",
+                ),
+                (
+                    "docs/FORMAL_LANDSCAPE",
+                    "Proofs, platforms and AI",
+                    "Formal targets, accepted artifacts and statement mismatches.",
+                ),
+            ]
+        )
         parts = []
         raw = []
         toc = ""
         for i, (name, headline, blurb) in enumerate(chapters_here, 1):
             source = (root / (name + ".md")).read_text(encoding="utf8").strip()
+
+            # Source chapters live in two directories. A PDF produced from file://
+            # would freeze the publisher's machine path into every relative link.
+            def public_reference(match):
+                target = ((root / name).parent / match[1]).resolve()
+                if not target.is_file() or not target.is_relative_to(root):
+                    raise ValueError((name, match[1]))
+                path = target.relative_to(root).as_posix()
+                return (
+                    "](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v"
+                    + VERSION
+                    + "/"
+                    + path
+                    + ")"
+                )
+
+            source = re.sub(r"\]\(((?!https?:|#)[^()\s]+)\)", public_reference, source)
             raw.append(source)
             toc += f'<a href="#ch{i}"><b>{i:02}</b>{headline}<span>{blurb}</span></a>'
 
             def render(md):
                 return markdown.markdown(
                     md, extensions=["tables", "sane_lists", "fenced_code"]
-                )
+                ).replace("<table>", '<table tabindex="0">')
 
             if name == "Dossier":
                 intro, rest = source.split("## 01 ·", 1)
@@ -345,7 +389,7 @@ def documents(data):
                     plot(data) + "<h3>What the independent checker found",
                 )
             parts.append(
-                f'<section class="chapter" id="ch{i}"><div class="kicker">ERDŐS 142 &nbsp; / &nbsp; {i:02} &nbsp; / &nbsp; {name.replace("-", " ")}</div>{content}</section>'
+                f'<section class="chapter" id="ch{i}"><div class="kicker">ERDŐS 142 &nbsp; / &nbsp; {i:02} &nbsp; / &nbsp; {name.split("/")[-1].replace("-", " ").replace("_", " ")}</div>{content}</section>'
             )
         if not standalone:
             write("Report.md", "\n\n".join(raw))
@@ -422,6 +466,9 @@ def pdfs():
 
 
 if __name__ == "__main__":
+    from review import write as rebuild_tiers
+
+    rebuild_tiers()
     data = load_records()
     if "docs" not in sys.argv:
         book(data)

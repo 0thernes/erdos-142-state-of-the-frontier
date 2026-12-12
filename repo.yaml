@@ -77,7 +77,7 @@
     "A10": {
       "status": "done",
       "evidence": ".github/workflows/verify.yml",
-      "note": "Public main run 48981922137 passed on Windows and Ubuntu, with deployment. The live reader matched the source and passed the browser checks."
+      "note": "The previous release passed Windows, Ubuntu and deployment checks. See the current release record for results at the final revision."
     },
     "A11": {
       "status": "partial",
@@ -152,7 +152,7 @@
     "A25": {
       "status": "done",
       "evidence": ".github/workflows/verify.yml",
-      "note": "Public main run 48981922137 passed on Windows and Ubuntu, with deployment. The live reader matched the source and passed the browser checks."
+      "note": "The previous release passed Windows, Ubuntu and deployment checks. See the current release record for results at the final revision."
     },
     "A26": {
       "status": "partial",
@@ -162,7 +162,7 @@
     "A27": {
       "status": "done",
       "evidence": ".github/workflows/verify.yml",
-      "note": "Public main run 48981922137 passed on Windows and Ubuntu, with deployment. The live reader matched the source and passed the browser checks."
+      "note": "The previous release passed Windows, Ubuntu and deployment checks. See the current release record for results at the final revision."
     },
     "A28": {
       "status": "n/a",
@@ -217,7 +217,7 @@
     "A38": {
       "status": "partial",
       "evidence": "web/atlas.css",
-      "note": "Keyboard controls, reduced motion, text alternatives and viewport checks. No outside accessibility assessment."
+      "note": "Keyboard and viewport checks plus axe-core scans of default views. Translated and assistive technology coverage remains open."
     },
     "A39": {
       "status": "partial",

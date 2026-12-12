@@ -4,6 +4,16 @@
 
 Independent review of the finite reduction and the five-term comparison is tracked in the [roadmap](ROADMAP.md).
 
+## 1.2.0 · 12 December 2026
+
+[Changes from 1.1.0](https://github.com/0thernes/erdos-142-state-of-the-frontier/compare/v1.1.0...v1.2.0) · [Audit log](docs/RECHECK.md)
+
+- Added three external comparison chapters to the 64-page report. The interactive field guide adds 22 records across five areas, with direct evidence links. The atlas now has 24 collections. The workbook has 28 sheets.
+- Corrected two short-paper references and credited the 2018 lower example in the interval comparison. Recorded what a checked soft maximum actually settles and distinguished the different OpenAI claims.
+- Added [30 review groups](REVIEW.md) covering the original 90 controls. Added a responsive collection menu, local Bootstrap flex utilities, accessible witness descriptions and exact cutoff and issue lookup.
+- Fixed misleading missing-ID matches, stale filters, exported citation paths and the missing-manifest path. The new `tests/rendered.py` checks regenerated outputs separately. Use the original verifier on a complete release. Retained the frozen computation kits, underlying scientific records and original 28 research decisions.
+- **Upgrade.** Extract the new ZIP separately. Downstream consumers that enumerate workbook tabs or collection names should allow Comparisons and Tiers. Earlier named records remain available.
+
 ## 1.1.0 · 12 December 2026
 
 [Compare with 1.0.0](https://github.com/0thernes/erdos-142-state-of-the-frontier/compare/v1.0.0...v1.1.0) · [Full file inventory](data/edition-audit.csv)

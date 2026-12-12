@@ -4,7 +4,8 @@ This is a dated research edition. [The 28-item dossier](Dossier.md) measures the
 
 ## Now
 
-- [Release integrity](https://github.com/0thernes/erdos-142-state-of-the-frontier/issues/1) covers the 1.1.0 publication, attribution and clean-download tests.
+- [Edition 1.2.0](docs/RECHECK.md) updates competing claims, resolves citation and navigation defects, and adds a thirty-question review.
+- [Release integrity](https://github.com/0thernes/erdos-142-state-of-the-frontier/issues/1) closed after the 1.1.0 publication, attribution and clean-download tests.
 
 ## Next
 

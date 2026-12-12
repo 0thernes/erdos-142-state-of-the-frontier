@@ -136,7 +136,7 @@ record(
     "A38",
     "partial",
     "web/atlas.css",
-    "Keyboard controls, reduced motion, text alternatives and viewport checks. No outside accessibility assessment.",
+    "Keyboard and viewport checks plus axe-core scans of default views. Translated and assistive technology coverage remains open.",
 )
 record(
     "A39",
@@ -246,7 +246,7 @@ record(
     "A10 A25 A27",
     "done",
     ".github/workflows/verify.yml",
-    "Public main run 48981922137 passed on Windows and Ubuntu, with deployment. The live reader matched the source and passed the browser checks.",
+    "The previous release passed Windows, Ubuntu and deployment checks. See the current release record for results at the final revision.",
 )
 record(
     "A45",

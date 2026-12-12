@@ -3,25 +3,36 @@
 <meta name="description" content="Explore the 70-point affine example, 226 cutoff values, an annotated research dossier and verification lab.">
 <meta property="og:image" content="https://0thernes.github.io/erdos-142-state-of-the-frontier/Preview.png">
 <style>__CSS__</style></head><body id="top">
-<header><div class="word"><span class="stamp">142</span><b>Erdős · Field atlas</b></div><nav><a href="WhitePaper.pdf">White paper</a><a href="Lab.html">Verification lab</a><a href="#explore">Evidence</a><a href="Report.html">Full report ↗</a><a href="Dossier.pdf">Dossier ↗</a></nav></header>
-<main>
-<div class="hero"><div><span class="meta">12 DEC 2026 &nbsp; / &nbsp; 0THERNES &nbsp; / &nbsp; v__VERSION__</span><h1>Where the<br>frontier moved</h1><p>The fixed-length asymptotic remains open. Inspect a 70-point example, compare construction coefficients and check the evidence behind 226 bounded-step values.</p><a href="#explore">Inspect all 28 decisions ↓</a> &nbsp; <a href="Lab.html">Test a witness ↗</a></div>
-<div class="panel"><span class="meta">Finite geometry &nbsp; / &nbsp; AG(3,5)</span><h3 id="ptTitle">70 points, no complete line</h3>
+<a class="skip" href="#field">Skip to the research comparison</a>
+<header><div class="word"><span class="stamp">142</span><b>Erdős · Field atlas</b></div><nav aria-label="Main"><a href="#field">Who leads?</a><a href="WhitePaper.pdf">White paper</a><a href="Lab.html">Verification lab</a><a href="#explore">Evidence</a><a href="#tiers" id="reviewLink">30 checks</a><a href="Report.html">Full report ↗</a><a href="Dossier.pdf">Dossier ↗</a></nav></header>
+<main><noscript><p>JavaScript powers the comparison and evidence tools. Read <a href="Report.html">the complete report</a> for the same research offline.</p></noscript>
+<div class="hero"><div><span class="meta">12 DEC 2026 &nbsp; / &nbsp; 0THERNES &nbsp; / &nbsp; v__VERSION__</span><h1>Where the<br>frontier moved</h1><p>The fixed-length asymptotic remains open. Inspect a 70-point example, compare construction coefficients and check the evidence behind 226 bounded-step values.</p><div class="d-flex align-items-center flex-wrap gap-3"><a class="read" href="#field">Compare the evidence ↓</a><a href="#explore" id="allDecisions">28 decisions</a><a href="Lab.html">Try the lab ↗</a></div></div>
+<div class="panel"><span class="meta">Finite geometry &nbsp; / &nbsp; AG(3,5)</span><h2 id="ptTitle">70 points, no complete line</h2>
 <div class="planes" id="planes" role="img" aria-label="The five parallel planes of an affine grid"></div><div class="labels" id="planeLabels"></div>
 <p aria-live="polite" id="ptInfo"></p><div class="row"><button id="ex70" aria-pressed="true">70 points</button><button id="ex42" aria-pressed="false">42 points</button><button id="showLine">Highlight a line</button></div><p>Each panel fixes z. Switch witnesses or follow a line through the five planes. The diagram checks feasibility. The upper exclusion needs the searches in the report.</p></div></div>
 <div class="stats" id="stats"></div>
-<section id="compare"><span class="meta">01 &nbsp; / &nbsp; Compare like with like</span><h2>How much changed?</h2>
+<section id="field" aria-labelledby="who">
+<div class="d-flex align-items-center justify-content-between flex-wrap gap-2"><div><span class="meta">01 &nbsp; / &nbsp; Public record &nbsp; · &nbsp; 12 December 2026</span><h2 id="who">Who leads on which question?</h2></div><a class="read secondary" href="Report.html#ch9">Read the source audit ↗</a></div>
+<p class="note">Select a question and a result. A stronger estimate for integers, a larger finite table and a checked proof earn different kinds of credit. No listed result gives the requested asymptotic formula.</p>
+<div id="areas" class="d-flex flex-wrap gap-2" role="group" aria-label="Research question"></div>
+<div class="field-layout">
+<div class="field-list"><label for="people" class="meta">Select a contribution</label><select id="people"></select>
+<div class="d-flex align-items-center justify-content-between gap-2"><button id="fieldBack" aria-label="Previous contribution">←</button><output id="position" aria-live="polite"></output><button id="fieldNext" aria-label="Next contribution">→</button></div>
+<p class="note">The date belongs to the cited record or comparison. It need not be the date of first discovery.</p>
+</div><article id="account" aria-live="polite"></article></div>
+</section>
+<section id="compare"><span class="meta">02 &nbsp; / &nbsp; Compare like with like</span><h2>How much changed?</h2>
 <div class="compare">
 <div class="card"><label for="metric" class="meta">Choose a benchmark</label><select id="metric"></select><div id="comparison" aria-live="polite"></div></div>
 <div class="card"><h3>Restricted differences</h3><p class="muted">βₖ(D) is the maximum limiting density when only steps 1 to D are forbidden.</p><div class="row"><label>Length k <select id="k"></select></label><label>Cutoff D <output id="dval"></output><input id="D" type="range" min="1" value="11"></label></div><div id="cutplot" aria-hidden="true"></div><small>Green shows prefix checks. Bronze marks additional checks. Dark marks the selected cell. Every entry has both bounds checked.</small><p id="cuttext" aria-live="polite"></p><div id="word"></div><a id="cutlink" href="#">Inspect source</a></div></div></section>
-<section id="explore"><span class="meta">02 &nbsp; / &nbsp; Trace the claim</span><h2>Evidence explorer</h2>
+<section id="explore"><span class="meta">03 &nbsp; / &nbsp; Trace the claim</span><h2>Evidence explorer</h2>
 <p class="note">Use =21 in 28 decisions or =R5 in Research ledger for exact IDs. Search within a collection. Choose another to keep the search terms. Clear resets the filters. Source labels describe that edition and can be superseded. The roadmap gives this review’s judgments.</p>
-<div class="wrap"><div><div class="tabs" id="tabs" role="group" aria-label="Collection"></div></div><div class="records">
+<div class="d-flex flex-wrap align-items-center gap-3 browse"><label for="mobileGroup">Collection</label><select class="flex-grow-1" id="mobileGroup"></select></div><div class="wrap"><div><div class="tabs" id="tabs" role="group" aria-label="Collection"></div></div><div class="records" id="records">
 <div class="toolbar"><input type="search" id="q" aria-label="Search this collection" placeholder="Search a name, ID, phrase or number"><select id="filter" aria-label="Filter records"></select><button id="clear">Clear</button></div>
 <div class="pager"><span id="count" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
-<p id="scope" class="note"></p><div id="rows"></div><button id="more">Next page ↑</button> <button id="export">Save matches as JSON</button> <a id="save" href="#explore">Link to selection</a>
+<p id="scope" class="note"></p><div id="rows"></div><button id="more">Next page ↑</button> <button id="export">Save matches as JSON</button> <a id="save" href="#explore">Link to selection</a><output id="selectionInfo" aria-live="polite"></output>
 </div></div></section>
-</main><footer><p>Based on the public work of Alexander Stephen Donahue and collaborators. AI-assisted comparative review. <a href="Report.html">Read the methods and attribution</a> · <a href="Evidence.xlsx">Workbook</a> · <a href="https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/latest">Complete edition</a> · <a href="#top">Back to top</a></p></footer>
+</main><footer><p><a href="#tiers">30-tier repository review</a> · <a href="https://github.com/0thernes/erdos-142-state-of-the-frontier">GitHub</a> · <a href="https://github.com/0thernes/erdos-142-state-of-the-frontier/issues">Submit a correction</a></p><p>Based on the public work of Alexander Stephen Donahue and collaborators. AI-assisted comparative review. <a href="Report.html">Read the methods and attribution</a> · <a href="Evidence.xlsx">Workbook</a> · <a href="https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/latest">Complete edition</a> · <a href="#top">Back to top</a></p></footer>
 <script id="payload" type="application/json">__DATA__</script>
 <script>
 __JS__</script></body></html>

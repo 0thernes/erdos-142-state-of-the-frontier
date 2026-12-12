@@ -21,3 +21,7 @@ This edition assembles a comparison, indexes, computations and attributed data. 
 - The 29-cycle computation uses the 50 quotient representatives in Alexander Stephen Donahue’s [q29HBPZ](https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/WorldRecords.lean#L474). The independent checks reconstruct full vertices. The [literature review](Literature.md) identifies the earlier construction families and individual refinements credited in the comparisons.
 
 The review and verification work used OpenAI Codex. Attribution of a source implies no endorsement. Upstream notice files are preserved as records of those projects. Their relative paths refer to the original repositories.
+
+## Browser layout
+
+[Bootstrap 5.3.8](https://github.com/twbs/bootstrap/blob/v5.3.8/dist/css/bootstrap-utilities.css) supplies eight flex and spacing classes selected without a runtime dependency. Copyright 2011–2025 The Bootstrap Authors. The [distributed CSS subset](web/bootstrap-flex.css) includes the MIT permission notice. The browser pages embed it verbatim.

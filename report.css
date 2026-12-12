@@ -23,3 +23,19 @@ code{font: .93em Consolas,monospace}li{margin-bottom:6pt}ul,ol{padding-left:18pt
 
 @media screen{.decision{scroll-margin-top:90px}nav{z-index:3}a:focus-visible{outline:3px solid #b0500d;outline-offset:3px}nav a{display:inline-block;padding:5px 0}}
 @media print{a{color:#075746}.toc a{padding:7pt 0}.toc span{font-size:9.6pt}h1,h2,h3,thead{break-after:avoid-page}thead{break-inside:avoid-page}}
+
+@media print{.toc a{padding:4.8pt 0;font-size:13pt}.toc span{font-size:9pt}.toc h2{margin-top:13pt}.toc .plate{padding:10pt}.chapter{overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media screen{.chapter{overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere}}
+
+@media print{
+ :is(#ch9,#ch10,#ch11){font-size:10pt;line-height:1.37;overflow-wrap:break-word}
+ :is(#ch9,#ch10,#ch11) h1{font-size:23pt;margin:9pt 0 12pt}
+ :is(#ch9,#ch10,#ch11) h2{font-size:16pt;margin:13pt 0 6pt}
+ :is(#ch9,#ch10,#ch11) p{margin-bottom:7pt}
+ :is(#ch9,#ch10,#ch11) table{font-size:8.9pt;line-height:1.28;margin:9pt 0}
+ :is(#ch9,#ch10,#ch11) :is(th,td){padding:4pt 5pt}
+ #ch11 table:last-of-type{break-inside:avoid}
+}
+
+@media screen{table:focus-visible{outline:3px solid #9b400f;outline-offset:3px}}

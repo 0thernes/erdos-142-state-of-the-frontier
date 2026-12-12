@@ -1,6 +1,6 @@
 # The state of Erdős 142
 
-**12 December 2026 · Comparative research audit · Edition 1.1.0**
+**12 December 2026 · Comparative research audit · Edition 1.2.0**
 
 Research program directed by [Alexander Stephen Donahue](https://orcid.org/0009-0006-8168-9648), Independent Researcher, Spokane, Washington, with the 0thernes collaboration. This comparative edition was prepared with OpenAI Codex. Source papers retain their own authorship and credit. It is an unrefereed assessment of existing work.
 

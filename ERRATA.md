@@ -1,5 +1,13 @@
 # Corrections and superseded statements
 
+## Edition 1.2.0
+
+The 1.1.0 report PDF on page 45 pointed to a local copy of Literature.md. Use [the 1.1.0 literature chapter](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.1.0/Literature.md). This release resolves relative citations in combined reports to their corresponding public tag and checks for non-public URI annotations. Earlier downloadable artifacts retain their original hashes.
+
+The short paper now gives the actual title of the Bronder-directed Gemini Carbon submission and the title and sole named author of the pinned 11 December manuscript. Codex assistance is acknowledged separately. [Cariboni's 2018 list](https://oeis.org/A003002/a003002.txt) establishes the historical 43-point lower example already at 209. Credit the retained witness to its source and the later 212 campaign to Ergezer. The [finite audit](docs/FINITE_AUDIT.md) explains the distinction.
+
+The [formal landscape](docs/FORMAL_LANDSCAPE.md) distinguishes acceptance of a proof from the fidelity of its target. The [interval audit](docs/INTERVAL_AUDIT.md) separates printed, claimed and mechanically checked strengths. These corrections leave the 28 assessments unchanged.
+
 ## Edition 1.1.0
 
 - **R127.** The archive grouped a lower example and an upper ceiling with different feasibility predicates. The lower example has the second predicate verified at n = 4. Extending the bridge to n ≥ 5 remains an obligation. The [portfolio chapter](Portfolio.md) traces E35 and preserves the earlier record.

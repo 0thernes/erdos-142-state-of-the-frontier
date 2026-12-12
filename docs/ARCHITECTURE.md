@@ -17,7 +17,8 @@ Public catalogue inputs + editorial observations
                                                      catalog.json, portfolio.json
                                                      and declaration pointers
 
-Registers + catalogues + templates + chapters + Dossier.md
+review.py + readiness.py ───► tiers, review questions and control matrix
+Registers + comparisons + catalogues + templates + chapters + Dossier.md
                └── build.py ──┬──► Report.md, report and dossier HTML/PDF
                                ├──► Atlas.html, Lab.html, Preview.png
                                └──► Evidence.xlsx

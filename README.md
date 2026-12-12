@@ -1,25 +1,35 @@
 # Erdős 142 · State of the frontier
 
 [![Offline checks](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml/badge.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml)
-[![Edition 1.1.0](docs/edition.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.1.0)
+[![Edition 1.2.0](docs/edition.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.2.0)
 [![Apache 2.0](docs/license.svg)](LICENSE)
 
 This atlas compares the 0thernes collaboration’s work on arithmetic progressions with the closest bounds we could document, and gives readers the examples, tests and sources needed to challenge the comparison.
 
-**Active** · Research edition **1.1.0** · 12 December 2026 · Unrefereed
+**Active** · Research edition **1.2.0** · 12 December 2026 · Unrefereed
 
 **Erdős #142 remains open.** The clearest candidate for a strict advance is a maximum of 70 in a finite space of 125 points. In intervals, the project proves that doubling the available length increases the maximum size by a definite factor. A formula asymptotic to that size still eludes us.
 
-[**Explore the atlas**](https://0thernes.github.io/erdos-142-state-of-the-frontier/) · [**Try the lab**](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) · [**Download the offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.1.0/Erdos142-Frontier-v1.1.0.zip) · [**Quickstart**](#quickstart) · [**Usage**](#usage) · [**Limitations**](#limitations)
+[**Explore the atlas**](https://0thernes.github.io/erdos-142-state-of-the-frontier/) · [**Try the lab**](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) · [**Download the offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.2.0/Erdos142-Frontier-v1.2.0.zip) · [**Quickstart**](#quickstart) · [**Usage**](#usage) · [**Limitations**](#limitations)
 
 | Start with a question | Read or use |
 |---|---|
 | Can a 71st point be excluded? | [Seven-page white paper](WhitePaper.pdf) · [TeX source](paper) · [proofs](formal) · [finite audit](Finite.md) |
-| Where are we ahead, level or behind? | [58-page comparative report](Report.pdf) · [Markdown](Report.md) · [literature](Literature.md) · [portfolio](Portfolio.md) |
+| Where are we ahead, level or behind? | [64-page comparative report](Report.pdf) · [Markdown](Report.md) · [literature](Literature.md) · [portfolio](Portfolio.md) |
 | Which goals changed? | [14-page dossier](Dossier.pdf) · [Markdown](Dossier.md). Seven review questions and 21 research targets, also included in the report. |
-| Can I inspect a specific claim? | [Atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) with 22 collections, eight comparisons, two finite witnesses and all 226 periodic words. [Lab](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) with six investigations and 12 questions. |
-| Can I work with the data? | [26-sheet workbook](Evidence.xlsx) · [registers](data) · [42 exact ratios](data/ratios.csv) · [file-by-file comparison](data/edition-audit.csv) |
+| Can I inspect a specific claim? | [Atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) with 24 collections, eight numerical comparisons, two finite witnesses and all 226 periodic words. [Lab](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) with six investigations and 12 questions. |
+| Can I work with the data? | [28-sheet workbook](Evidence.xlsx) · [registers](data) · [42 exact ratios](data/ratios.csv) · [file-by-file comparison](data/edition-audit.csv) |
 | What could overturn the conclusions? | [Claims and tests](CLAIMS.md) · [prior corrections](Corrections.md) · [review record](docs/PAPER_REVIEW.md) · [replication](REPLICATION.md) |
+
+## Who leads on which question?
+
+The [interactive comparison](https://0thernes.github.io/erdos-142-state-of-the-frontier/#field) follows 22 records in five areas. Each gives the contributor, date, result, scope and source. The three additional report chapters cover [interval competitors](docs/INTERVAL_AUDIT.md), [finite records](docs/FINITE_AUDIT.md) and [formalization and AI](docs/FORMAL_LANDSCAPE.md).
+
+- **Intervals.** Outside groups supply the major general upper bounds. OpenAI’s manuscript, its concluding Lean declarations and the selected comparison target give different levels of evidence. The project’s three-term coefficient changes the closest listed shared construction only in the seventh decimal place.
+- **Finite geometry.** The 70-point example belongs to earlier work. The strongest proposed project contribution excludes 71. Two exhaustive computations rely on a common reduction. A missed class would reopen the argument.
+- **Statement fidelity.** [Left to Solve](https://lefttosolve.com/p/Erdos142.erdos_142) records a checked submission against a mis-stated target. A formula that effectively enumerates the original search space leaves the mathematical question open.
+
+The [30-tier repository review](REVIEW.md) groups all 90 supplied controls into reader questions. [Filter the evidence](https://0thernes.github.io/erdos-142-state-of-the-frontier/Atlas.html#tiers) and inspect the three criteria behind each status. The [audit log](docs/RECHECK.md) distinguishes corrections from continuing limits.
 
 ## The closest comparisons
 
@@ -38,11 +48,13 @@ For bounded steps, the 226 cells cover about 4.35 times the 52 entries in the ma
 
 ## Quickstart
 
-Open the [hosted atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) or extract the [complete ZIP](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.1.0/Erdos142-Frontier-v1.1.0.zip) and open **Atlas.html** in a browser with JavaScript enabled. Both the atlas and **Lab.html** run locally without a server or account. External references require an internet connection. GitHub’s file view displays source code.
+Open the [hosted atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) or extract the [complete ZIP](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.2.0/Erdos142-Frontier-v1.2.0.zip) and open **Atlas.html** in a browser with JavaScript enabled. Both the atlas and **Lab.html** run locally without a server or account. External references require an internet connection. GitHub’s file view displays source code.
 
 ![Interactive finite witness, line inspector, benchmark and step cutoff explorer](Preview.png)
 
 ### Usage
+
+Start with **Who leads?**. Select a research question, switch between contributors and choose **Inspect** to see the exact evidence row. On smaller screens use the Collection menu. Search **Cutoff values** for `=6/11` or **Repository review** for `=T30`.
 
 1. Select **28 decisions**, search for `=21` and inspect the five planes. Switch witnesses and follow a line through the grid.
 2. In **Restricted differences**, choose length 6 and cutoff 11 to see the density 58/89 and a period-89 example. Filter the register and export the selected rows.
@@ -83,7 +95,7 @@ The following six lines are the complete saved axiom reports for the three [incl
 
 ## Limitations
 
-This is a dated sample of public research. It does not measure a world ranking, a percentage solved or a time lead. The 21 selected replays do not verify every theorem in the archive. Both upper searches share a geometric reduction. GitHub Actions ran the portable checks on [Ubuntu 24.04 and Windows Server 2025](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/48981922137). The reader interface is in English. The browser checks use Chromium at two widths. Native mobile browsers, Safari, Firefox and a full macOS build remain untested in this edition. [Limitations](LIMITATIONS.md), [errata](ERRATA.md) and the [scholarly review](docs/SCHOLARLY_REVIEW.md) describe the evidence still needed.
+This is a dated sample of public research. It does not measure a world ranking, a percentage solved or a time lead. The 21 selected replays do not verify every theorem in the archive. Both upper searches share a geometric reduction. The previous release ran the portable checks on [Ubuntu 24.04 and Windows Server 2025](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/48981922137). The reader interface is in English. The browser checks use Chromium at two widths. Native mobile browsers, Safari, Firefox and a full macOS build remain untested in this edition. [Limitations](LIMITATIONS.md), [errata](ERRATA.md) and the [scholarly review](docs/SCHOLARLY_REVIEW.md) describe the evidence still needed.
 
 ## Working with the project
 

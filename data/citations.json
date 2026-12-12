@@ -8,6 +8,10 @@
   "result": "200"
  },
  {
+  "url": "https://aixiv.online/abs/2612.02282",
+  "result": "200"
+ },
+ {
   "url": "https://arxiv.org/abs/0801.4310",
   "result": "200"
  },
@@ -29,6 +33,10 @@
  },
  {
   "url": "https://arxiv.org/abs/1705.01703",
+  "result": "200"
+ },
+ {
+  "url": "https://arxiv.org/abs/1705.01703v3",
   "result": "200"
  },
  {
@@ -57,6 +65,10 @@
  },
  {
   "url": "https://arxiv.org/abs/2601.16917",
+  "result": "200"
+ },
+ {
+  "url": "https://arxiv.org/abs/2605.23437v2",
   "result": "200"
  },
  {
@@ -89,6 +101,10 @@
  },
  {
   "url": "https://arxiv.org/abs/2611.40206",
+  "result": "200"
+ },
+ {
+  "url": "https://arxiv.org/pdf/0811.3057v3#page=2",
   "result": "200"
  },
  {
@@ -148,6 +164,10 @@
   "result": "200"
  },
  {
+  "url": "https://cairn-commons.com/claims/C-58",
+  "result": "200"
+ },
+ {
   "url": "https://cm.episciences.org/13549/pdf#page=1",
   "result": "200"
  },
@@ -176,11 +196,23 @@
   "result": "200"
  },
  {
+  "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-06-000005-v1.json",
+  "result": "200"
+ },
+ {
+  "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-22-000029-v1.json",
+  "result": "200"
+ },
+ {
   "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-07-000031-v1.json",
   "result": "200"
  },
  {
   "url": "https://doi.org/10.1007/s00029-026-01197-z",
+  "result": "200"
+ },
+ {
+  "url": "https://doi.org/10.1017/S0305004124000264",
   "result": "200"
  },
  {
@@ -194,6 +226,18 @@
  {
   "url": "https://doi.org/10.5281/zenodo.25116121",
   "result": "200"
+ },
+ {
+  "url": "https://escholarship.org/content/qt3f10x5g1/qt3f10x5g1.pdf#page=52",
+  "result": "200"
+ },
+ {
+  "url": "https://escholarship.org/content/qt3f10x5g1/qt3f10x5g1.pdf#page=74",
+  "result": "200"
+ },
+ {
+  "url": "https://escholarship.org/uc/item/3f10x5g1",
+  "result": "202"
  },
  {
   "url": "https://github.com/0thernes/0thernes-research-archive/blob/9e5f9c3f462814bde6e85daf834aeb9eb44a2563/LICENSE",
@@ -460,6 +504,10 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/paper.tex",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/interval_growth/README.md",
   "result": "Pinned path"
  },
@@ -601,6 +649,10 @@
  },
  {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/FiveTerms.tex",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/FiveTerms.tex#L377-L381",
   "result": "Pinned path"
  },
  {
@@ -1000,8 +1052,60 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Finite.md",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/Literature.md",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/cross.txt",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/evidence.json",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/oeis.json",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/positive.txt",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/receipt.json",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/search.txt",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/finite-check/supplement.json",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/formal/README.md",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.2.0/paper/Frontier.tex",
+  "result": "Edition path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/48939822565",
   "result": "200"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/PalomarChallenge.lean",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/PalomarSolution.lean",
+  "result": "Pinned path"
  },
  {
   "url": "https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/README.md",
@@ -1009,6 +1113,10 @@
  },
  {
   "url": "https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/capacity32/README.md",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/lean-toolchain",
   "result": "Pinned path"
  },
  {
@@ -1132,7 +1240,15 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/555tery/palomar-formalization/blob/8ec30758cead60a42d72e5df17a99152e5d128c9/README.md",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/555tery/quandle-orbit-series/blob/b5741cbf519bfdd39a075be5c543ffe9eed05ffa/lean/QuandleResearch/Proofs/Erdos142/Geometry.lean#L1754",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/555tery/quandle-orbit-series/issues/78#issuecomment-7586043826",
   "result": "200"
  },
  {
@@ -1144,6 +1260,10 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/Aargau/r5-f5-3-upper-bound",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/Deldor14/open-math-agents/blob/901dc30a656092214809e79071587d9303dc5f4b/research/erdos142-geometry-dossiers/two-state-window/Displacement.md",
   "result": "200"
  },
@@ -1152,7 +1272,19 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/48825081218",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/alexanderlvdi/baku-verified-results/blob/c46e51b3626e2715a30a9e473239b3e1e921883b/17-behrend-apex-notch-25857/PROOF_COMPLETE.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/dhrstrijker/roth-cone-tower-diamond/blob/3eafa7520bcba2c56e42603ef81edb311c1f1283/paper/main.tex#L126-L154",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/dhrstrijker/roth-cone-tower-diamond/blob/3eafa7520bcba2c56e42603ef81edb311c1f1283/paper/main.tex#L478-L480",
   "result": "200"
  },
  {
@@ -1160,7 +1292,23 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/26633558c2ae9571bcfbe754c0ec0f0d2f21cb22/FormalConjectures/ErdosProblems/142.lean",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/2f313cb05af25fe66b01b2e665291b4dd89dd345/FormalConjectures/ErdosProblems/142.lean",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/142.lean",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/google-deepmind/formal-conjectures/commit/7f64240c3d8ba56697f5f4f0f73b411982e0ac55",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/14031",
   "result": "200"
  },
  {
@@ -1169,6 +1317,22 @@
  },
  {
   "url": "https://github.com/mvanhorn/beat-alphaevolve/blob/dbb6979f2f8b2b7424c89ee51ee9296e32f93aa3/c4c_behrend_optimal/BehrendOptimal.lean#L1824",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/README.md",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Combinatorics/Progressions/Model.lean#L31-L42",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L26-L39",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/159.md",
   "result": "200"
  },
  {
@@ -1192,11 +1356,59 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/teorth/erdosproblems/blob/aa28384f2d466afbbd8b615f5d867517958f97e2/data/problems.yaml#L2622-L2639",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/teorth/optimizationproblems/blob/b722cb9a4c2be0b59fc336291be9da67b2c5f676/constants/4c.md#L15-L21",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/teorth/optimizationproblems/blob/b722cb9a4c2be0b59fc336291be9da67b2c5f676/constants/4c.md#L3-L27",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/thatnealpatel/proofs/issues/62",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/tianchi-yang/tianchi-yang.github.io/blob/ed337de7f734c1159af4c79864a0122cf1dc4fc6/papers/counting-sets-without-arithmetic-progressions.pdf",
   "result": "200"
  },
  {
+  "url": "https://hexagonmath.org/pdf/2612.00512v1#page=1",
+  "result": "200"
+ },
+ {
+  "url": "https://hexagonmath.org/pdf/2612.00512v1#page=6",
+  "result": "200"
+ },
+ {
   "url": "https://isitsolved.com/journal/2612.00685/erdos-142-the-lean-target-is-unprovable-as-stated-audited",
+  "result": "200"
+ },
+ {
+  "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/AP/Three/Behrend.html",
+  "result": "200"
+ },
+ {
+  "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/AP/Three/Defs.html",
+  "result": "200"
+ },
+ {
+  "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/Corner/Roth.html",
+  "result": "200"
+ },
+ {
+  "url": "https://lefttosolve.com/p/Erdos142.erdos_142",
+  "result": "200"
+ },
+ {
+  "url": "https://lefttosolve.com/p/Erdos142.erdos_142.variants.lower",
+  "result": "200"
+ },
+ {
+  "url": "https://lefttosolve.com/p/Erdos142.erdos_142.variants.three",
   "result": "200"
  },
  {
@@ -1208,7 +1420,19 @@
   "result": "200"
  },
  {
+  "url": "https://oeis.org/A003002/a003002.txt",
+  "result": "200"
+ },
+ {
   "url": "https://oeis.org/A003002/b003002.txt",
+  "result": "200"
+ },
+ {
+  "url": "https://oeis.org/A003003",
+  "result": "200"
+ },
+ {
+  "url": "https://oeis.org/A003003/a003003_1.txt",
   "result": "200"
  },
  {
@@ -1216,7 +1440,15 @@
   "result": "200"
  },
  {
+  "url": "https://oeis.org/A003004/a003004.txt",
+  "result": "200"
+ },
+ {
   "url": "https://oeis.org/A003004/b003004.txt",
+  "result": "200"
+ },
+ {
+  "url": "https://oeis.org/A003005/a003005.txt",
   "result": "200"
  },
  {
@@ -1232,6 +1464,10 @@
   "result": "200"
  },
  {
+  "url": "https://palomar-registry.org/about",
+  "result": "200"
+ },
+ {
   "url": "https://pcbarina.fit.vutbr.cz/",
   "result": "200"
  },
@@ -1244,7 +1480,23 @@
   "result": "200"
  },
  {
+  "url": "https://proofxiv.org/papers/73f03902-2c09-4925-9572-57ea8d6b67bf",
+  "result": "200"
+ },
+ {
+  "url": "https://proofxiv.org/papers/a227998f-c32d-4ead-b321-9aadc1762dd1",
+  "result": "200"
+ },
+ {
   "url": "https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd",
+  "result": "200"
+ },
+ {
+  "url": "https://proofxiv.org/problems/large-line-free-sets-in-f-p-3-for-small-primes-p",
+  "result": "200"
+ },
+ {
+  "url": "https://prove2.me/theorems/69f669e4-4854-4e52-b36a-667049c5b82b",
   "result": "200"
  },
  {
@@ -1272,6 +1524,10 @@
   "result": "200"
  },
  {
+  "url": "https://www.renyi.hu/~p_erdos/1980-03.pdf#page=3",
+  "result": "200"
+ },
+ {
   "url": "https://www.renyi.hu/~p_erdos/1980-03.pdf#page=4",
   "result": "200"
  },
@@ -1280,8 +1536,12 @@
   "result": "200"
  },
  {
+  "url": "https://www.sciencedirect.com/science/article/pii/S0022000011001024",
+  "result": "HTTP 403"
+ },
+ {
   "url": "https://zenodo.org/api/records/24643030",
-  "result": "HTTP Error 410: GONE"
+  "result": "HTTP 410"
  },
  {
   "url": "https://zenodo.org/records/21413746",
@@ -1293,7 +1553,7 @@
  },
  {
   "url": "https://zenodo.org/records/24643030",
-  "result": "HTTP Error 410: GONE"
+  "result": "HTTP 410"
  },
  {
   "url": "https://zenodo.org/records/24851292",

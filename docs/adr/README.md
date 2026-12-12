@@ -39,3 +39,7 @@ These records describe the design in edition 1.1.0, dated 12 December 2026. When
 **Alternative considered** One command that always executes upstream code would require a compiler, proof tools and other dependencies even to inspect existing evidence.
 
 **Consequence** A basic pass cannot certify a fresh solver run. The [replication guide](../../REPLICATION.md) gives the stronger checks and their prerequisites.
+
+## 004 · Separate distributed integrity from rebuilt content
+
+**Edition 1.2.0** refines decision 003. A distributed edition must have its complete checksum manifest. A separate presentation test exercises regenerated files in a disposable working copy. This preserves a strong check for missing metadata while allowing differences in rendering time, browser and fonts.

@@ -1,6 +1,6 @@
 # Trust boundaries of the reading copy
 
-**12 December 2026 · Edition 1.1.0**
+**12 December 2026 · Edition 1.2.0**
 
 The main assets are faithful theorem statements, source credit, integrity of downloaded files and the privacy of a reader’s input. A reader can stay offline. The optional GitHub site, archives and source projects add distinct parties. Local research replays can execute external code.
 

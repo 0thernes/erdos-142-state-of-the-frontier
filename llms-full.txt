@@ -1,25 +1,35 @@
 # Erdős 142 · State of the frontier
 
 [![Offline checks](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml/badge.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml)
-[![Edition 1.1.0](docs/edition.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.1.0)
+[![Edition 1.2.0](docs/edition.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.2.0)
 [![Apache 2.0](docs/license.svg)](LICENSE)
 
 This atlas compares the 0thernes collaboration’s work on arithmetic progressions with the closest bounds we could document, and gives readers the examples, tests and sources needed to challenge the comparison.
 
-**Active** · Research edition **1.1.0** · 12 December 2026 · Unrefereed
+**Active** · Research edition **1.2.0** · 12 December 2026 · Unrefereed
 
 **Erdős #142 remains open.** The clearest candidate for a strict advance is a maximum of 70 in a finite space of 125 points. In intervals, the project proves that doubling the available length increases the maximum size by a definite factor. A formula asymptotic to that size still eludes us.
 
-[**Explore the atlas**](https://0thernes.github.io/erdos-142-state-of-the-frontier/) · [**Try the lab**](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) · [**Download the offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.1.0/Erdos142-Frontier-v1.1.0.zip) · [**Quickstart**](#quickstart) · [**Usage**](#usage) · [**Limitations**](#limitations)
+[**Explore the atlas**](https://0thernes.github.io/erdos-142-state-of-the-frontier/) · [**Try the lab**](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) · [**Download the offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.2.0/Erdos142-Frontier-v1.2.0.zip) · [**Quickstart**](#quickstart) · [**Usage**](#usage) · [**Limitations**](#limitations)
 
 | Start with a question | Read or use |
 |---|---|
 | Can a 71st point be excluded? | [Seven-page white paper](WhitePaper.pdf) · [TeX source](paper) · [proofs](formal) · [finite audit](Finite.md) |
-| Where are we ahead, level or behind? | [58-page comparative report](Report.pdf) · [Markdown](Report.md) · [literature](Literature.md) · [portfolio](Portfolio.md) |
+| Where are we ahead, level or behind? | [64-page comparative report](Report.pdf) · [Markdown](Report.md) · [literature](Literature.md) · [portfolio](Portfolio.md) |
 | Which goals changed? | [14-page dossier](Dossier.pdf) · [Markdown](Dossier.md). Seven review questions and 21 research targets, also included in the report. |
-| Can I inspect a specific claim? | [Atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) with 22 collections, eight comparisons, two finite witnesses and all 226 periodic words. [Lab](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) with six investigations and 12 questions. |
-| Can I work with the data? | [26-sheet workbook](Evidence.xlsx) · [registers](data) · [42 exact ratios](data/ratios.csv) · [file-by-file comparison](data/edition-audit.csv) |
+| Can I inspect a specific claim? | [Atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) with 24 collections, eight numerical comparisons, two finite witnesses and all 226 periodic words. [Lab](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) with six investigations and 12 questions. |
+| Can I work with the data? | [28-sheet workbook](Evidence.xlsx) · [registers](data) · [42 exact ratios](data/ratios.csv) · [file-by-file comparison](data/edition-audit.csv) |
 | What could overturn the conclusions? | [Claims and tests](CLAIMS.md) · [prior corrections](Corrections.md) · [review record](docs/PAPER_REVIEW.md) · [replication](REPLICATION.md) |
+
+## Who leads on which question?
+
+The [interactive comparison](https://0thernes.github.io/erdos-142-state-of-the-frontier/#field) follows 22 records in five areas. Each gives the contributor, date, result, scope and source. The three additional report chapters cover [interval competitors](docs/INTERVAL_AUDIT.md), [finite records](docs/FINITE_AUDIT.md) and [formalization and AI](docs/FORMAL_LANDSCAPE.md).
+
+- **Intervals.** Outside groups supply the major general upper bounds. OpenAI’s manuscript, its concluding Lean declarations and the selected comparison target give different levels of evidence. The project’s three-term coefficient changes the closest listed shared construction only in the seventh decimal place.
+- **Finite geometry.** The 70-point example belongs to earlier work. The strongest proposed project contribution excludes 71. Two exhaustive computations rely on a common reduction. A missed class would reopen the argument.
+- **Statement fidelity.** [Left to Solve](https://lefttosolve.com/p/Erdos142.erdos_142) records a checked submission against a mis-stated target. A formula that effectively enumerates the original search space leaves the mathematical question open.
+
+The [30-tier repository review](REVIEW.md) groups all 90 supplied controls into reader questions. [Filter the evidence](https://0thernes.github.io/erdos-142-state-of-the-frontier/Atlas.html#tiers) and inspect the three criteria behind each status. The [audit log](docs/RECHECK.md) distinguishes corrections from continuing limits.
 
 ## The closest comparisons
 
@@ -38,11 +48,13 @@ For bounded steps, the 226 cells cover about 4.35 times the 52 entries in the ma
 
 ## Quickstart
 
-Open the [hosted atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) or extract the [complete ZIP](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.1.0/Erdos142-Frontier-v1.1.0.zip) and open **Atlas.html** in a browser with JavaScript enabled. Both the atlas and **Lab.html** run locally without a server or account. External references require an internet connection. GitHub’s file view displays source code.
+Open the [hosted atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) or extract the [complete ZIP](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.2.0/Erdos142-Frontier-v1.2.0.zip) and open **Atlas.html** in a browser with JavaScript enabled. Both the atlas and **Lab.html** run locally without a server or account. External references require an internet connection. GitHub’s file view displays source code.
 
 ![Interactive finite witness, line inspector, benchmark and step cutoff explorer](Preview.png)
 
 ### Usage
+
+Start with **Who leads?**. Select a research question, switch between contributors and choose **Inspect** to see the exact evidence row. On smaller screens use the Collection menu. Search **Cutoff values** for `=6/11` or **Repository review** for `=T30`.
 
 1. Select **28 decisions**, search for `=21` and inspect the five planes. Switch witnesses and follow a line through the grid.
 2. In **Restricted differences**, choose length 6 and cutoff 11 to see the density 58/89 and a period-89 example. Filter the register and export the selected rows.
@@ -83,7 +95,7 @@ The following six lines are the complete saved axiom reports for the three [incl
 
 ## Limitations
 
-This is a dated sample of public research. It does not measure a world ranking, a percentage solved or a time lead. The 21 selected replays do not verify every theorem in the archive. Both upper searches share a geometric reduction. GitHub Actions ran the portable checks on [Ubuntu 24.04 and Windows Server 2025](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/48981922137). The reader interface is in English. The browser checks use Chromium at two widths. Native mobile browsers, Safari, Firefox and a full macOS build remain untested in this edition. [Limitations](LIMITATIONS.md), [errata](ERRATA.md) and the [scholarly review](docs/SCHOLARLY_REVIEW.md) describe the evidence still needed.
+This is a dated sample of public research. It does not measure a world ranking, a percentage solved or a time lead. The 21 selected replays do not verify every theorem in the archive. Both upper searches share a geometric reduction. The previous release ran the portable checks on [Ubuntu 24.04 and Windows Server 2025](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/48981922137). The reader interface is in English. The browser checks use Chromium at two widths. Native mobile browsers, Safari, Firefox and a full macOS build remain untested in this edition. [Limitations](LIMITATIONS.md), [errata](ERRATA.md) and the [scholarly review](docs/SCHOLARLY_REVIEW.md) describe the evidence still needed.
 
 ## Working with the project
 
@@ -149,6 +161,14 @@ We have no full sanitizer run, strict type-checking baseline, race-detector stre
 
 # Corrections and superseded statements
 
+## Edition 1.2.0
+
+The 1.1.0 report PDF on page 45 pointed to a local copy of Literature.md. Use [the 1.1.0 literature chapter](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.1.0/Literature.md). This release resolves relative citations in combined reports to their corresponding public tag and checks for non-public URI annotations. Earlier downloadable artifacts retain their original hashes.
+
+The short paper now gives the actual title of the Bronder-directed Gemini Carbon submission and the title and sole named author of the pinned 11 December manuscript. Codex assistance is acknowledged separately. [Cariboni's 2018 list](https://oeis.org/A003002/a003002.txt) establishes the historical 43-point lower example already at 209. Credit the retained witness to its source and the later 212 campaign to Ergezer. The [finite audit](docs/FINITE_AUDIT.md) explains the distinction.
+
+The [formal landscape](docs/FORMAL_LANDSCAPE.md) distinguishes acceptance of a proof from the fidelity of its target. The [interval audit](docs/INTERVAL_AUDIT.md) separates printed, claimed and mechanically checked strengths. These corrections leave the 28 assessments unchanged.
+
 ## Edition 1.1.0
 
 - **R127.** The archive grouped a lower example and an upper ceiling with different feasibility predicates. The lower example has the second predicate verified at n = 4. Extending the bridge to n ≥ 5 remains an obligation. The [portfolio chapter](Portfolio.md) traces E35 and preserves the earlier record.
@@ -166,23 +186,27 @@ The edition has three levels of verification. Each answers a different question.
 
 For a clean, dependency-free portable run, use `python -B tasks.py setup` to check the interpreter and `python -B tasks.py reproduce` for the same checks as the test recipe. Rendering dependencies and long computations are separate.
 
-## What changed for 1.1.0
+## Checking the 1.2.0 audit
+
+Run `python -B review.py` to compare the three-control groups against the original review rows and the per-repository inventory. The 22 field comparisons and 30 groups are embedded in both the atlas and workbook. `python -B tests/browser.py` tests their interface as well as the lab. See [the operational audit](docs/RECHECK.md) for optional accessibility checks and remaining limits.
+
+## Evidence inherited from 1.1.0
 
 The [seven-page paper](WhitePaper.pdf) has an [editable TeX project](paper/README.md). The [lab](Lab.html) adds six interactive investigations and 12 questions. For desktop and mobile browser tests including the period-27 regression, the D = 12 boundary, answer key and both export buttons use `python -B tests/browser.py`. Use [the dossier](Dossier.md) for hypotheses and [corrections](Corrections.md) for the historical record.
 
 The new upper-bound supplement verifies 46 cells against checkpoints and one by a separate state search. See [the exact commands and resource requirements](finite-check/README.md) before starting the long native run. Use [the portfolio instructions](portfolio-check/README.md) to reconstruct 202 pinned inputs. To repeat the three formal checks, run `python -B formal/replay.py` with Lean 4.35.0. These checks are separate from the 21 earlier transcripts.
 
-After installing the renderer dependencies, use `python -B tasks.py build` in a disposable copy with the original manifest set aside. This includes a Tectonic build of the short paper. For a cached TeX bundle use `python -B paper/build.py --cached`. For a publication update, build documents first, then run `python -B citations.py --all --write` on a trusted network to refresh the HTTP observations, inspect exceptions and rebuild the workbook. Historical snapshots should keep their original observations.
+After installing the renderer dependencies, use `python -B tasks.py build` in a disposable copy without replacing the original release. This includes a Tectonic build of the short paper. For a cached TeX bundle use `python -B paper/build.py --cached`. For a publication update, build documents first, then run `python -B citations.py --all --write` on a trusted network to refresh the HTTP observations, inspect exceptions and rebuild the workbook. Historical snapshots should keep their original observations.
 
 ## 1 · Check the distributed edition
 
-Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.1.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-v1.1.0.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-v1.1.0.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
+Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.2.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-v1.2.0.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-v1.2.0.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
 
 ```sh
 python -B verify.py
 ```
 
-This uses only the standard library. It checks all entries in SHA256SUMS when present, the two registers against original bytes, the ID and decision counts, all 226 periodic witnesses, 21 receipt hashes and exit codes, the finite evidence kit, the 25- and 29-cycle constructions and other portfolio examples. It checks stored proof references and catalogue relationships. The reference links in the report are compared with [the frozen citation inventory](data/citations.json). Of 329 distinct destinations, 154 paths were checked against the three public revisions, 173 returned HTTP 200, and two intentionally point to the withdrawn record and its API response (HTTP 410). These are observations, with no assurance about future availability, peer review or the correctness of a source.
+This uses only the standard library. It checks the mandatory SHA256SUMS file and every listed entry, the two registers against original bytes, the ID and decision counts, all 226 periodic witnesses, 21 receipt hashes and exit codes, the finite evidence kit, the 25- and 29-cycle constructions and other portfolio examples. It checks stored proof references and catalogue relationships. The reference links in the report are compared with [the frozen citation inventory](data/citations.json). Of 394 distinct destinations, 11 point to files in the tagged edition, 159 paths were checked against the three public revisions, 220 returned HTTP 200, one returned 202 and one returned 403. Two intentionally point to a withdrawn record and its API response (HTTP 410). The 202 and 403 responses do not establish retrieval of the cited document. These are observations, with no assurance about future availability, peer review or the correctness of a source.
 
 In a Git checkout, run `python -B release.py --check` too. This verifies that the manifest covers exactly the tracked files except itself and checks for unstaged changes. A fresh ZIP has no Git metadata, so the default verifier is the portable option. GitHub Actions runs both tests on Linux and Windows. A green check covers this level only.
 
@@ -198,15 +222,15 @@ python -B verify.py --full
 
 Skip the browser download when setting the environment variable `CHROME` to an existing compatible executable. The builder also looks for standard Windows installations of Chrome and Edge. The full test compares the embedded atlas payload to the underlying data, exercises filtering, paging, expansion, comparison, geometry, each cutoff length, the 58/89 example and the no-results path. At widths 1440 and 390 it checks overflow and records page errors and remote requests. It extracts both PDF texts, checks all 28 decision headings and external link coverage, then compares workbook records cell by cell, including data types and the no-formula condition on record sheets. It compares the 90 controls, the 43 publication checks and the URL observations, then tests the short PDF and lab. Manual review is still needed for typography, mathematical meaning and assistive technology.
 
-To regenerate the outputs, **work in a disposable copy**. Keep the original release intact. Rename SHA256SUMS in the copy to SHA256SUMS.original so the verifier will test regenerated content independently of the release hashes. Rebuild with the same dependencies and browser.
+To regenerate the outputs, **work in a disposable copy**. Keep the original release intact. Leave the distributed manifest intact. The rendered-output check below compares regenerated content separately and never claims a digest match. Rebuild with the same dependencies and browser.
 
 ```sh
 python -B prepare.py
 python -B build.py
-python -B verify.py --full
+python -B tests/rendered.py
 ```
 
-The inputs are the seven review chapters, [roadmap.txt](roadmap.txt), [atlas template](atlas-template.html), CSS, source and catalogue extracts, finite kit and saved receipts. The preparation step derives the dossier, replay index and expanded cutoffs. The builder emits the combined report and renders the atlas, preview, PDFs, HTML and workbook. Font availability, PDF metadata, ZIP metadata, line endings and browser versions can alter bytes or pagination. For verification of the distributed bytes, use the original package. Never regenerate a manifest to make an unexpected mismatch disappear.
+The inputs are the ten review chapters, [roadmap.txt](roadmap.txt), [atlas template](atlas-template.html), CSS, source and catalogue extracts, finite kit and saved receipts. The preparation step derives the dossier, replay index and expanded cutoffs. The builder emits the combined report and renders the atlas, preview, PDFs, HTML and workbook. Font availability, PDF metadata, ZIP metadata, line endings and browser versions can alter bytes or pagination. For verification of the distributed bytes, use the original package. Never regenerate a manifest to make an unexpected mismatch disappear.
 
 ## 3 · Recompute from the research sources
 

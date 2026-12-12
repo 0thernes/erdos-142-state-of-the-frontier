@@ -17,3 +17,6 @@
 /receipts/* linguist-generated=true
 /SHA256SUMS linguist-generated=true
 *.tex diff=tex
+
+/web/bootstrap-flex.css linguist-vendored=true
+/REVIEW.md linguist-generated=true

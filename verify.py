@@ -11,7 +11,7 @@ from fractions import Fraction as Q
 from html import unescape
 from urllib.parse import unquote, urlsplit
 
-from prepare import get, out, paths, repos, root
+from prepare import VERSION, get, out, paths, repos, root
 
 
 def ok(condition, detail):
@@ -26,8 +26,16 @@ def sha(f):
 def integrity():
     manifest = root / "SHA256SUMS"
     rows = manifest.read_text(encoding="utf8").splitlines()
+    labels = set()
     for row in rows:
         val, rel = row.split("  ", 1)
+        ok(
+            rel not in labels
+            and rel != "SHA256SUMS"
+            and re.fullmatch(r"[a-f0-9]{64}", val),
+            rel,
+        )
+        labels.add(rel)
         p = (root / rel).resolve()
         ok(p.is_relative_to(root) and p.is_file() and sha(p) == val, rel)
     print("PASS manifest", len(rows))
@@ -89,7 +97,10 @@ def browser_test():
             )
             p.click("#clear")
             for group, items in data.items():
-                p.locator('button[data-key="' + group + '"]').click()
+                if width <= 900:
+                    p.select_option("#mobileGroup", group)
+                else:
+                    p.locator('button[data-key="' + group + '"]').click()
                 ok(p.locator(".result").count() == min(8, len(items)), group)
                 ok(
                     p.evaluate(
@@ -97,14 +108,20 @@ def browser_test():
                     ),
                     ("overflow", width, group),
                 )
-            p.click('[data-key="bounds"]')
+            if width <= 900:
+                p.select_option("#mobileGroup", "bounds")
+            else:
+                p.click('[data-key="bounds"]')
             p.select_option("#filter", "retracted")
             ok(
                 p.locator(".result").count() == 1 and "B002" in p.inner_text("#rows"),
                 "withdrawn bound",
             )
             p.click("#clear")
-            p.click('[data-key="portfolio"]')
+            if width <= 900:
+                p.select_option("#mobileGroup", "portfolio")
+            else:
+                p.click('[data-key="portfolio"]')
             p.fill("#q", "=R5")
             ok(p.locator(".result").count() == 1, "R5")
             p.click("#clear")
@@ -114,7 +131,10 @@ def browser_test():
             p.fill("#q", "xxxxzz000zz")
             ok(p.locator(".result").count() == 0, "no hits")
             p.click("#clear")
-            p.click('[data-key="roadmap"]')
+            if width <= 900:
+                p.select_option("#mobileGroup", "roadmap")
+            else:
+                p.click('[data-key="roadmap"]')
             p.click("article:first-child summary")
             ok(
                 p.locator("article:first-child details").get_attribute("open") != None,
@@ -154,6 +174,10 @@ def browser_test():
                 for s in pdf.pages
                 for a in s.annotations or []
             }
+            ok(
+                all(not u or u.startswith("https://") for u in uris),
+                ("non-public PDF link", doc),
+            )
             expected = set(
                 p.evaluate(
                     "Array.from(document.links,l=>l.href).filter(x=>x.startsWith('https:'))"
@@ -179,7 +203,7 @@ def browser_test():
         )
         ok(
             all(
-                "??" not in s.extract_text() and "1.1.0" in s.extract_text()
+                "??" not in s.extract_text() and VERSION in s.extract_text()
                 for s in white.pages
             ),
             "paper labels",
@@ -187,8 +211,9 @@ def browser_test():
         for pg in white.pages:
             for a in pg.annotations or []:
                 url = str(a.get_object().get("/A", {}).get("/URI", ""))
-                if "/blob/v1.1.0/" in url:
-                    ok((root / url.split("/blob/v1.1.0/")[1]).is_file(), url)
+                ok(not url or url.startswith("https://"), "non-public paper link")
+                if f"/blob/v{VERSION}/" in url:
+                    ok((root / url.split(f"/blob/v{VERSION}/")[1]).is_file(), url)
         print(
             "PASS short paper",
             len(white.pages),
@@ -215,9 +240,11 @@ def browser_test():
                     (k, field, str(v)[:50], str(c.value)[:50]),
                 )
     ok(
-        wb["Checklist"].max_row == 91
+        wb["Comparisons"].max_row == 23
+        and wb["Tiers"].max_row == 31
+        and wb["Checklist"].max_row == 91
         and wb["Release-Review"].max_row == 44
-        and len(wb.sheetnames) == 26,
+        and len(wb.sheetnames) == len(data) + 4,
         "checklist and review",
     )
     for k in ("release-review", "citations", "checklist"):
@@ -242,8 +269,8 @@ def browser_test():
 
 
 def verify():
-    if (root / "SHA256SUMS").exists():
-        integrity()
+    ok((root / "SHA256SUMS").is_file(), "Missing SHA256SUMS. Check a complete release.")
+    integrity()
     d = get("roadmap")
     ok([r["id"] for r in d] == list(range(1, 29)), "roadmap numbering")
     counts = collections.Counter(r["status"] for r in d[7:])
@@ -323,6 +350,11 @@ def verify():
                 )
                 checked += 1
     ok(checked >= 80, checked)
+    for link in urls:
+        prefix = f"https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v{VERSION}/"
+        if link.startswith(prefix):
+            dest = (root / unquote(link[len(prefix) :])).resolve()
+            ok(dest.is_relative_to(root) and dest.is_file(), link)
     if (out / "citations.json").exists():
         ok(urls == {r["url"] for r in get("citations")}, "citation coverage")
     ok(
@@ -347,6 +379,7 @@ def verify():
     print("PASS registers, periodic witnesses and", checked, "pinned local links")
     for cmd in [
         ["edition.py"],
+        ["review.py"],
         ["tests/contracts.py"],
         ["formal/replay.py", "--records"],
         ["examples/ratios.py"],

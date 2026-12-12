@@ -1,0 +1,300 @@
+[
+  {
+    "id": "F01",
+    "kind": "Interval upper bounds",
+    "date": "2023",
+    "title": "Kelley & Meka · Bloom & Sisask",
+    "status": "Outside benchmark",
+    "summary": "Kelley and Meka obtained a log-power loss for triples. Bloom and Sisask give a printed 1/9 power.",
+    "scope": "The project audits constants and arguments. It has no stronger unconditional power in the audited sources.",
+    "sources": [
+      "https://arxiv.org/abs/2302.05537v6",
+      "https://arxiv.org/abs/2309.02353"
+    ]
+  },
+  {
+    "id": "F02",
+    "kind": "Interval upper bounds",
+    "date": "2026",
+    "title": "Rushil Raghavan",
+    "status": "Manuscript",
+    "summary": "For triples the manuscript gives a sixth root of log N / log log N in the exponential loss.",
+    "scope": "The 0thernes objection concerns an auxiliary printed statement. The main conclusion and proposed repair need their own checks.",
+    "sources": [
+      "https://arxiv.org/pdf/2603.27045v3#page=2",
+      "https://arxiv.org/pdf/2603.27045v3#page=19",
+      "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9/README.md"
+    ]
+  },
+  {
+    "id": "F03",
+    "kind": "Interval upper bounds",
+    "date": "2017–2024",
+    "title": "Green & Tao · Leng, Sah & Sawhney",
+    "status": "Outside benchmark",
+    "summary": "Separate work treats four terms and longer progressions. The general longer-length argument uses a power of log log N.",
+    "scope": "Compare the decay scale, length range and hypotheses separately. Finite tables cannot outrank such estimates.",
+    "sources": [
+      "https://arxiv.org/abs/1705.01703",
+      "https://arxiv.org/abs/2312.10776v2",
+      "https://arxiv.org/abs/2402.17995v2"
+    ]
+  },
+  {
+    "id": "F04",
+    "kind": "Interval upper bounds",
+    "date": "Sep–Oct 2026",
+    "title": "OpenAI · Quasipolynomial Bounds for Arithmetic Progressions",
+    "status": "Manuscript",
+    "summary": "The manuscript states a positive power of log N for each fixed k ≥ 3.",
+    "scope": "The manuscript has a stronger decay scale than a power of log log N. Its Lean conclusion uses (log log N) to a power above one. The selected comparator checks a reciprocal-sum consequence.",
+    "sources": [
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Model.lean#L31-L42",
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L24-L39",
+      "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/159.md"
+    ]
+  },
+  {
+    "id": "F05",
+    "kind": "Constructions",
+    "date": "2024",
+    "title": "Elsholtz, Hunter, Proske & Sauermann",
+    "status": "Outside benchmark",
+    "summary": "A two-dimensional block yields the coefficient 2.666539014 in the base-two triple comparison.",
+    "scope": "The common paper supersedes separate early manuscripts. A smaller coefficient improves this lower construction at fixed power.",
+    "sources": [
+      "https://arxiv.org/abs/2406.12290"
+    ]
+  },
+  {
+    "id": "F06",
+    "kind": "Constructions",
+    "date": "30 Nov 2026",
+    "title": "Elsholtz & Roth",
+    "status": "Manuscript",
+    "summary": "An iterative torus construction reaches a coefficient below 2.60685.",
+    "scope": "The tower method predates the later public coefficient refinements.",
+    "sources": [
+      "https://arxiv.org/abs/2611.40206"
+    ]
+  },
+  {
+    "id": "F07",
+    "kind": "Constructions",
+    "date": "Dec 2026",
+    "title": "LaVerdi & Kawane",
+    "status": "Reported values",
+    "summary": "The catalogue entries give 2.5857265253 and 2.5856858564 for triples.",
+    "scope": "The apparent gain against these values spans different constructions. The closer benchmark is the two-state witness.",
+    "sources": [
+      "https://github.com/alexanderlvdi/baku-verified-results/blob/c46e51b3626e2715a30a9e473239b3e1e921883b/17-behrend-apex-notch-25857/PROOF_COMPLETE.md",
+      "https://doi.org/10.5281/zenodo.25081227",
+      "https://teorth.github.io/optimizationproblems/constants/4c.html"
+    ]
+  },
+  {
+    "id": "F08",
+    "kind": "Constructions",
+    "date": "Dec 2026",
+    "title": "Strijker",
+    "status": "Separate construction",
+    "summary": "A four-term construction distinguishes a formal threshold 2.50735 and a numerical certificate 2.50725.",
+    "scope": "Compare the length and bridge explicitly before treating the same operator as a triple result.",
+    "sources": [
+      "https://github.com/dhrstrijker/roth-cone-tower-diamond/tree/3eafa7520bcba2c56e42603ef81edb311c1f1283"
+    ]
+  },
+  {
+    "id": "F09",
+    "kind": "Constructions",
+    "date": "10 Dec 2026",
+    "title": "Deldor14 & Danil Pokulevskii (555tery)",
+    "status": "Shared prior work",
+    "summary": "The construction, displacement and tighter allowance lead to 2.505367166896817 on the same witness.",
+    "scope": "Credit both prior contributors before measuring the final change. The remaining numerical gap is tiny.",
+    "sources": [
+      "https://github.com/Deldor14/open-math-agents/blob/901dc30a656092214809e79071587d9303dc5f4b/research/erdos142-geometry-dossiers/two-state-window/Displacement.md",
+      "https://github.com/555tery/quandle-orbit-series/tree/091d255a21a654eb91e83e3b72af43c7ea3cafca/behrend-constant-2505367",
+      "https://github.com/555tery/quandle-orbit-series/issues/78#issuecomment-7586641111"
+    ]
+  },
+  {
+    "id": "F10",
+    "kind": "Constructions",
+    "date": "Dec 2026",
+    "title": "0thernes · two-state comparison",
+    "status": "Conditional",
+    "summary": "A proposed 2.50536707966 lowers the nearest listed same-witness coefficient by about 0.00000348%.",
+    "scope": "The finite and operator checks leave geometric and integer transfers to the argument in the paper. No new exponent follows.",
+    "sources": [
+      "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope",
+      "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/Certificate.lean"
+    ]
+  },
+  {
+    "id": "F11",
+    "kind": "Constructions",
+    "date": "2011–2026",
+    "title": "O’Bryant · Hunter · 0thernes",
+    "status": "Project improvement",
+    "summary": "For five terms the project computes 5.419596929 at power 1/3, down from the explicit coefficient 6 and its own earlier 5.51744584.",
+    "scope": "The improvement against 6 is 9.67% of a coefficient. Hunter announced an improvement too. This comparison establishes no priority.",
+    "sources": [
+      "https://arxiv.org/abs/0811.3057v3",
+      "https://arxiv.org/pdf/2401.16106v3#page=11",
+      "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/five_blocks",
+      "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/Bound.lean"
+    ]
+  },
+  {
+    "id": "F12",
+    "kind": "Finite comparisons",
+    "date": "2018–2026",
+    "title": "Cariboni, OEIS & Ergezer",
+    "status": "Outside benchmark",
+    "summary": "The triple table reaches r₃(211) = 43. Cariboni already supplied a 43-point example at 209. Ergezer’s later 212 campaign leaves a 43–44 bracket.",
+    "scope": "The project rechecks a particular lower witness. Replaying an example cannot close the unresolved upper cases.",
+    "sources": [
+      "https://oeis.org/A003002/a003002.txt",
+      "https://oeis.org/A003002/b003002.txt",
+      "https://arxiv.org/abs/2606.04016",
+      "https://zenodo.org/records/21413746",
+      "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/witness211"
+    ]
+  },
+  {
+    "id": "F13",
+    "kind": "Finite comparisons",
+    "date": "2009–2010",
+    "title": "Raff & Zeilberger",
+    "status": "Outside benchmark",
+    "summary": "Their printed table contains 52 exact cells over k = 3 through 10.",
+    "scope": "The paper’s supplementary periodic examples have a different proof status from the exact printed entries.",
+    "sources": [
+      "https://arxiv.org/pdf/0907.2831v2#page=2",
+      "https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/szemeredi.html"
+    ]
+  },
+  {
+    "id": "F14",
+    "kind": "Finite comparisons",
+    "date": "12 Dec 2026",
+    "title": "0thernes · bounded steps",
+    "status": "Coverage gain",
+    "summary": "The audited 226 cells include those 52 matches and 174 additional cells. That is 4.35 times the printed table size.",
+    "scope": "Every cell has matching upper and lower evidence. Shared constant ranges mean the count cannot be read as separate discoveries.",
+    "sources": [
+      "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/BOUND_ZOO.csv",
+      "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/v023_frontier_chain"
+    ]
+  },
+  {
+    "id": "F15",
+    "kind": "Finite comparisons",
+    "date": "4 Jan 2025",
+    "title": "Elsholtz, Führer, Füredi, Kovács, Pach, Simon & Velich",
+    "status": "Outside benchmark",
+    "summary": "In AG(3,5) the published interval was 70–73, including the explicit lower construction.",
+    "scope": "The paper and its figure are the starting point for attribution. A better ceiling differs from finding the lower set.",
+    "sources": [
+      "https://link.springer.com/article/10.1007/s10998-024-00617-x",
+      "https://arxiv.org/pdf/2310.03382v2#page=15"
+    ]
+  },
+  {
+    "id": "F16",
+    "kind": "Finite comparisons",
+    "date": "6–7 Dec 2026",
+    "title": "Gemini Carbon · Justin Bronder",
+    "status": "Outside benchmark",
+    "summary": "A plane-counting argument lowers the affine ceiling to 72.",
+    "scope": "The manuscript dates from 6 December. The 7 December submission precedes the project’s upper computation.",
+    "sources": [
+      "https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd",
+      "https://github.com/Aargau/r5-f5-3-upper-bound"
+    ]
+  },
+  {
+    "id": "F17",
+    "kind": "Finite comparisons",
+    "date": "11 Dec 2026",
+    "title": "Alexander Stephen Donahue · Codex assistance",
+    "status": "Candidate closure",
+    "summary": "The reported exclusion of 71 would give exactly 70 points in AG(3,5).",
+    "scope": "Both searches depend on the same geometric reduction. The three included Lean files cover only named parts.",
+    "sources": [
+      "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five",
+      "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five"
+    ]
+  },
+  {
+    "id": "F18",
+    "kind": "Finite comparisons",
+    "date": "5 Dec 2026",
+    "title": "Igor Silva",
+    "status": "Distinct problem",
+    "summary": "The preprint reports a cyclic maximum of 31 for four terms modulo 101 and classifies 16 affine classes.",
+    "scope": "The 31-site interval witness at N = 76 trails the interval maximum of 35. Modular and interval progressions obey different rules.",
+    "sources": [
+      "https://hexagonmath.org/pdf/2612.00512v1",
+      "https://oeis.org/A003003/b003003.txt"
+    ]
+  },
+  {
+    "id": "F19",
+    "kind": "Formalization & status",
+    "date": "1980–1981",
+    "title": "Paul Erdős",
+    "status": "Original question",
+    "summary": "Find an explicit asymptotic equivalent for the progression-free maximum.",
+    "scope": "The target is a ratio tending to one. None of the finite computations supplies this.",
+    "sources": [
+      "https://www.renyi.hu/~p_erdos/1980-03.pdf#page=4",
+      "https://www.renyi.hu/~p_erdos/1981-16.pdf#page=4",
+      "https://github.com/teorth/erdosproblems/blob/aa28384f2d466afbbd8b615f5d867517958f97e2/data/problems.yaml#L2622-L2639"
+    ]
+  },
+  {
+    "id": "F20",
+    "kind": "Formalization & status",
+    "date": "28 Nov 2026",
+    "title": "richardsondx · Left to Solve",
+    "status": "Statement mismatch",
+    "summary": "The platform records a checked Lean proof for a version it marks as mis-stated.",
+    "scope": "A soft maximum can satisfy the formal requirement while the original asymptotic problem remains open.",
+    "sources": [
+      "https://lefttosolve.com/p/Erdos142.erdos_142",
+      "https://github.com/lefttosolve2/open-math-agents/pull/14031"
+    ]
+  },
+  {
+    "id": "F21",
+    "kind": "Formalization & status",
+    "date": "Dec 2026",
+    "title": "Is It Solved? · aiXiv",
+    "status": "Tracker",
+    "summary": "Both list the original problem as unresolved. Their lists of recent work differ.",
+    "scope": "A platform entry records activity or a claim. Follow the underlying research before awarding credit.",
+    "sources": [
+      "https://isitsolved.com/erdos/142",
+      "https://aixiv.online/problems/erdos-142"
+    ]
+  },
+  {
+    "id": "F22",
+    "kind": "Counting",
+    "date": "2016–2026",
+    "title": "Balogh, Liu & Sharifzadeh · Morris, Ortega & Rué · Pollard · Yang",
+    "status": "Related question",
+    "summary": "These works address the number of progression-free subsets. Infinite subsequences and density-one sets of lengths have distinct quantifiers.",
+    "scope": "An estimate counting all sets does not give an explicit asymptotic formula for their maximum size.",
+    "sources": [
+      "https://arxiv.org/abs/1605.03172",
+      "https://arxiv.org/abs/2607.17746",
+      "https://projectdiderot.com/papers/4d2b4f71-0035-4612-a67e-d0ed7ff74d7d",
+      "https://arxiv.org/pdf/2611.39808#page=21",
+      "https://github.com/tianchi-yang/tianchi-yang.github.io/blob/ed337de7f734c1159af4c79864a0122cf1dc4fc6/papers/counting-sets-without-arithmetic-progressions.pdf"
+    ]
+  }
+]

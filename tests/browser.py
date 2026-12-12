@@ -99,11 +99,86 @@ def run(base):
             p.goto(base + "Atlas.html#roadmap?q=%3D21")
             p.wait_for_function("document.querySelector('#q').value==='=21'")
             check("Five-term group cap" in p.inner_text("#rows"), "direct decision")
+            # Iterate every comparison and verify every source and exact-id link.
+            compared = json.loads((root / "data/comparisons.json").read_bytes())
+            topics = p.locator("#areas button")
+            seen = set()
+            for i in range(topics.count()):
+                topics.nth(i).click()
+                check(p.is_disabled("#fieldBack"), "at first contribution")
+                for j in range(p.locator("#people option").count()):
+                    key = p.input_value("#people")
+                    row = next(r for r in compared if r["id"] == key)
+                    check(
+                        key not in seen and row["title"] == p.inner_text("#account h3"),
+                        key,
+                    )
+                    seen.add(key)
+                    check(
+                        p.eval_on_selector_all(
+                            "#account a", "els=>els.map(e=>e.getAttribute('href'))"
+                        )
+                        == row["sources"],
+                        key,
+                    )
+                    check(
+                        p.evaluate(
+                            "document.documentElement.scrollWidth<=innerWidth+1"
+                        ),
+                        ("comparison overflow", key),
+                    )
+                    if j + 1 < p.locator("#people option").count():
+                        p.click("#fieldNext")
+                check(p.is_disabled("#fieldNext"), "at last contribution")
+            check(len(seen) == len(compared) == 22, "comparison coverage")
+            p.click("#account button")
+            check(
+                p.input_value("#q") == "=F22" and p.locator(".result").count() == 1,
+                "field lookup",
+            )
+            p.click("#reviewLink")
+            p.wait_for_function(
+                "document.getElementById('count').textContent.endsWith('of 30')"
+            )
+            p.fill("#q", "=T30")
+            p.click("article:first-child summary")
+            check("B45" in p.inner_text("#rows"), "review controls")
+            p.click("#allDecisions")
+            check(
+                p.input_value("#q") == "" and "of 28" in p.inner_text("#count"),
+                "reset navigation",
+            )
+            if width < 901:
+                check(p.is_visible("#mobileGroup"), "mobile chooser absent")
+                p.select_option("#mobileGroup", "cutoffs")
+            else:
+                p.click('[data-key="cutoffs"]')
+            p.fill("#q", "=6/11")
+            check(
+                "58/89" in p.inner_text("#rows") and p.locator(".result").count() == 1,
+                "cutoff id",
+            )
+            p.fill("#q", "=undefined")
+            check(p.locator(".result").count() == 0, "missing id leak")
+            p.goto(base + "Atlas.html#comparisons?q=&page=9999&status=missing")
+            p.wait_for_function(
+                "document.getElementById('count').textContent.includes('17–22')"
+            )
+            check(
+                p.input_value("#filter") == "" and p.is_disabled("#next"),
+                "bad saved filter",
+            )
+            p.goto(base + "Atlas.html#comparisons?q=%3DF09")
+            p.wait_for_function("document.getElementById('q').value==='=F09'")
+            check("Deldor14" in p.inner_text("#rows"), "credit missing")
+            p.locator("#clear").focus()
+            p.keyboard.press("Enter")
+            check(p.input_value("#q") == "", "keyboard clear")
             check(not errors, errors)
             p.close()
         browser.close()
     print(
-        "PASS verification lab, quiz, negative examples, deep links and both local exports at 390 and 1440"
+        "PASS 22 comparisons, 30-tier navigation, quiz, witnesses, keyboard, deep links and exports at 390 and 1440"
     )
 
 

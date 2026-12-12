@@ -9,10 +9,18 @@ from urllib.error import HTTPError
 from urllib.parse import unquote, urlsplit
 from urllib.request import Request, urlopen
 
-from prepare import get, paths, repos, root, save
+from prepare import VERSION, get, paths, repos, root, save
 
 
 def inspect(url):
+    prefix = (
+        f"https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v{VERSION}/"
+    )
+    if url.startswith(prefix):
+        dest = (root / unquote(url.split(prefix)[1])).resolve()
+        if not dest.is_relative_to(root) or not dest.is_file():
+            raise ValueError(url)
+        return "Edition path"
     parts = unquote(urlsplit(url).path).split("/")
     for key, (repo, pin) in repos.items():
         if len(parts) >= 5 and parts[1:3] == ["0thernes", repo] and parts[4] == pin:
@@ -65,7 +73,7 @@ if __name__ == "__main__":
 
     print(Counter(x["result"] for x in records))
     for x in records:
-        if x["result"] not in ("Pinned path", "200"):
+        if x["result"] not in ("Pinned path", "Edition path", "200"):
             print(x)
     if "--write" in sys.argv:
         save("citations", records)

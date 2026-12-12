@@ -142,6 +142,18 @@ def edition():
             == {".lean": (1435, 1046), ".pdf": (212, 141), "": (6499, 5014)}[suffix],
             suffix,
         )
+    comparisons = data("comparisons")
+    require(
+        len(comparisons) == 22 and len({r["kind"] for r in comparisons}) == 5,
+        "field coverage",
+    )
+    for i, r in enumerate(comparisons, 1):
+        require(
+            r["id"] == f"F{i:02d}"
+            and r["sources"]
+            and all(s.startswith("https://") for s in r["sources"]),
+            r["id"],
+        )
     for n in [
         "findings",
         "bounds",
