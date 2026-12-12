@@ -35,9 +35,9 @@
       "note": "Purpose, active status, short examples, local opening and the rendered atlas preview."
     },
     "A02": {
-      "status": "partial",
+      "status": "done",
       "evidence": "README.md",
-      "note": "Live GitHub badges and metadata vary with the hosting service. Verify public rendering separately."
+      "note": "Two local badges and a passing GitHub workflow. About includes the live reading copy and 17 topics."
     },
     "A03": {
       "status": "done",
@@ -75,9 +75,9 @@
       "note": "Default checks use Python 3.12 and include adversarial fixtures. Full mode also inspects rendered outputs."
     },
     "A10": {
-      "status": "partial",
+      "status": "done",
       "evidence": ".github/workflows/verify.yml",
-      "note": "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external."
+      "note": "Public main run 48981922137 passed on Windows and Ubuntu, with deployment. The live reader matched the source and passed the browser checks."
     },
     "A11": {
       "status": "partial",
@@ -90,9 +90,9 @@
       "note": "Raw checkpoints, local environments and transient builds excluded. Release deliverables are intentional tracked files."
     },
     "A13": {
-      "status": "done",
+      "status": "partial",
       "evidence": ".gitattributes",
-      "note": "Checkout preserves upstream hashes. Linguist excludes generated exhibits. Editor settings are versioned."
+      "note": "Seven hash-bound native verification kit sources retain mixed line endings to preserve run evidence. Byte-preserving checkout is intentional."
     },
     "A14": {
       "status": "done",
@@ -120,9 +120,9 @@
       "note": "Three structured forms. The live issue chooser depends on the default branch."
     },
     "A19": {
-      "status": "partial",
+      "status": "done",
       "evidence": "README.md",
-      "note": "Live GitHub badges and metadata vary with the hosting service. Verify public rendering separately."
+      "note": "Two local badges and a passing GitHub workflow. About includes the live reading copy and 17 topics."
     },
     "A20": {
       "status": "done",
@@ -150,9 +150,9 @@
       "note": "Private reporting, repository protections and local screening. No exhaustive third-party security review."
     },
     "A25": {
-      "status": "partial",
+      "status": "done",
       "evidence": ".github/workflows/verify.yml",
-      "note": "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external."
+      "note": "Public main run 48981922137 passed on Windows and Ubuntu, with deployment. The live reader matched the source and passed the browser checks."
     },
     "A26": {
       "status": "partial",
@@ -160,9 +160,9 @@
       "note": "Browser rendering and site preview metadata supplied. The repository social preview is a separate setting."
     },
     "A27": {
-      "status": "partial",
+      "status": "done",
       "evidence": ".github/workflows/verify.yml",
-      "note": "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external."
+      "note": "Public main run 48981922137 passed on Windows and Ubuntu, with deployment. The live reader matched the source and passed the browser checks."
     },
     "A28": {
       "status": "n/a",
@@ -210,9 +210,9 @@
       "note": "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external."
     },
     "A37": {
-      "status": "partial",
+      "status": "done",
       "evidence": "docs/operations.md",
-      "note": "Local verification, recovery and file budgets documented. No continuous monitoring or second archive service assumed."
+      "note": "The portable contract tests publish both uncompressed sizes and advisory limits on each CI run."
     },
     "A38": {
       "status": "partial",
@@ -220,7 +220,7 @@
       "note": "Keyboard controls, reduced motion, text alternatives and viewport checks. No outside accessibility assessment."
     },
     "A39": {
-      "status": "done",
+      "status": "partial",
       "evidence": "THIRD_PARTY_NOTICES.md",
       "note": "Upstream notices retained. Bundled Lean source, public datasets and adapted controls identified."
     },
@@ -250,9 +250,9 @@
       "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
     },
     "A45": {
-      "status": "done",
+      "status": "partial",
       "evidence": "docs/privacy.md",
-      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+      "note": "Data fields, handling, local export and removal documented. The browser has no server-side user log to test for redaction."
     },
     "B01": {
       "status": "partial",
@@ -270,19 +270,19 @@
       "note": "Pinned source and Python dependencies with reproducible checks. Browser fonts, system packages and TeX bundle can vary."
     },
     "B04": {
-      "status": "done",
+      "status": "partial",
       "evidence": "CLAIMS.md",
-      "note": "Lead comparisons have a precise scope, linked evidence, limits and explicit falsifiers."
+      "note": "Lead claims have challenge conditions. No exhaustive per-sentence test and mutation mapping."
     },
     "B05": {
-      "status": "done",
+      "status": "partial",
       "evidence": "CLAIMS.md",
-      "note": "Lead comparisons have a precise scope, linked evidence, limits and explicit falsifiers."
+      "note": "Lead claims have challenge conditions. No exhaustive per-sentence test and mutation mapping."
     },
     "B06": {
-      "status": "done",
-      "evidence": "finite-check/supplement.json",
-      "note": "Independent finite fixtures, differential checks and negative controls. Receipts preserve original counts separately."
+      "status": "partial",
+      "evidence": "tests/browser.py",
+      "note": "Selected invalid residues, numerical domains, search and finite examples are covered. Rejections are not exhaustive."
     },
     "B07": {
       "status": "partial",
@@ -431,7 +431,7 @@
     },
     "B36": {
       "status": "done",
-      "evidence": "SECURITY.md",
+      "evidence": "docs/threat-model.md",
       "note": "Assets, entry points and remaining trust assumptions are documented."
     },
     "B37": {
@@ -465,9 +465,9 @@
       "note": "Lead comparisons have a precise scope, linked evidence, limits and explicit falsifiers."
     },
     "B43": {
-      "status": "done",
+      "status": "partial",
       "evidence": "REPLICATION.md",
-      "note": "Local offline, optional browser and native, and independent checkout levels are separated."
+      "note": "Public clone and cross-platform tests cover the offline suite. Independent full high-cost reproduction remains open."
     },
     "B44": {
       "status": "partial",

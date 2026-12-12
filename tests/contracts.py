@@ -116,6 +116,19 @@ def edition():
     ]:
         records = data(k)
         require(len(records) == len({r["id"] for r in records}) == n, k)
+    for badge, word in [("edition", v), ("license", "Apache 2.0")]:
+        require(
+            word in (root / "docs" / (badge + ".svg")).read_text(encoding="utf8"), badge
+        )
+    for name, limit in [("Atlas.html", 10 * 1024 * 1024), ("Lab.html", 100 * 1024)]:
+        n = (root / name).stat().st_size
+        print(
+            name,
+            n,
+            "bytes, advisory budget",
+            limit,
+            "within" if n <= limit else "above",
+        )
     rows = json.loads((root / "repo.yaml").read_bytes())["items"]
     require(len(rows) == 90, "items")
     for k, row in rows.items():

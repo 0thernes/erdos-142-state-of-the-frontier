@@ -23,9 +23,9 @@ record(
 )
 record(
     "A02 A19",
-    "partial",
+    "done",
     "README.md",
-    "Live GitHub badges and metadata vary with the hosting service. Verify public rendering separately.",
+    "Two local badges and a passing GitHub workflow. About includes the live reading copy and 17 topics.",
 )
 record(
     "A06",
@@ -52,7 +52,7 @@ record(
     "Default checks use Python 3.12 and include adversarial fixtures. Full mode also inspects rendered outputs.",
 )
 record(
-    "A10 A11 A25 A27 A36",
+    "A11 A36",
     "partial",
     ".github/workflows/verify.yml",
     "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external.",
@@ -65,9 +65,9 @@ record(
 )
 record(
     "A13",
-    "done",
+    "partial",
     ".gitattributes",
-    "Checkout preserves upstream hashes. Linguist excludes generated exhibits. Editor settings are versioned.",
+    "Seven hash-bound native verification kit sources retain mixed line endings to preserve run evidence. Byte-preserving checkout is intentional.",
 )
 for i, p in {
     "14": "CONTRIBUTING.md",
@@ -83,7 +83,6 @@ for i, p in {
     "33": ".env.example",
     "43": "examples/README.md",
     "44": "docs/faq.md",
-    "45": "docs/privacy.md",
 }.items():
     record(
         "A" + i,
@@ -128,7 +127,7 @@ record(
     "All ten issue classes are present alongside review-specific labels.",
 )
 record(
-    "A34 A35 A37",
+    "A34 A35",
     "partial",
     "docs/operations.md",
     "Local verification, recovery and file budgets documented. No continuous monitoring or second archive service assumed.",
@@ -141,7 +140,7 @@ record(
 )
 record(
     "A39",
-    "done",
+    "partial",
     "THIRD_PARTY_NOTICES.md",
     "Upstream notices retained. Bundled Lean source, public datasets and adapted controls identified.",
 )
@@ -158,13 +157,13 @@ record(
     "Pinned source and Python dependencies with reproducible checks. Browser fonts, system packages and TeX bundle can vary.",
 )
 record(
-    "B04 B05 B41 B42",
+    "B41 B42",
     "done",
     "CLAIMS.md",
     "Lead comparisons have a precise scope, linked evidence, limits and explicit falsifiers.",
 )
 record(
-    "B06 B08 B12",
+    "B08 B12",
     "done",
     "finite-check/supplement.json",
     "Independent finite fixtures, differential checks and negative controls. Receipts preserve original counts separately.",
@@ -214,7 +213,7 @@ record(
 record(
     "B36",
     "done",
-    "SECURITY.md",
+    "docs/threat-model.md",
     "Assets, entry points and remaining trust assumptions are documented.",
 )
 record(
@@ -237,9 +236,42 @@ record(
 )
 record(
     "B43",
-    "done",
+    "partial",
     "REPLICATION.md",
-    "Local offline, optional browser and native, and independent checkout levels are separated.",
+    "Public clone and cross-platform tests cover the offline suite. Independent full high-cost reproduction remains open.",
+)
+
+
+record(
+    "A10 A25 A27",
+    "done",
+    ".github/workflows/verify.yml",
+    "Public main run 48981922137 passed on Windows and Ubuntu, with deployment. The live reader matched the source and passed the browser checks.",
+)
+record(
+    "A45",
+    "partial",
+    "docs/privacy.md",
+    "Data fields, handling, local export and removal documented. The browser has no server-side user log to test for redaction.",
+)
+record(
+    "B04 B05",
+    "partial",
+    "CLAIMS.md",
+    "Lead claims have challenge conditions. No exhaustive per-sentence test and mutation mapping.",
+)
+record(
+    "B06",
+    "partial",
+    "tests/browser.py",
+    "Selected invalid residues, numerical domains, search and finite examples are covered. Rejections are not exhaustive.",
+)
+
+record(
+    "A37",
+    "done",
+    "docs/operations.md",
+    "The portable contract tests publish both uncompressed sizes and advisory limits on each CI run.",
 )
 
 

@@ -6,6 +6,13 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent
 commands = {
+    "setup": [
+        [
+            "-c",
+            "import sys, pathlib, csv, json, hashlib; sys.exit(0 if sys.version_info >= (3,12) else 'Python 3.12 or later is required')",
+        ]
+    ],
+    "reproduce": [["verify.py"]],
     "test": [["verify.py"]],
     "full": [["verify.py", "--full"]],
     "build": [["prepare.py"], ["build.py"], ["paper/build.py"]],

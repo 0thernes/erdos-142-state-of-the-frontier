@@ -2,6 +2,8 @@
 
 The edition has three levels of verification. Each answers a different question. Use Python 3.12 with UTF-8 enabled and run the commands from the package root. On Windows, `py -3.12` can replace `python`. Leave optimization disabled. The source collection tools use assertions.
 
+For a clean, dependency-free portable run, use `python -B tasks.py setup` to check the interpreter and `python -B tasks.py reproduce` for the same checks as the test recipe. Rendering dependencies and long computations are separate.
+
 ## What changed for 1.1.0
 
 The [seven-page paper](WhitePaper.pdf) has an [editable TeX project](paper/README.md). The [lab](Lab.html) adds six interactive investigations and 12 questions. For desktop and mobile browser tests including the period-27 regression, the D = 12 boundary, answer key and both export buttons use `python -B tests/browser.py`. Use [the dossier](Dossier.md) for hypotheses and [corrections](Corrections.md) for the historical record.

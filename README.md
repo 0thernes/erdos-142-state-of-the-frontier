@@ -1,8 +1,8 @@
 # Erdős 142 · State of the frontier
 
 [![Offline checks](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml/badge.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml)
-[![Edition 1.1.0](https://img.shields.io/badge/edition-1.1.0-146358)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.1.0)
-[![Apache 2.0](https://img.shields.io/badge/original_material-Apache_2.0-244268)](LICENSE)
+[![Edition 1.1.0](docs/edition.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.1.0)
+[![Apache 2.0](docs/license.svg)](LICENSE)
 
 This atlas compares the 0thernes collaboration’s work on arithmetic progressions with the closest bounds we could document, and gives readers the examples, tests and sources needed to challenge the comparison.
 
@@ -10,7 +10,7 @@ This atlas compares the 0thernes collaboration’s work on arithmetic progressio
 
 **Erdős #142 remains open.** The clearest candidate for a strict advance is a maximum of 70 in a finite space of 125 points. In intervals, the project proves that doubling the available length increases the maximum size by a definite factor. A formula asymptotic to that size still eludes us.
 
-[**Explore the atlas**](https://0thernes.github.io/erdos-142-state-of-the-frontier/) · [**Try the lab**](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) · [**Download the offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.1.0/Erdos142-Frontier-v1.1.0.zip) · [**Quickstart**](#quickstart) · [**Limitations**](#limitations)
+[**Explore the atlas**](https://0thernes.github.io/erdos-142-state-of-the-frontier/) · [**Try the lab**](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) · [**Download the offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.1.0/Erdos142-Frontier-v1.1.0.zip) · [**Quickstart**](#quickstart) · [**Usage**](#usage) · [**Limitations**](#limitations)
 
 | Start with a question | Read or use |
 |---|---|
@@ -83,11 +83,11 @@ The following six lines are the complete saved axiom reports for the three [incl
 
 ## Limitations
 
-This is a dated sample of public research. It does not measure a world ranking, a percentage solved or a time lead. The 21 selected replays do not verify every theorem in the archive. Both upper searches share a geometric reduction. The browser checks use Chromium at two widths. Native mobile browsers, Safari, Firefox and a full macOS build remain untested in this edition. [Limitations](LIMITATIONS.md), [errata](ERRATA.md) and the [scholarly review](docs/SCHOLARLY_REVIEW.md) describe the evidence still needed.
+This is a dated sample of public research. It does not measure a world ranking, a percentage solved or a time lead. The 21 selected replays do not verify every theorem in the archive. Both upper searches share a geometric reduction. GitHub Actions ran the portable checks on [Ubuntu 24.04 and Windows Server 2025](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/runs/48981922137). The reader interface is in English. The browser checks use Chromium at two widths. Native mobile browsers, Safari, Firefox and a full macOS build remain untested in this edition. [Limitations](LIMITATIONS.md), [errata](ERRATA.md) and the [scholarly review](docs/SCHOLARLY_REVIEW.md) describe the evidence still needed.
 
 ## Working with the project
 
-[Changes](CHANGELOG.md) · [Versions](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases) · [Activity](https://github.com/0thernes/erdos-142-state-of-the-frontier/activity) · [Review issues](https://github.com/0thernes/erdos-142-state-of-the-frontier/milestone/2) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Privacy](docs/privacy.md)
+[Changes](CHANGELOG.md) · [Versions](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases) · [Activity](https://github.com/0thernes/erdos-142-state-of-the-frontier/activity) · [Review issues](https://github.com/0thernes/erdos-142-state-of-the-frontier/milestone/2) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Privacy](docs/privacy.md) · [Threats and checks](docs/threat-model.md)
 
 The [14 supplemental inputs](data/inputs.json) informed the lab, historical corrections and review process. The [90 repository checks](data/checklist.csv) and [43 research questions](data/release-review.json) record what was demonstrated and what remains pending. A check on a file is distinct from an expert endorsement.
 
