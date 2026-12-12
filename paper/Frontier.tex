@@ -1,0 +1,305 @@
+% SPDX-License-Identifier: Apache-2.0
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,top=26mm,bottom=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,hyperref}
+\definecolor{ink}{HTML}{113641}
+\definecolor{deep}{HTML}{006454}
+\definecolor{gold}{HTML}{954415}
+\hypersetup{colorlinks=true,urlcolor=deep,linkcolor=deep,citecolor=deep,
+pdftitle={Erdos 142: A finite frontier and the distance to an asymptotic},
+pdfauthor={Alexander Stephen Donahue and the 0thernes collaboration}}
+\input{edition.tex}
+\newcommand{\F}{\mathbb F_5}
+\newcommand{\G}{\mathrm{AG}(3,5)}
+\newcommand{\src}[2]{\href{https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v\edition/#1}{#2}}
+\newcommand{\pin}[2]{\href{https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/#1}{#2}}
+\newcommand{\banner}[1]{\noindent\textcolor{deep}{\sffamily\bfseries\small ERD\H OS 142\quad / \quad #1}\hfill
+{\sffamily\small 12 DEC 2026\quad / \quad \edition}\par
+\vspace{-4pt}\noindent\textcolor{ink}{\rule{\linewidth}{1.2pt}}\par}
+\newcommand{\partpage}[2]{\clearpage\banner{#1}\vspace{2mm}{\color{ink}\sffamily\bfseries\LARGE #2\par}\vspace{2mm}}
+\newcommand{\topic}[1]{\par\medskip{\sffamily\bfseries\color{deep}#1}\par\nobreak}
+\newcommand{\markline}[1]{\par\medskip{\color{gold}\sffamily\bfseries #1}\par}
+\newcommand{\blk}{\makebox[9pt]{\textcolor{deep}{$\bullet$}}}
+\newcommand{\emp}{\makebox[9pt]{\textcolor{gray}{$\circ$}}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{ink}
+\banner{RESEARCH REVIEW}
+{\fontsize{27}{31}\selectfont\bfseries A finite frontier and the distance\\to an asymptotic\par}
+{\large Progression-free sets in affine space and integer intervals\par}
+\medskip
+\href{https://orcid.org/0009-0006-8168-9648}{Alexander Stephen Donahue}
+and the 0thernes research collaboration\\
+Independent Researcher, Spokane, Washington\quad $\cdot$ \quad Unrefereed review
+\topic{Abstract}
+How large can a subset of $N$ consecutive integers be if it contains no
+arithmetic progression of length $k$? The strongest exact comparison
+in this review concerns a related finite problem. A known set of 70 points
+in $\G$ contains no full line. The published upper bound of 73 fell to 72
+in a December manuscript. We examine a project calculation excluding
+71. A separate enumeration of planar masks recovers the necessary
+weight minima. Two overlapping searches returned zero candidates. The
+conclusion depends on the coverage of a shared reduction. We describe
+what can be checked independently, quantify two changes to construction
+coefficients, and explain why these results leave the interval asymptotic open.
+\topic{What an answer would predict}
+For fixed $k\ge3$, let $r_k(N)$ be the maximum size of $A\subseteq
+\{1,\ldots,N\}$ with no $a,a+d,\ldots,a+(k-1)d$ in $A$ for $d>0$.
+The aim is an independently specified $f_k$ with $r_k(N)/f_k(N)\to1$
+\cite{erdos}. For $D_k=\log_2(N/r_k(N))$ this requires an additive
+$o(1)$ error in the predicted deficit. Even an error of one bit allows
+a factor of two in cardinality. A leading term for $D_k$ need not meet
+this requirement.
+\topic{Study design}
+We compare like definitions at dated source revisions. We distinguish
+a lower witness, a computational exclusion, a formally checked implication
+and a written transfer. A smaller coefficient improves a construction at
+the same power and logarithm base. A larger verified range alone says
+nothing about the limiting law.
+\medskip\par
+{\small\textbf{MSC 2020.} 11B25, 05B25, 05D05.\quad
+\textbf{Keywords.} Arithmetic progressions, blocking sets, reproducibility.\\
+\textbf{Companions.} \src{Report.md}{Comparative report}\quad
+\src{Dossier.md}{Decision register}\quad
+\src{REPLICATION.md}{Replication guide}.}
+\partpage{01 \quad FINITE GEOMETRY}{One exclusion would settle the finite case}
+A line in $\F^3$ has the form $\{a+td:t\in\F\}$ for $d\ne0$.
+There are $(125-1)/4=31$ directions, each with 25 lines. Every pair
+of distinct points determines exactly one of the 775 lines.
+A set is line-free if its complement meets every line. Such a complement
+is called a blocker.
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Source & Line-free maximum & Minimum blocker\\
+\midrule
+Elsholtz et al.\ \cite{elsholtz} & $70$--$73$ & $52$--$55$\\
+Bronder / Gemini Carbon \cite{bronder} & $70$--$72$ & $53$--$55$\\
+Project computation \cite{project} & $70$ & $55$\\
+\bottomrule
+\end{tabular}
+\end{center}
+If a line-free set of at least 71 points exists, choose 71 of them. Their
+complement is a 54-point blocker. Conversely the complement of any such
+blocker is line-free. The relevant computation therefore needs just one
+cardinality.
+\topic{A checkable lower example}
+\begin{center}
+\input{planes.tex}
+\end{center}
+\textbf{Figure 1.} Each panel fixes $z$, with $x$ increasing to the right
+and $y$ increasing upwards. Filled positions give the earlier example
+from Figure 4 of \cite{elsholtz}. The five integer masks use bit $x+5y$.
+The supplied reproduction uses these same masks and counts occupied
+sites on every line.
+\[
+\begin{array}{c|rrrrrr}
+\text{occupied sites} &0&1&2&3&4&5\\ \hline
+\text{line count}&35&40&225&220&255&0
+\end{array}
+\]
+The row sums to 775 and the first moment is $2170=70\cdot31$.
+The second factorial moment is $4830=70\cdot69$. These checks detect
+some transcription errors. Only the zero in the final column certifies
+the required avoidance. Forbidding four selected sites per line would
+be a different question.
+\markline{Attribution}
+The 70-point construction predates the project. The proposed advance is
+the matching upper bound. The Heisenberg formulation follows through a
+coordinate bijection and counts as the same result.
+\partpage{02 \quad REDUCTION}{Why at least one section must be large}
+Suppose that $B$ is a blocker with $|B|=54$. For each plane $P$ put
+$s=|P\cap B|$ and let $h_i$ count the lines in $P$ containing $i$ blocker
+points. Write $c=(6,9,7,0,-7)$. The project uses
+\[
+ W(P)=\sum_{i=1}^5 c_i h_i(6s-54-5i).
+\]
+A line containing $i$ blocker points lies in six planes. Its points are
+counted six times, all points outside the line once. Summing $s$ over
+its planes gives $54+5i$. Its total contribution is zero. Summing first
+by lines proves $\sum_P W(P)=0$. This is the incidence argument behind
+the computational reduction.
+\topic{An independent route to the plane bounds}
+The \src{finite-check/planes.cpp}{planar checker} constructs 30 lines
+from point pairs and scans the $2^{25}$ masks, retaining blockers up to size
+15. None has size below nine. At size 15 a line with a single blocker
+point would require $15+5\cdot9=60$ incidences in its pencil, but only
+$54+5=59$ are available. Discarding that case suffices here.
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$s$ & All planar blockers & Retained & Minimum $W$\\
+\midrule
+9&28,375&28,375&$-1650$\\
+10&252,600&252,600&$-705$\\
+11&961,500&961,500&261\\
+12&2,103,000&2,103,000&1,233\\
+13&3,089,000&3,089,000&2,121\\
+14&3,340,500&3,340,500&2,835\\
+15&2,809,700&96,600&3,770\\
+\bottomrule
+\end{tabular}
+\end{center}
+The five planes in each parallel class partition the space. Enumerating
+nondecreasing five-tuples with entries in $[9,15]$ and sum 54 gives a
+minimum sum of the displayed minima of $5$, attained at
+$(9,10,10,10,15)$. If all planes had size at most 15, the 31 parallel
+classes would contribute at least 155, contradicting the incidence
+identity. Some section has at least 16 points. With four other sections
+of size at least nine, the largest has at most 18. This leaves the four
+profiles on the next page.
+\partpage{03 \quad COMPUTATION}{What the two searches actually exclude}
+When at least three sections have size nine, choose three. Every triple
+of distinct levels in $\F$ has a unique midpoint among them. The ten
+endpoint pairs yield ten triples since two different midpoints in the
+same triple would satisfy $3(a-b)=0$. Send the endpoints to $0,1$,
+so the midpoint maps to 3. Interchanging the endpoints exchanges 2 and 4.
+With just two nines, send them to $0,1$. A ten may occupy level 2 by the
+same swap. The largest plane can then lie at 3 or 4.
+\topic{The order of symmetry reduction matters}
+For $p\in\F^2$ one may apply
+$(p,z)\mapsto(Lp+(1-z)u+zv,z)$ with $L\in\mathrm{GL}(2,5)$.
+This translates the first two sections independently. After quotienting
+by translations and a common linear action, the primary program reports
+2,759 ordered representative pairs of nine-point sections. It tests
+every permitted third section. Translating that third section
+independently at this stage could lose a configuration.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Sorted profile & Placements & Triples tested & Hits\\
+\midrule
+$(9,9,9,9,18)$&1&78,286,625&0\\
+$(9,9,9,10,17)$&1&78,286,625&0\\
+$(9,9,9,11,16)$&1&78,286,625&0\\
+$(9,9,10,10,16)$&2&1,393,846,800&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Join positions in the two remaining sections when their transversal misses
+all three fixed sections. Every neighbor of any unoccupied position in one
+section must belong to the blocker in the other. A neighborhood exceeding
+the available budget excludes the branch.
+\topic{Controls and residual dependency}
+The \src{finite-check/search.txt}{primary search} returned zero candidates
+among 1,628,706,675 triples. A planted example preserved two leaves.
+The \src{finite-check/cross.txt}{second implementation} relaxed internal
+conditions in both remaining sections. It found zero hits among
+1,291,738,275 triples and agreed with brute force on 128 controls.
+The searches overlap. The inference to 70 depends on both the mathematical
+coverage and the execution of the exclusion. A missed orbit would reopen
+the argument even without a counterexample.
+\partpage{04 \quad INTERVALS}{What changes when the interval doubles?}
+For actual positive interval lengths the project gives
+\[
+ \frac{r_k(2N)}{r_k(N)}\ge
+ \begin{cases}
+ 160/137 & k=3,\\
+ 3/2 & k\ge4 .
+ \end{cases}
+\]
+The \pin{interval_growth}{54-part construction} improves an earlier
+uniform guarantee of $15/14$. The \pin{five_blocks}{five-block argument}
+gives the second line, sharp at $k=4,N=2$. The proof uses space near
+the right end to accommodate a second set while excluding a progression
+crossing the gap. The fourth term matters. Subadditivity gives an upper
+ratio of two, but neither lower guarantee forces convergence to two.
+\topic{Three terms}
+With $L=\log_2N$, a construction with
+$r_3(N)\ge N2^{-(C+o(1))\sqrt L}$ has natural-log coefficient
+$C\sqrt{\ln2}$. The proposed two-state expression is approximately
+$2.50536707966$ in base two. Against the same-witness comparison
+$2.50536716690$ \cite{geometry} the difference is approximately
+$8.72\cdot10^{-8}$. A comparison against $2.5856858564$ answers a
+different question. The larger saving includes earlier contributors'
+work. The interpolation and integer transfer require separate review.
+\topic{Five terms}
+The project's two-band construction changes the base-two coefficient
+from $6(\log_2(12/7))^{1/3}$ to
+\[
+ C_5=6(\log_2(5/3))^{1/3}=5.419596929\ldots.
+\]
+This is a $1.773\%$ decrease against the previous project expression,
+and $9.673\%$ against the explicit coefficient 6 in \cite{obryant}.
+Both changes keep the exponent $1/3$. The finite inequality and the
+written optimization are different parts of the argument. These
+comparisons do not settle priority over other construction families.
+\topic{The unresolved scale}
+For triples the quantitative claim in \cite{raghavan} and standard
+constructions leave a deficit between sixth-root growth with a
+logarithmic loss and square-root growth. An objection to an auxiliary
+theorem and a proposed repair are documented in
+\src{Dossier.md}{item 24}. The true power remains unresolved.
+\partpage{05 \quad AUDIT}{How a plausible inference can fail}
+\topic{A short remainder can dominate a long block}
+Write $U(n)$ for the full linear round-two relaxation in the
+\pin{atlas_review_20261130}{block study}. A historical argument used
+$U(19)\le 22829073/2500000$ and asserted that every shorter remainder
+has excess over half its length at most one. But $\{1,2,4,5\}$ contains
+no three-term progression. Its integral assignment lifts to feasible
+moments, so $U(5)-5/2\ge3/2$. Even granting the exact value four, the
+resulting bound at length 62 would be
+\[
+ 3(22829073/2500000)+4=31.3948876>31.
+\]
+The step fails. This calculation gives no counterexample to the eventual
+inequality itself. Later certificates address the missing range.
+\topic{A periodic witness proves only one direction}
+Let $A=\{0,1,3,4,9,10,12,13\}$ modulo 27. Every $a,c,b\in A$ has
+$a+c,2b\in[0,26]$. A modular equality therefore lifts to an integer
+equality. Base-three digits are zero or one, so comparison digit by digit
+forces $a=b=c$. The periodic word gives density $8/27$ against positive
+steps at most 26. At step 27 a selected residue repeats. Adding residue
+2 already creates $(0,1,2)$ at step one. Neither check supplies an upper
+bound. See the \src{finite-check/README.md}{finite kit} for the separate
+upper computations.
+\topic{Two different meanings of verified}
+The included Lean modules check the lower example, the right-progression
+coordinate change and arithmetic implications from explicit pencil data.
+The equality claim also depends on geometric interpretation, complete
+case enumeration and execution of the C++ searches.
+Those obligations never enter the lower-example theorem.
+The workbook keeps source labels separate from editorial judgments.
+\markline{A precise falsification test}
+A set of 71 points whose intersection with each of the 775 lines has
+size at most four would immediately refute the proposed upper bound.
+An earlier proof would change the priority assessment while leaving the
+numerical result intact.
+\partpage{06 \quad PROVENANCE}{Evidence and references}
+\topic{Availability and attribution}
+The \src{data/corpus.json}{source manifest} records the three reviewed
+Git trees. Use the \src{CLAIMS.md}{claims ledger} to select a result,
+the \src{formal/README.md}{formal record} to inspect assumptions and
+the \src{REPLICATION.md}{replication instructions} to repeat a check.
+This paper is a synthesis of prior work and computational rechecks.
+It has no independent referee report. Scope and source corrections
+are recorded in \src{ERRATA.md}{the errata register}.
+\topic{Contributions and interests}
+Alexander Stephen Donahue directed the research program. The individual
+authors and collaborators of each study retain their respective credit.
+OpenAI Codex assisted with source comparison, computation, verification,
+drafting and typesetting. The program evaluates work by its own
+contributors. This creates a potential selection bias. Independent
+replication and priority review remain important. The comparison is
+retrospective, with no preregistered sampling or inference protocol.
+\begingroup\small
+\renewcommand{\refname}{Selected primary sources}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{erdos} P. Erd\H os, \href{https://www.renyi.hu/~p_erdos/1981-16.pdf}{Problems and results in additive number theory}, 1981, II.1.
+\bibitem{elsholtz} C. Elsholtz, J. F\"uhrer, E. F\"uredi, B. Kov\'acs,
+P. P. Pach, D. G. Simon and N. Velich,
+\href{https://arxiv.org/pdf/2310.03382v2}{Maximal line-free sets in $\mathbb{F}_p^n$}, Theorem 1.5 and Figure 4.
+\bibitem{bronder} Gemini Carbon, directed by J. Bronder,
+\href{https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd}{line-free sets in affine three-space over five elements}, preprint, 7 December 2026.
+\bibitem{project} A. S. Donahue and collaborators,
+\pin{h5_five}{Five-term right progressions in the Heisenberg group}, project manuscript, 11 December 2026.
+\bibitem{geometry} Deldor14 and 555tery, \href{https://github.com/555tery/quandle-orbit-series/issues/78\#issuecomment-7586641111}{two-state construction and correction}, December 2026. See \pin{tower_envelope}{the project audit}.
+\bibitem{obryant} K. O'Bryant, \href{https://arxiv.org/abs/0811.3057v3}{Sets of integers that do not contain long arithmetic progressions}, 2011. See \pin{scale_stability}{the project comparison}.
+\bibitem{raghavan} \href{https://arxiv.org/pdf/2603.27045v3}{R. Raghavan, Improved Bounds for 3-Progressions, v3}, Theorems 1.4 and 4.9, 2026.
+\end{thebibliography}
+\endgroup
+\end{document}

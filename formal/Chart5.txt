@@ -1,0 +1,1 @@
+'FivePointChart.right_iff_line' depends on axioms: [propext, Quot.sound]

@@ -194,6 +194,17 @@ if __name__=='__main__':
     if '--build' in sys.argv: rebuild()
     if '--repo' in sys.argv: rerun(str(Path(sys.argv[sys.argv.index('--repo')+1]).resolve()))
     data=dict(cutoffs=verify_cutoffs(),planes=plane(),witnesses=gallery(),prime=prime(),digests=transcripts())
-    if '--record' in sys.argv: (here/'receipt.json').write_bytes(serialize(data))
-    else: compare('receipt.json',data)
-    print('PASS', {k:v for k,v in data['cutoffs'].items() if k!='rows'}, data['witnesses'])
+    import independent
+    supplemental = independent.evaluate(sys.modules[__name__])
+    if '--record' in sys.argv:
+        (here/'receipt.json').write_bytes(serialize(data))
+        (here/'supplement.json').write_bytes(serialize(supplemental))
+    else:
+        compare('receipt.json',data)
+        compare('supplement.json',supplemental)
+    print('PASS original receipt', {k:v for k,v in data['cutoffs'].items() if k!='rows'}, data['witnesses'])
+    revised = supplemental['cutoffs']
+    print('PASS 1.1.0 combined upper and lower coverage', revised['both_sides'],
+          'additional cells vs printed baseline',revised['extra_both_sides'],
+          'truth tables',len(supplemental['truth_tables']['rows']),
+          'rejected mutations',len(supplemental['rejected_mutations']))

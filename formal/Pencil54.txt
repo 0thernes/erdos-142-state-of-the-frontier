@@ -1,0 +1,4 @@
+'Pencil54.excludeEight' depends on axioms: [propext, Quot.sound]
+'Pencil54.largePlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil54.fromFlags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil54.fourCases' depends on axioms: [propext, Classical.choice, Quot.sound]
