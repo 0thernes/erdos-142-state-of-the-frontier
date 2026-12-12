@@ -1,0 +1,7 @@
+{
+  "folder": "p9",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "command": "lean -s65536 -j1 -DwarningAsError=true AlmostPeriod.lean",
+  "exit": 0,
+  "output": "'P9.sampling_budget' does not depend on any axioms\n'P9.final_budget' does not depend on any axioms\n'P9.triple_blocks' depends on axioms: [propext, Quot.sound]\n'P9.sumset' depends on axioms: [propext, Quot.sound]\n'P9.literal_failure' depends on axioms: [propext, Quot.sound]\n'P9.balanced_exact' depends on axioms: [propext, Quot.sound]\n'P9.spectral_budget' does not depend on any axioms\n'P9.density_budget' does not depend on any axioms\n"
+}

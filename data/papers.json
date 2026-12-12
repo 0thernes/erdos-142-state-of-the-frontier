@@ -1,0 +1,1486 @@
+[
+ {
+  "title": "Erdos-142-research",
+  "repository": "atlas",
+  "path": "Erdos-142-research.pdf",
+  "git_blob": "7dfd95e117e28980f018dcc8a5dc8d81a5bd0f32",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/Erdos-142-research.pdf"
+ },
+ {
+  "title": "WHITE_PAPER_edition1",
+  "repository": "atlas",
+  "path": "grok-dossier/WHITE_PAPER_edition1.pdf",
+  "git_blob": "ae55327d5ca78d2ab442e216c94c40e347ea3d96",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/grok-dossier/WHITE_PAPER_edition1.pdf"
+ },
+ {
+  "title": "WHITE_PAPER_edition2.0",
+  "repository": "atlas",
+  "path": "grok-dossier/WHITE_PAPER_edition2.0.pdf",
+  "git_blob": "68b36d606154fd747b3cccde7bb966094b74d9ad",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/grok-dossier/WHITE_PAPER_edition2.0.pdf"
+ },
+ {
+  "title": "WHITE_PAPER_edition2.1",
+  "repository": "atlas",
+  "path": "grok-dossier/WHITE_PAPER_edition2.1.pdf",
+  "git_blob": "1184a2a0cb9223aa44965b9fa8aac5547378385b",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/grok-dossier/WHITE_PAPER_edition2.1.pdf"
+ },
+ {
+  "title": "Bulk",
+  "repository": "atlas",
+  "path": "lab/adjacent_coefficients/Bulk.pdf",
+  "git_blob": "97ad9ae5df7277c042a7d5a251a6f2cd220d3930",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/adjacent_coefficients/Bulk.pdf"
+ },
+ {
+  "title": "Gaps",
+  "repository": "atlas",
+  "path": "lab/adjacent_persistence/Gaps.pdf",
+  "git_blob": "8efdd8fb653ba7dc810c3c19b8cbdf0cd46b2d98",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/adjacent_persistence/Gaps.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/adjacent_windows/paper.pdf",
+  "git_blob": "f68f3fbd1a7b24cd6113b3e66c8a3a3fe5179c16",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/adjacent_windows/paper.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/affine_ceiling/paper.pdf",
+  "git_blob": "e2568dafa4ea50257fe53f8ea952fc56e103e549",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/affine_ceiling/paper.pdf"
+ },
+ {
+  "title": "angle16",
+  "repository": "atlas",
+  "path": "lab/angle16/angle16.pdf",
+  "git_blob": "a7e91465f08250b0a691e9827a92f9f3d7f2c19b",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle16/angle16.pdf"
+ },
+ {
+  "title": "angle23",
+  "repository": "atlas",
+  "path": "lab/angle23/angle23.pdf",
+  "git_blob": "03fe3e6afcf05ecb58e26abf4156094877b2c0a7",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/angle23.pdf"
+ },
+ {
+  "title": "Doubling",
+  "repository": "atlas",
+  "path": "lab/angle28/Doubling.pdf",
+  "git_blob": "d6ff13e4f820925284958afd7475e66151d5de47",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle28/Doubling.pdf"
+ },
+ {
+  "title": "Attack18",
+  "repository": "atlas",
+  "path": "lab/attack18/Attack18.pdf",
+  "git_blob": "e8b35cf5b97d77195f8d5372bea33e598607fc4f",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/attack18/Attack18.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/behrend_4c/paper.pdf",
+  "git_blob": "2336094774a95f55925c40801184bd1bf53b7f14",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_4c/paper.pdf"
+ },
+ {
+  "title": "depth-five",
+  "repository": "atlas",
+  "path": "lab/behrend_depth5/depth-five.pdf",
+  "git_blob": "6ec38830057fdc5e40529efca4ba7231317bc53d",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_depth5/depth-five.pdf"
+ },
+ {
+  "title": "joint",
+  "repository": "atlas",
+  "path": "lab/behrend_depth_limit/joint.pdf",
+  "git_blob": "364ac11ed0162af805ccf6d00863356984ccbfb0",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_depth_limit/joint.pdf"
+ },
+ {
+  "title": "radius",
+  "repository": "atlas",
+  "path": "lab/behrend_signed_radius/radius.pdf",
+  "git_blob": "fcc624b0b8e8fb0b17bd1b0384901056491f360c",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_signed_radius/radius.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/capacity32/paper.pdf",
+  "git_blob": "4d936bf8eeb0e128751fb3eee3b5d2b969d4ef63",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/capacity32/paper.pdf"
+ },
+ {
+  "title": "cutoff89",
+  "repository": "atlas",
+  "path": "lab/dflow17/cutoff89.pdf",
+  "git_blob": "81e480d7eb6ae05074fdbaee78e85d55641429dd",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/dflow17/cutoff89.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/dyadic_regularity/paper.pdf",
+  "git_blob": "e1fee3fb9399d9b30cd2a31dd91ac4e7dc0d766d",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/dyadic_regularity/paper.pdf"
+ },
+ {
+  "title": "Sampling",
+  "repository": "atlas",
+  "path": "lab/dyadic_sampling/Sampling.pdf",
+  "git_blob": "fc5af5a25aa9b8d542cdab3ee12d89e758ee64b7",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/dyadic_sampling/Sampling.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/dyadic_splits/paper.pdf",
+  "git_blob": "b498e91c19e364f2227c93e8645aa9b939432e61",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/dyadic_splits/paper.pdf"
+ },
+ {
+  "title": "ExactOrder",
+  "repository": "atlas",
+  "path": "lab/edge_moments/ExactOrder.pdf",
+  "git_blob": "3165eb5d94eb79c55a137f49dc6186fd9f320bc9",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/edge_moments/ExactOrder.pdf"
+ },
+ {
+  "title": "EdgeTransfer",
+  "repository": "atlas",
+  "path": "lab/edge_transfer/EdgeTransfer.pdf",
+  "git_blob": "9e6d9a56c6b63ba316fec7bb057385efe713edf8",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/edge_transfer/EdgeTransfer.pdf"
+ },
+ {
+  "title": "distance",
+  "repository": "atlas",
+  "path": "lab/entropy_distance/distance.pdf",
+  "git_blob": "3753ad44ef89b5cdfef066258dab7a475243bdff",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_distance/distance.pdf"
+ },
+ {
+  "title": "threshold",
+  "repository": "atlas",
+  "path": "lab/entropy_distance/threshold.pdf",
+  "git_blob": "6def5dc3ac6c8f15a6533e43cbe985d648f53b14",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_distance/threshold.pdf"
+ },
+ {
+  "title": "crossing",
+  "repository": "atlas",
+  "path": "lab/entropy_e1/crossing.pdf",
+  "git_blob": "fca56134e7fe66f3bacc674d0114f2237a605f7a",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_e1/crossing.pdf"
+ },
+ {
+  "title": "exchange",
+  "repository": "atlas",
+  "path": "lab/entropy_exchange/exchange.pdf",
+  "git_blob": "8dd7c1061214a21de542d61121b188ee765e844e",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_exchange/exchange.pdf"
+ },
+ {
+  "title": "sharp-avoidance",
+  "repository": "atlas",
+  "path": "lab/entropy_stability/sharp-avoidance.pdf",
+  "git_blob": "695d377edda83d1a3c631d38b335cce43132566e",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_stability/sharp-avoidance.pdf"
+ },
+ {
+  "title": "degree-transfer",
+  "repository": "atlas",
+  "path": "lab/entropy_transfer/degree-transfer.pdf",
+  "git_blob": "a8a5616f459349182e04dde7581fdb0bb0528eb0",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_transfer/degree-transfer.pdf"
+ },
+ {
+  "title": "random-hosts",
+  "repository": "atlas",
+  "path": "lab/entropy_transfer/random-hosts.pdf",
+  "git_blob": "2132f17e0ea8cb8f23de29afe8d64512925082d6",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_transfer/random-hosts.pdf"
+ },
+ {
+  "title": "ExactSize",
+  "repository": "atlas",
+  "path": "lab/exact_cardinality/ExactSize.pdf",
+  "git_blob": "1aadfa091a762b112618b0b5b9464a7deafae018",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/exact_cardinality/ExactSize.pdf"
+ },
+ {
+  "title": "cutoffs",
+  "repository": "atlas",
+  "path": "lab/exceptional_cutoffs/cutoffs.pdf",
+  "git_blob": "901c33cd77a898d3f23e7960adda15f300b345c6",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/exceptional_cutoffs/cutoffs.pdf"
+ },
+ {
+  "title": "Fibres",
+  "repository": "atlas",
+  "path": "lab/fibre_growth/Fibres.pdf",
+  "git_blob": "b2b870cb4515e0328563032bb3de3fe0b8399259",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/fibre_growth/Fibres.pdf"
+ },
+ {
+  "title": "Finite",
+  "repository": "atlas",
+  "path": "lab/finite_windows/Finite.pdf",
+  "git_blob": "230409507ce7eb6faa857971229910e1bb292284",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/finite_windows/Finite.pdf"
+ },
+ {
+  "title": "Five",
+  "repository": "atlas",
+  "path": "lab/five_blocks/Five.pdf",
+  "git_blob": "aa9f96d0d4bef9cc9b324eee1684887e577a8bd8",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/five_blocks/Five.pdf"
+ },
+ {
+  "title": "Envelope",
+  "repository": "atlas",
+  "path": "lab/five_thirds/Envelope.pdf",
+  "git_blob": "c3f3b436035b933aed4b27871b4e811b67733fbe",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/five_thirds/Envelope.pdf"
+ },
+ {
+  "title": "GrowthBridge",
+  "repository": "atlas",
+  "path": "lab/growth_bridge/GrowthBridge.pdf",
+  "git_blob": "3220c0b9381cfd8f727491227946a47757e40258",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/growth_bridge/GrowthBridge.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/h5_five/paper.pdf",
+  "git_blob": "6be47a6b07c5153fbad2538ef68922de9ee48b12",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/paper.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/interval_growth/paper.pdf",
+  "git_blob": "2cb559023ba773efdf8189e8a7e0dca546f955ca",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/interval_growth/paper.pdf"
+ },
+ {
+  "title": "interval",
+  "repository": "atlas",
+  "path": "lab/interval_l2_13/interval.pdf",
+  "git_blob": "425fb790573190d72261f32cc09b6e4ad3e9d6fc",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/interval_l2_13/interval.pdf"
+ },
+ {
+  "title": "shape",
+  "repository": "atlas",
+  "path": "lab/interval_shape/shape.pdf",
+  "git_blob": "348d288dbd6f5953a5dd54e69367c3acadf3f988",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/interval_shape/shape.pdf"
+ },
+ {
+  "title": "FourierLasserre",
+  "repository": "atlas",
+  "path": "lab/lasserre_fourier/FourierLasserre.pdf",
+  "git_blob": "05cd6fbbefddf494fa1fe560fd6762a37679b4b3",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/lasserre_fourier/FourierLasserre.pdf"
+ },
+ {
+  "title": "Curvature",
+  "repository": "atlas",
+  "path": "lab/local_curvature/Curvature.pdf",
+  "git_blob": "26292321cac8a8e7dd1d4309f66ffb9a4fe097c5",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/local_curvature/Curvature.pdf"
+ },
+ {
+  "title": "Barrier",
+  "repository": "atlas",
+  "path": "lab/mesh_barrier/Barrier.pdf",
+  "git_blob": "4f3a3590c8dccbf8322a81c4d04ed09e3327da0e",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/mesh_barrier/Barrier.pdf"
+ },
+ {
+  "title": "Donahue_2026_erdos142_spectral_sos_frontier",
+  "repository": "atlas",
+  "path": "lab/neon_spectral_sos/paper/Donahue_2026_erdos142_spectral_sos_frontier.pdf",
+  "git_blob": "04c22d9cc81a2a77c15347997f4d20aff2cd8b58",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/neon_spectral_sos/paper/Donahue_2026_erdos142_spectral_sos_frontier.pdf"
+ },
+ {
+  "title": "fig1_cyclic_l2_vs_cap3_p41_gap",
+  "repository": "atlas",
+  "path": "lab/neon_spectral_sos/paper/fig1_cyclic_l2_vs_cap3_p41_gap.pdf",
+  "git_blob": "1a9fda8c3525e9cb252e2e8d12e05e3737fee841",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/neon_spectral_sos/paper/fig1_cyclic_l2_vs_cap3_p41_gap.pdf"
+ },
+ {
+  "title": "fig2_bernoulli_n23_and_interval_l2",
+  "repository": "atlas",
+  "path": "lab/neon_spectral_sos/paper/fig2_bernoulli_n23_and_interval_l2.pdf",
+  "git_blob": "c2417e94280a25353e171b7efcd5428556324b20",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/neon_spectral_sos/paper/fig2_bernoulli_n23_and_interval_l2.pdf"
+ },
+ {
+  "title": "fig3_n104_crystal_and_tail_failure",
+  "repository": "atlas",
+  "path": "lab/neon_spectral_sos/paper/fig3_n104_crystal_and_tail_failure.pdf",
+  "git_blob": "7953de522dc578d332f9d51a2ee18a0966933983",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/neon_spectral_sos/paper/fig3_n104_crystal_and_tail_failure.pdf"
+ },
+ {
+  "title": "fig4_games_h4_moonlab_synthesis",
+  "repository": "atlas",
+  "path": "lab/neon_spectral_sos/paper/fig4_games_h4_moonlab_synthesis.pdf",
+  "git_blob": "0ad561d5dcabec93b80c7315e4925b9435dec9d1",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/neon_spectral_sos/paper/fig4_games_h4_moonlab_synthesis.pdf"
+ },
+ {
+  "title": "margin",
+  "repository": "atlas",
+  "path": "lab/one_sided/margin.pdf",
+  "git_blob": "9b2010fb2c971922dc8ab27fc2796816545d3793",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/one_sided/margin.pdf"
+ },
+ {
+  "title": "Order",
+  "repository": "atlas",
+  "path": "lab/order_criterion/Order.pdf",
+  "git_blob": "22aed3d676ee20a1352a7a5e9a2c07d22799c857",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/order_criterion/Order.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/p11_staircase/paper.pdf",
+  "git_blob": "7e0d7f6ec67176b5d774a662c55ac91ea6fe69b3",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/paper.pdf"
+ },
+ {
+  "title": "P9",
+  "repository": "atlas",
+  "path": "lab/p9/P9.pdf",
+  "git_blob": "29b02a062d3f4979adb3a9e735252b936765f1a3",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9/P9.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/partition_law/paper.pdf",
+  "git_blob": "cf2abf06f98d094272863375569649ae3e0a2089",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/partition_law/paper.pdf"
+ },
+ {
+  "title": "PeriodTransfer",
+  "repository": "atlas",
+  "path": "lab/period_transfer/PeriodTransfer.pdf",
+  "git_blob": "468e2d7cf157f32dfe7bf5c0b91dc2cbfdcba4e4",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/period_transfer/PeriodTransfer.pdf"
+ },
+ {
+  "title": "PersistentGap",
+  "repository": "atlas",
+  "path": "lab/persistent_gap/PersistentGap.pdf",
+  "git_blob": "b8eed6b9cf11a93f16277aa7da83e0df4e814889",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/persistent_gap/PersistentGap.pdf"
+ },
+ {
+  "title": "Profiles",
+  "repository": "atlas",
+  "path": "lab/power_profiles/Profiles.pdf",
+  "git_blob": "824b1987f48056a5306333fc5ca8d97f7333b859",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/power_profiles/Profiles.pdf"
+ },
+ {
+  "title": "Residual",
+  "repository": "atlas",
+  "path": "lab/power_residual/Residual.pdf",
+  "git_blob": "adc818b4f03baa16184b7f096f49490a278ad65f",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/power_residual/Residual.pdf"
+ },
+ {
+  "title": "Prefixes",
+  "repository": "atlas",
+  "path": "lab/prefix_profiles/Prefixes.pdf",
+  "git_blob": "42aaf36a3c72eea69187c7ed53de4a5d81c2d287",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/prefix_profiles/Prefixes.pdf"
+ },
+ {
+  "title": "Grid",
+  "repository": "atlas",
+  "path": "lab/prime_thresholds/Grid.pdf",
+  "git_blob": "e24ddbac43807dd657d9ccb2b379b8e2f2bce821",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/prime_thresholds/Grid.pdf"
+ },
+ {
+  "title": "Thresholds",
+  "repository": "atlas",
+  "path": "lab/prime_thresholds/Thresholds.pdf",
+  "git_blob": "724c64b788f0f5626b0a5b3343b8cfe0f8c615f8",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/prime_thresholds/Thresholds.pdf"
+ },
+ {
+  "title": "PrimeWindows",
+  "repository": "atlas",
+  "path": "lab/prime_windows/PrimeWindows.pdf",
+  "git_blob": "a98c84df85bc9f82c0ecb8f33eab4d15292a6b85",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/prime_windows/PrimeWindows.pdf"
+ },
+ {
+  "title": "Supplement",
+  "repository": "atlas",
+  "path": "lab/profile_supplement/Supplement.pdf",
+  "git_blob": "a96fa09e9e590e41621bf1c808ad0a17c2d7303c",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/profile_supplement/Supplement.pdf"
+ },
+ {
+  "title": "IntervalRate",
+  "repository": "atlas",
+  "path": "lab/sa2_sparse_steps/IntervalRate.pdf",
+  "git_blob": "f601eeb81b51d2ebf4c3547d590d3cb8bbac9b59",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/sa2_sparse_steps/IntervalRate.pdf"
+ },
+ {
+  "title": "StepBudget",
+  "repository": "atlas",
+  "path": "lab/sa2_step_budget/StepBudget.pdf",
+  "git_blob": "cef340d503fe4f52ab4456a103a15ce33b74ffdb",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/sa2_step_budget/StepBudget.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/sa3-angle14/paper.pdf",
+  "git_blob": "ef5d04ebc49f5a15aa4845e6eb02ea8164beed72",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/sa3-angle14/paper.pdf"
+ },
+ {
+  "title": "Saturation",
+  "repository": "atlas",
+  "path": "lab/saturation_powers/Saturation.pdf",
+  "git_blob": "913d804b6a73772fa06b3ff89186b25f397c868c",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/saturation_powers/Saturation.pdf"
+ },
+ {
+  "title": "Growth",
+  "repository": "atlas",
+  "path": "lab/scale_growth/Growth.pdf",
+  "git_blob": "3f1cd5dd268f4f4826ee981eb7f7c00452e1a12f",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_growth/Growth.pdf"
+ },
+ {
+  "title": "GrowthII",
+  "repository": "atlas",
+  "path": "lab/scale_limits/GrowthII.pdf",
+  "git_blob": "e8fb6b2dee961d8f717e24dab01272544391ec3d",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_limits/GrowthII.pdf"
+ },
+ {
+  "title": "FiveTerms",
+  "repository": "atlas",
+  "path": "lab/scale_stability/FiveTerms.pdf",
+  "git_blob": "d6e0e18fbb43cc06e57d7b952acb4ee0e3505d52",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/FiveTerms.pdf"
+ },
+ {
+  "title": "Stability",
+  "repository": "atlas",
+  "path": "lab/scale_stability/Stability.pdf",
+  "git_blob": "3ba49a1cb3f7594f712c4dba73e564509d6bc6c4",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/Stability.pdf"
+ },
+ {
+  "title": "Slots",
+  "repository": "atlas",
+  "path": "lab/scale_windows/Slots.pdf",
+  "git_blob": "fa2db9082aa5ba29124a845ed08ba144b8c0fc06",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_windows/Slots.pdf"
+ },
+ {
+  "title": "Windows",
+  "repository": "atlas",
+  "path": "lab/scale_windows/Windows.pdf",
+  "git_blob": "b2ccf7964e46cf6db4016176d56e1e1fbb398e15",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_windows/Windows.pdf"
+ },
+ {
+  "title": "ShortBlocks",
+  "repository": "atlas",
+  "path": "lab/short_blocks/ShortBlocks.pdf",
+  "git_blob": "bf1c37817da5c6ce3d722331c9221f6c2536d30a",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/short_blocks/ShortBlocks.pdf"
+ },
+ {
+  "title": "Cube",
+  "repository": "atlas",
+  "path": "lab/strict_cube/Cube.pdf",
+  "git_blob": "5030129a57a35fe80badb06670694612588c0d53",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/strict_cube/Cube.pdf"
+ },
+ {
+  "title": "Exposed",
+  "repository": "atlas",
+  "path": "lab/stride_centers/Exposed.pdf",
+  "git_blob": "7893d22773b1c4d77c9fe681aa7e27223a27b761",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/stride_centers/Exposed.pdf"
+ },
+ {
+  "title": "Splits",
+  "repository": "atlas",
+  "path": "lab/three_part_splits/Splits.pdf",
+  "git_blob": "6d3ddf495e4b1289b03a479518cc28598c457904",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/three_part_splits/Splits.pdf"
+ },
+ {
+  "title": "Torus",
+  "repository": "atlas",
+  "path": "lab/torus7/Torus.pdf",
+  "git_blob": "8a6534b36aed807094319e5d1b7435ad1aa7b0b1",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/torus7/Torus.pdf"
+ },
+ {
+  "title": "Envelope",
+  "repository": "atlas",
+  "path": "lab/tower_envelope/Envelope.pdf",
+  "git_blob": "2de95fd3b2a52b43adbacc68ba9db89b5a44f916",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/Envelope.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "atlas",
+  "path": "lab/triangle_criterion/paper.pdf",
+  "git_blob": "6eabe9c8ea76d32fda26ea5d43f9d176036b8e30",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/triangle_criterion/paper.pdf"
+ },
+ {
+  "title": "Enclosure",
+  "repository": "atlas",
+  "path": "lab/two_sided_tower/Enclosure.pdf",
+  "git_blob": "cd9259c60fc8b21c24434838cb335ea6ba6a10f8",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/two_sided_tower/Enclosure.pdf"
+ },
+ {
+  "title": "Enclosure",
+  "repository": "atlas",
+  "path": "lab/two_state_audit/Enclosure.pdf",
+  "git_blob": "9e83829b5edaf1f9d312ca8d6d00bdd771863bfa",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/two_state_audit/Enclosure.pdf"
+ },
+ {
+  "title": "Doubling",
+  "repository": "atlas",
+  "path": "lab/uniform_doubling/Doubling.pdf",
+  "git_blob": "4af5ea2c5b8e40c2e2bb60a085c3200287354424",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/uniform_doubling/Doubling.pdf"
+ },
+ {
+  "title": "Paper",
+  "repository": "atlas",
+  "path": "lab/uniform_prefix/Paper.pdf",
+  "git_blob": "e131d24826722ed961f645de5d8525284ba6c174",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/uniform_prefix/Paper.pdf"
+ },
+ {
+  "title": "variation",
+  "repository": "atlas",
+  "path": "lab/uniform_variation/variation.pdf",
+  "git_blob": "c6096bcbc476af2df00b9bd572c4aac6d25f86bb",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/uniform_variation/variation.pdf"
+ },
+ {
+  "title": "pollard_codex",
+  "repository": "atlas",
+  "path": "mcode-lab/notes/pollard_codex.pdf",
+  "git_blob": "0229f89788e987b0df7de564b066378dc434f38b",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/mcode-lab/notes/pollard_codex.pdf"
+ },
+ {
+  "title": "NEON4_ERDOS142_WHITE_PAPER",
+  "repository": "atlas",
+  "path": "neon4-dossier/paper/NEON4_ERDOS142_WHITE_PAPER.pdf",
+  "git_blob": "67f17f8a1f4e00341c7499ebb030050e6a377c67",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/neon4-dossier/paper/NEON4_ERDOS142_WHITE_PAPER.pdf"
+ },
+ {
+  "title": "NEON4_ERDOS142_WHITE_PAPER_AMS",
+  "repository": "atlas",
+  "path": "neon4-dossier/paper/NEON4_ERDOS142_WHITE_PAPER_AMS.pdf",
+  "git_blob": "b4a0e07c4c82cf9440127e8fa4bffa2793dad8a0",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/neon4-dossier/paper/NEON4_ERDOS142_WHITE_PAPER_AMS.pdf"
+ },
+ {
+  "title": "Donahue_2026_erdos142_affine_folner_chain",
+  "repository": "atlas",
+  "path": "papers/affine-folner-chain/dist/Donahue_2026_erdos142_affine_folner_chain.pdf",
+  "git_blob": "ac4353b358e642fe2f83b0a03ff215fd3eae9380",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/affine-folner-chain/dist/Donahue_2026_erdos142_affine_folner_chain.pdf"
+ },
+ {
+  "title": "erdos142_chained_breakthroughs",
+  "repository": "atlas",
+  "path": "papers/chained_frontier/erdos142_chained_breakthroughs.pdf",
+  "git_blob": "6958f552b313c4f3e6ebec2b46aa67eb0808d259",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/chained_frontier/erdos142_chained_breakthroughs.pdf"
+ },
+ {
+  "title": "erdos142_barriers_sat_order64",
+  "repository": "atlas",
+  "path": "papers/exact-barriers-order64-saturation/erdos142_barriers_sat_order64.pdf",
+  "git_blob": "b4692a03c8497c75f6e5bf8f915a3029e00bbce9",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/exact-barriers-order64-saturation/erdos142_barriers_sat_order64.pdf"
+ },
+ {
+  "title": "four_pillar_frontier",
+  "repository": "atlas",
+  "path": "papers/four-pillar-frontier/four_pillar_frontier.pdf",
+  "git_blob": "127b22c48b9564a51437e99dde8c277d5b1aa3b2",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/four-pillar-frontier/four_pillar_frontier.pdf"
+ },
+ {
+  "title": "erdos142_q14_q9_k6_frontier",
+  "repository": "atlas",
+  "path": "papers/frontier_chain/erdos142_q14_q9_k6_frontier.pdf",
+  "git_blob": "17945f980b3cd60f373b8558305bcfaa09f8fbe8",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/frontier_chain/erdos142_q14_q9_k6_frontier.pdf"
+ },
+ {
+  "title": "Donahue_2026_rook_folner_sa",
+  "repository": "atlas",
+  "path": "papers/journal/paper1-rook-folner-sa/dist/Donahue_2026_rook_folner_sa.pdf",
+  "git_blob": "e5fea0f4bff6dd874b5c1b1d038e2c5950b09522",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper1-rook-folner-sa/dist/Donahue_2026_rook_folner_sa.pdf"
+ },
+ {
+  "title": "main",
+  "repository": "atlas",
+  "path": "papers/journal/paper10-arf-witt-sabatini-saturation/build/main.pdf",
+  "git_blob": "68ec5fe863ba22ed73138ff8855dc1f39b7ab915",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper10-arf-witt-sabatini-saturation/build/main.pdf"
+ },
+ {
+  "title": "Donahue_2026_arf_witt_sabatini_saturation",
+  "repository": "atlas",
+  "path": "papers/journal/paper10-arf-witt-sabatini-saturation/dist/Donahue_2026_arf_witt_sabatini_saturation.pdf",
+  "git_blob": "68ec5fe863ba22ed73138ff8855dc1f39b7ab915",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper10-arf-witt-sabatini-saturation/dist/Donahue_2026_arf_witt_sabatini_saturation.pdf"
+ },
+ {
+  "title": "Donahue_2026_z4_zero_gap_and_all_order_lasserre",
+  "repository": "atlas",
+  "path": "papers/journal/paper11-z4-zero-gap-and-all-order-lasserre/dist/Donahue_2026_z4_zero_gap_and_all_order_lasserre.pdf",
+  "git_blob": "e3e0981890a925116b238a18715e1971cd82a9df",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper11-z4-zero-gap-and-all-order-lasserre/dist/Donahue_2026_z4_zero_gap_and_all_order_lasserre.pdf"
+ },
+ {
+  "title": "Donahue_2026_tilted_towers_and_unified_frontiers",
+  "repository": "atlas",
+  "path": "papers/journal/paper12-tilted-towers-and-unified-frontiers/dist/Donahue_2026_tilted_towers_and_unified_frontiers.pdf",
+  "git_blob": "8cee72009aa188abe8508ff245a6efbcb75fe487",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper12-tilted-towers-and-unified-frontiers/dist/Donahue_2026_tilted_towers_and_unified_frontiers.pdf"
+ },
+ {
+  "title": "Donahue_2026_critical_lasserre_and_universal_rook_duality",
+  "repository": "atlas",
+  "path": "papers/journal/paper13-critical-lasserre-and-universal-rook-duality/dist/Donahue_2026_critical_lasserre_and_universal_rook_duality.pdf",
+  "git_blob": "aa292cbd259c5cbc24496cf14498224d4b1aa252",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper13-critical-lasserre-and-universal-rook-duality/dist/Donahue_2026_critical_lasserre_and_universal_rook_duality.pdf"
+ },
+ {
+  "title": "Donahue_2026_exact_hierarchy_boundaries",
+  "repository": "atlas",
+  "path": "papers/journal/paper14-exact-hierarchy-boundaries/dist/Donahue_2026_exact_hierarchy_boundaries.pdf",
+  "git_blob": "da9546704c88869ee3987722c0f52ac39e7ff61e",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper14-exact-hierarchy-boundaries/dist/Donahue_2026_exact_hierarchy_boundaries.pdf"
+ },
+ {
+  "title": "Donahue_2026_multispecies_towers_and_subkrawtchouk_sos",
+  "repository": "atlas",
+  "path": "papers/journal/paper15-multispecies-towers-and-subkrawtchouk-sos/dist/Donahue_2026_multispecies_towers_and_subkrawtchouk_sos.pdf",
+  "git_blob": "3339a1c928cd82d508bfde3b539d577e401963cc",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper15-multispecies-towers-and-subkrawtchouk-sos/dist/Donahue_2026_multispecies_towers_and_subkrawtchouk_sos.pdf"
+ },
+ {
+  "title": "Donahue_2026_critical_diagonal_sos_and_saturation",
+  "repository": "atlas",
+  "path": "papers/journal/paper16-critical-diagonal-sos-and-saturation/dist/Donahue_2026_critical_diagonal_sos_and_saturation.pdf",
+  "git_blob": "438f82a899d55bc8051436808ab008bbc6344513",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper16-critical-diagonal-sos-and-saturation/dist/Donahue_2026_critical_diagonal_sos_and_saturation.pdf"
+ },
+ {
+  "title": "Donahue_2026_critical_sos_and_exact_frontiers",
+  "repository": "atlas",
+  "path": "papers/journal/paper17-critical-sos-and-exact-frontiers/dist/Donahue_2026_critical_sos_and_exact_frontiers.pdf",
+  "git_blob": "63f2a371f0517dcad3b11158e2eb16dcc0f20a4b",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper17-critical-sos-and-exact-frontiers/dist/Donahue_2026_critical_sos_and_exact_frontiers.pdf"
+ },
+ {
+  "title": "Donahue_2026_allk_towers_abelian_sos_sa_cutoffs",
+  "repository": "atlas",
+  "path": "papers/journal/paper18-allk-towers-abelian-sos-sa-cutoffs/dist/Donahue_2026_allk_towers_abelian_sos_sa_cutoffs.pdf",
+  "git_blob": "30b482a0470d7900ebbcd1309cb234e0745c984c",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper18-allk-towers-abelian-sos-sa-cutoffs/dist/Donahue_2026_allk_towers_abelian_sos_sa_cutoffs.pdf"
+ },
+ {
+  "title": "Donahue_2026_walsh_hoffman_and_supercritical_sos",
+  "repository": "atlas",
+  "path": "papers/journal/paper19-walsh-hoffman-and-supercritical-sos/dist/Donahue_2026_walsh_hoffman_and_supercritical_sos.pdf",
+  "git_blob": "76cdceefd0b5e9110164cc97d6b09a2fe026a249",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper19-walsh-hoffman-and-supercritical-sos/dist/Donahue_2026_walsh_hoffman_and_supercritical_sos.pdf"
+ },
+ {
+  "title": "Donahue_2026_degree6_capset_phase_and_exact_frontiers",
+  "repository": "atlas",
+  "path": "papers/journal/paper20-degree6-capset-phase-and-exact-frontiers/dist/Donahue_2026_degree6_capset_phase_and_exact_frontiers.pdf",
+  "git_blob": "438019624af887c109863c7328c1ff50ded87bd4",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper20-degree6-capset-phase-and-exact-frontiers/dist/Donahue_2026_degree6_capset_phase_and_exact_frontiers.pdf"
+ },
+ {
+  "title": "Donahue_2026_capset_deg6_sandwich_and_prime_resonance",
+  "repository": "atlas",
+  "path": "papers/journal/paper21-capset-deg6-sandwich-and-prime-resonance/dist/Donahue_2026_capset_deg6_sandwich_and_prime_resonance.pdf",
+  "git_blob": "7ed6fe6c8afc5723e9449f622b7ca1e3d73a104f",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper21-capset-deg6-sandwich-and-prime-resonance/dist/Donahue_2026_capset_deg6_sandwich_and_prime_resonance.pdf"
+ },
+ {
+  "title": "Donahue_2026_universal_battle_template",
+  "repository": "atlas",
+  "path": "papers/journal/paper22-universal-battle-template/dist/Donahue_2026_universal_battle_template.pdf",
+  "git_blob": "09f1f758d784643b7302384a06b271293cdd233e",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper22-universal-battle-template/dist/Donahue_2026_universal_battle_template.pdf"
+ },
+ {
+  "title": "Donahue_2026_ag35_cap42",
+  "repository": "atlas",
+  "path": "papers/journal/paper2a-ag35-cap42/dist/Donahue_2026_ag35_cap42.pdf",
+  "git_blob": "7f18c5641e36694979cf2701a1a42f4e69e0d114",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper2a-ag35-cap42/dist/Donahue_2026_ag35_cap42.pdf"
+ },
+ {
+  "title": "Donahue_2026_finite_group_ap4",
+  "repository": "atlas",
+  "path": "papers/journal/paper2b-finite-group-ap4/dist/Donahue_2026_finite_group_ap4.pdf",
+  "git_blob": "cf6cfe434d854510056f7c6e021d09bf0610846b",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper2b-finite-group-ap4/dist/Donahue_2026_finite_group_ap4.pdf"
+ },
+ {
+  "title": "Donahue_2026_lasserre_sos_barriers",
+  "repository": "atlas",
+  "path": "papers/journal/paper3-lasserre-sos-barriers/dist/Donahue_2026_lasserre_sos_barriers.pdf",
+  "git_blob": "ab4a6068ba3180eff110e48ca0fda94847616b9b",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper3-lasserre-sos-barriers/dist/Donahue_2026_lasserre_sos_barriers.pdf"
+ },
+ {
+  "title": "Donahue_2026_ap_saturation",
+  "repository": "atlas",
+  "path": "papers/journal/paper4-ap-saturation/dist/Donahue_2026_ap_saturation.pdf",
+  "git_blob": "4533b3bd3a5a5d88045ebde0867ad6d6b8e38b57",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper4-ap-saturation/dist/Donahue_2026_ap_saturation.pdf"
+ },
+ {
+  "title": "Donahue_2026_bounded_difference_cutoffs",
+  "repository": "atlas",
+  "path": "papers/journal/paper5-bounded-difference-cutoffs/dist/Donahue_2026_bounded_difference_cutoffs.pdf",
+  "git_blob": "59a2ad5e407a11c3fc67c35a8a3d7917552bd2d6",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper5-bounded-difference-cutoffs/dist/Donahue_2026_bounded_difference_cutoffs.pdf"
+ },
+ {
+  "title": "Donahue_2026_lean_multiagent_verification",
+  "repository": "atlas",
+  "path": "papers/journal/paper6-lean-multiagent-verification/dist/Donahue_2026_lean_multiagent_verification.pdf",
+  "git_blob": "968e5f1c4edf3063aa26fcb98f20d00a3cc7f559",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper6-lean-multiagent-verification/dist/Donahue_2026_lean_multiagent_verification.pdf"
+ },
+ {
+  "title": "Donahue_2026_algebraic_polynomial_obstructions",
+  "repository": "atlas",
+  "path": "papers/journal/paper7-algebraic-polynomial-obstructions/dist/Donahue_2026_algebraic_polynomial_obstructions.pdf",
+  "git_blob": "cf2516212fdeec6c5e862df96f4336897a8564e4",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper7-algebraic-polynomial-obstructions/dist/Donahue_2026_algebraic_polynomial_obstructions.pdf"
+ },
+ {
+  "title": "Donahue_2026_degree6_sos_and_duality",
+  "repository": "atlas",
+  "path": "papers/journal/paper8-degree6-sos-and-duality/dist/Donahue_2026_degree6_sos_and_duality.pdf",
+  "git_blob": "d52c223e0f27258787212982aab445409143a360",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper8-degree6-sos-and-duality/dist/Donahue_2026_degree6_sos_and_duality.pdf"
+ },
+ {
+  "title": "Donahue_2026_capset_sos_and_h4_barrier",
+  "repository": "atlas",
+  "path": "papers/journal/paper9-capset-sos-and-h4-barrier/dist/Donahue_2026_capset_sos_and_h4_barrier.pdf",
+  "git_blob": "13d05889e315df7dd24a5de21f428aa5e50b4945",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal/paper9-capset-sos-and-h4-barrier/dist/Donahue_2026_capset_sos_and_h4_barrier.pdf"
+ },
+ {
+  "title": "ERDOS_142_WHITE_PAPER",
+  "repository": "atlas",
+  "path": "papers/local-density/ERDOS_142_WHITE_PAPER.pdf",
+  "git_blob": "857baf9896c35a944fb8b80a8fd1f4c64877e7f7",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/local-density/ERDOS_142_WHITE_PAPER.pdf"
+ },
+ {
+  "title": "erdos142_commutator_staircase",
+  "repository": "atlas",
+  "path": "papers/nonabelian_staircase/erdos142_commutator_staircase.pdf",
+  "git_blob": "60e030cddcf96384473f459d3bcb6de3d12d8b8c",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/nonabelian_staircase/erdos142_commutator_staircase.pdf"
+ },
+ {
+  "title": "E142-P1-Main-White-Paper",
+  "repository": "atlas",
+  "path": "papers/suite/E142-P1-Main-White-Paper.pdf",
+  "git_blob": "fb1d4dc0ca424840231ffb181a2fed76f45a225d",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/E142-P1-Main-White-Paper.pdf"
+ },
+ {
+  "title": "E142-P2-Methods-Verification-Audit",
+  "repository": "atlas",
+  "path": "papers/suite/E142-P2-Methods-Verification-Audit.pdf",
+  "git_blob": "3addfba953548f8a0130c6b907ac0fb2c74ac103",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/E142-P2-Methods-Verification-Audit.pdf"
+ },
+ {
+  "title": "E142-P3-Navigator",
+  "repository": "atlas",
+  "path": "papers/suite/E142-P3-Navigator.pdf",
+  "git_blob": "3acbb6fb548485d5142a3f6ea7a669755c102677",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/E142-P3-Navigator.pdf"
+ },
+ {
+  "title": "E142-P4-Atlas",
+  "repository": "atlas",
+  "path": "papers/suite/E142-P4-Atlas.pdf",
+  "git_blob": "a9486ca45db7f0fadff68e0abd2cd9378ec663c3",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/E142-P4-Atlas.pdf"
+ },
+ {
+  "title": "E142-P5-Open-Problems-Risk-Register",
+  "repository": "atlas",
+  "path": "papers/suite/E142-P5-Open-Problems-Risk-Register.pdf",
+  "git_blob": "fae93a90738551060eb954e10311cbddb68220e0",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/E142-P5-Open-Problems-Risk-Register.pdf"
+ },
+ {
+  "title": "fig_beta3",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_beta3.pdf",
+  "git_blob": "8c65ef57e71cb9be07666c186f7ab63f4f2963d6",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_beta3.pdf"
+ },
+ {
+  "title": "fig_claim_evidence",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_claim_evidence.pdf",
+  "git_blob": "73669610b022cf9f37524a52bd3df416a3d1f7bb",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_claim_evidence.pdf"
+ },
+ {
+  "title": "fig_class_label",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_class_label.pdf",
+  "git_blob": "fa03b655d177122a0e89414623319558d404b2f1",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_class_label.pdf"
+ },
+ {
+  "title": "fig_coverage",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_coverage.pdf",
+  "git_blob": "74940838cd1383457a606e72e85cb60adfa5a438",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_coverage.pdf"
+ },
+ {
+  "title": "fig_er",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_er.pdf",
+  "git_blob": "e13c4725fc5eec139d6439dd5c70253e0e492d35",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_er.pdf"
+ },
+ {
+  "title": "fig_lc",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_lc.pdf",
+  "git_blob": "bda61d3291f9c07404a9d85e9e72800c14198928",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_lc.pdf"
+ },
+ {
+  "title": "fig_owner_status",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_owner_status.pdf",
+  "git_blob": "0caf28493b7615dd32a308a705aa9b1cd1239b74",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_owner_status.pdf"
+ },
+ {
+  "title": "fig_register",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_register.pdf",
+  "git_blob": "57b649eb7109697ba53136aff40ac291f52d0a6e",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_register.pdf"
+ },
+ {
+  "title": "fig_taxonomy",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_taxonomy.pdf",
+  "git_blob": "ebfdccd87af3fd34f4521587e8bf1a6b8b0d5fc0",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_taxonomy.pdf"
+ },
+ {
+  "title": "fig_theorem_deps",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_theorem_deps.pdf",
+  "git_blob": "c402fd64360fa87ff76318dcc78709148c40519c",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_theorem_deps.pdf"
+ },
+ {
+  "title": "fig_xref",
+  "repository": "atlas",
+  "path": "papers/suite/figures/fig_xref.pdf",
+  "git_blob": "1b936fa64123462f58643b56268c127bd20ee412",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/suite/figures/fig_xref.pdf"
+ },
+ {
+  "title": "Donahue_2026_universal_barriers_z4_sa_ae",
+  "repository": "atlas",
+  "path": "papers/universal-barriers-v021/dist/Donahue_2026_universal_barriers_z4_sa_ae.pdf",
+  "git_blob": "977a58cfac9f0f291bed368bac9336e9277baaf4",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/universal-barriers-v021/dist/Donahue_2026_universal_barriers_z4_sa_ae.pdf"
+ },
+ {
+  "title": "white-paper",
+  "repository": "atlas",
+  "path": "seats/astra-audit-white-paper/white-paper.pdf",
+  "git_blob": "26fd3ed63ffac3c4f01434f3bff887c8bed553b8",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/seats/astra-audit-white-paper/white-paper.pdf"
+ },
+ {
+  "title": "ERDOS_142_ATLAS",
+  "repository": "atlas",
+  "path": "white-paper/ERDOS_142_ATLAS.pdf",
+  "git_blob": "57308e0824d75d97d74ba63e00374df37898238b",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/white-paper/ERDOS_142_ATLAS.pdf"
+ },
+ {
+  "title": "Agreement",
+  "repository": "dossier",
+  "path": "lab/adjacent_agreement/Agreement.pdf",
+  "git_blob": "1288477571fa4ff360621f090a58902e3d29bcb6",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/adjacent_agreement/Agreement.pdf"
+ },
+ {
+  "title": "Bulk",
+  "repository": "dossier",
+  "path": "lab/adjacent_coefficients/Bulk.pdf",
+  "git_blob": "97ad9ae5df7277c042a7d5a251a6f2cd220d3930",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/adjacent_coefficients/Bulk.pdf"
+ },
+ {
+  "title": "Gaps",
+  "repository": "dossier",
+  "path": "lab/adjacent_persistence/Gaps.pdf",
+  "git_blob": "8efdd8fb653ba7dc810c3c19b8cbdf0cd46b2d98",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/adjacent_persistence/Gaps.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/adjacent_windows/paper.pdf",
+  "git_blob": "f68f3fbd1a7b24cd6113b3e66c8a3a3fe5179c16",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/adjacent_windows/paper.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/affine_ceiling/paper.pdf",
+  "git_blob": "e2568dafa4ea50257fe53f8ea952fc56e103e549",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/affine_ceiling/paper.pdf"
+ },
+ {
+  "title": "angle16",
+  "repository": "dossier",
+  "path": "lab/angle16/angle16.pdf",
+  "git_blob": "a7e91465f08250b0a691e9827a92f9f3d7f2c19b",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/angle16/angle16.pdf"
+ },
+ {
+  "title": "angle23",
+  "repository": "dossier",
+  "path": "lab/angle23/angle23.pdf",
+  "git_blob": "03fe3e6afcf05ecb58e26abf4156094877b2c0a7",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/angle23/angle23.pdf"
+ },
+ {
+  "title": "Doubling",
+  "repository": "dossier",
+  "path": "lab/angle28/Doubling.pdf",
+  "git_blob": "d6ff13e4f820925284958afd7475e66151d5de47",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/angle28/Doubling.pdf"
+ },
+ {
+  "title": "Attack18",
+  "repository": "dossier",
+  "path": "lab/attack18/Attack18.pdf",
+  "git_blob": "e8b35cf5b97d77195f8d5372bea33e598607fc4f",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/attack18/Attack18.pdf"
+ },
+ {
+  "title": "depth-five",
+  "repository": "dossier",
+  "path": "lab/behrend_depth5/depth-five.pdf",
+  "git_blob": "6ec38830057fdc5e40529efca4ba7231317bc53d",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/behrend_depth5/depth-five.pdf"
+ },
+ {
+  "title": "joint",
+  "repository": "dossier",
+  "path": "lab/behrend_depth_limit/joint.pdf",
+  "git_blob": "364ac11ed0162af805ccf6d00863356984ccbfb0",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/behrend_depth_limit/joint.pdf"
+ },
+ {
+  "title": "radius",
+  "repository": "dossier",
+  "path": "lab/behrend_signed_radius/radius.pdf",
+  "git_blob": "fcc624b0b8e8fb0b17bd1b0384901056491f360c",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/behrend_signed_radius/radius.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/capacity32/paper.pdf",
+  "git_blob": "4d936bf8eeb0e128751fb3eee3b5d2b969d4ef63",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/capacity32/paper.pdf"
+ },
+ {
+  "title": "cutoff89",
+  "repository": "dossier",
+  "path": "lab/dflow17/cutoff89.pdf",
+  "git_blob": "81e480d7eb6ae05074fdbaee78e85d55641429dd",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/dflow17/cutoff89.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/dyadic_regularity/paper.pdf",
+  "git_blob": "e1fee3fb9399d9b30cd2a31dd91ac4e7dc0d766d",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/dyadic_regularity/paper.pdf"
+ },
+ {
+  "title": "Sampling",
+  "repository": "dossier",
+  "path": "lab/dyadic_sampling/Sampling.pdf",
+  "git_blob": "fc5af5a25aa9b8d542cdab3ee12d89e758ee64b7",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/dyadic_sampling/Sampling.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/dyadic_splits/paper.pdf",
+  "git_blob": "b498e91c19e364f2227c93e8645aa9b939432e61",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/dyadic_splits/paper.pdf"
+ },
+ {
+  "title": "ExactOrder",
+  "repository": "dossier",
+  "path": "lab/edge_moments/ExactOrder.pdf",
+  "git_blob": "3165eb5d94eb79c55a137f49dc6186fd9f320bc9",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/edge_moments/ExactOrder.pdf"
+ },
+ {
+  "title": "EdgeTransfer",
+  "repository": "dossier",
+  "path": "lab/edge_transfer/EdgeTransfer.pdf",
+  "git_blob": "9e6d9a56c6b63ba316fec7bb057385efe713edf8",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/edge_transfer/EdgeTransfer.pdf"
+ },
+ {
+  "title": "ExactSize",
+  "repository": "dossier",
+  "path": "lab/exact_cardinality/ExactSize.pdf",
+  "git_blob": "1aadfa091a762b112618b0b5b9464a7deafae018",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/exact_cardinality/ExactSize.pdf"
+ },
+ {
+  "title": "cutoffs",
+  "repository": "dossier",
+  "path": "lab/exceptional_cutoffs/cutoffs.pdf",
+  "git_blob": "901c33cd77a898d3f23e7960adda15f300b345c6",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/exceptional_cutoffs/cutoffs.pdf"
+ },
+ {
+  "title": "Fibres",
+  "repository": "dossier",
+  "path": "lab/fibre_growth/Fibres.pdf",
+  "git_blob": "b2b870cb4515e0328563032bb3de3fe0b8399259",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/fibre_growth/Fibres.pdf"
+ },
+ {
+  "title": "Finite",
+  "repository": "dossier",
+  "path": "lab/finite_windows/Finite.pdf",
+  "git_blob": "230409507ce7eb6faa857971229910e1bb292284",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/finite_windows/Finite.pdf"
+ },
+ {
+  "title": "Five",
+  "repository": "dossier",
+  "path": "lab/five_blocks/Five.pdf",
+  "git_blob": "aa9f96d0d4bef9cc9b324eee1684887e577a8bd8",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/five_blocks/Five.pdf"
+ },
+ {
+  "title": "Envelope",
+  "repository": "dossier",
+  "path": "lab/five_thirds/Envelope.pdf",
+  "git_blob": "c3f3b436035b933aed4b27871b4e811b67733fbe",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/five_thirds/Envelope.pdf"
+ },
+ {
+  "title": "GrowthBridge",
+  "repository": "dossier",
+  "path": "lab/growth_bridge/GrowthBridge.pdf",
+  "git_blob": "3220c0b9381cfd8f727491227946a47757e40258",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/growth_bridge/GrowthBridge.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/h5_five/paper.pdf",
+  "git_blob": "6be47a6b07c5153fbad2538ef68922de9ee48b12",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/paper.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/interval_growth/paper.pdf",
+  "git_blob": "2cb559023ba773efdf8189e8a7e0dca546f955ca",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/interval_growth/paper.pdf"
+ },
+ {
+  "title": "interval",
+  "repository": "dossier",
+  "path": "lab/interval_l2_13/interval.pdf",
+  "git_blob": "425fb790573190d72261f32cc09b6e4ad3e9d6fc",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/interval_l2_13/interval.pdf"
+ },
+ {
+  "title": "shape",
+  "repository": "dossier",
+  "path": "lab/interval_shape/shape.pdf",
+  "git_blob": "348d288dbd6f5953a5dd54e69367c3acadf3f988",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/interval_shape/shape.pdf"
+ },
+ {
+  "title": "FourierLasserre",
+  "repository": "dossier",
+  "path": "lab/lasserre_fourier/FourierLasserre.pdf",
+  "git_blob": "05cd6fbbefddf494fa1fe560fd6762a37679b4b3",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/lasserre_fourier/FourierLasserre.pdf"
+ },
+ {
+  "title": "Curvature",
+  "repository": "dossier",
+  "path": "lab/local_curvature/Curvature.pdf",
+  "git_blob": "26292321cac8a8e7dd1d4309f66ffb9a4fe097c5",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/local_curvature/Curvature.pdf"
+ },
+ {
+  "title": "margin",
+  "repository": "dossier",
+  "path": "lab/one_sided/margin.pdf",
+  "git_blob": "9b2010fb2c971922dc8ab27fc2796816545d3793",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/one_sided/margin.pdf"
+ },
+ {
+  "title": "Order",
+  "repository": "dossier",
+  "path": "lab/order_criterion/Order.pdf",
+  "git_blob": "22aed3d676ee20a1352a7a5e9a2c07d22799c857",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/order_criterion/Order.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/p11_staircase/paper.pdf",
+  "git_blob": "7e0d7f6ec67176b5d774a662c55ac91ea6fe69b3",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/p11_staircase/paper.pdf"
+ },
+ {
+  "title": "P9",
+  "repository": "dossier",
+  "path": "lab/p9/P9.pdf",
+  "git_blob": "29b02a062d3f4979adb3a9e735252b936765f1a3",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/p9/P9.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/partition_law/paper.pdf",
+  "git_blob": "cf2abf06f98d094272863375569649ae3e0a2089",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/partition_law/paper.pdf"
+ },
+ {
+  "title": "PeriodTransfer",
+  "repository": "dossier",
+  "path": "lab/period_transfer/PeriodTransfer.pdf",
+  "git_blob": "468e2d7cf157f32dfe7bf5c0b91dc2cbfdcba4e4",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/period_transfer/PeriodTransfer.pdf"
+ },
+ {
+  "title": "PersistentGap",
+  "repository": "dossier",
+  "path": "lab/persistent_gap/PersistentGap.pdf",
+  "git_blob": "b8eed6b9cf11a93f16277aa7da83e0df4e814889",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/persistent_gap/PersistentGap.pdf"
+ },
+ {
+  "title": "Verification",
+  "repository": "dossier",
+  "path": "lab/persistent_gap_km/Verification.pdf",
+  "git_blob": "4fa3eacff6922fc2350b378e112515261d47cc0e",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/persistent_gap_km/Verification.pdf"
+ },
+ {
+  "title": "Profiles",
+  "repository": "dossier",
+  "path": "lab/power_profiles/Profiles.pdf",
+  "git_blob": "824b1987f48056a5306333fc5ca8d97f7333b859",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/power_profiles/Profiles.pdf"
+ },
+ {
+  "title": "Residual",
+  "repository": "dossier",
+  "path": "lab/power_residual/Residual.pdf",
+  "git_blob": "adc818b4f03baa16184b7f096f49490a278ad65f",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/power_residual/Residual.pdf"
+ },
+ {
+  "title": "Prefixes",
+  "repository": "dossier",
+  "path": "lab/prefix_profiles/Prefixes.pdf",
+  "git_blob": "42aaf36a3c72eea69187c7ed53de4a5d81c2d287",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/prefix_profiles/Prefixes.pdf"
+ },
+ {
+  "title": "Grid",
+  "repository": "dossier",
+  "path": "lab/prime_thresholds/Grid.pdf",
+  "git_blob": "e24ddbac43807dd657d9ccb2b379b8e2f2bce821",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/prime_thresholds/Grid.pdf"
+ },
+ {
+  "title": "Thresholds",
+  "repository": "dossier",
+  "path": "lab/prime_thresholds/Thresholds.pdf",
+  "git_blob": "724c64b788f0f5626b0a5b3343b8cfe0f8c615f8",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/prime_thresholds/Thresholds.pdf"
+ },
+ {
+  "title": "PrimeWindows",
+  "repository": "dossier",
+  "path": "lab/prime_windows/PrimeWindows.pdf",
+  "git_blob": "a98c84df85bc9f82c0ecb8f33eab4d15292a6b85",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/prime_windows/PrimeWindows.pdf"
+ },
+ {
+  "title": "Supplement",
+  "repository": "dossier",
+  "path": "lab/profile_supplement/Supplement.pdf",
+  "git_blob": "a96fa09e9e590e41621bf1c808ad0a17c2d7303c",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/profile_supplement/Supplement.pdf"
+ },
+ {
+  "title": "IntervalRate",
+  "repository": "dossier",
+  "path": "lab/sa2_sparse_steps/IntervalRate.pdf",
+  "git_blob": "f601eeb81b51d2ebf4c3547d590d3cb8bbac9b59",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sa2_sparse_steps/IntervalRate.pdf"
+ },
+ {
+  "title": "StepBudget",
+  "repository": "dossier",
+  "path": "lab/sa2_step_budget/StepBudget.pdf",
+  "git_blob": "cef340d503fe4f52ab4456a103a15ce33b74ffdb",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sa2_step_budget/StepBudget.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/sa3-angle14/paper.pdf",
+  "git_blob": "ef5d04ebc49f5a15aa4845e6eb02ea8164beed72",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sa3-angle14/paper.pdf"
+ },
+ {
+  "title": "Saturation",
+  "repository": "dossier",
+  "path": "lab/saturation_powers/Saturation.pdf",
+  "git_blob": "913d804b6a73772fa06b3ff89186b25f397c868c",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/saturation_powers/Saturation.pdf"
+ },
+ {
+  "title": "Growth",
+  "repository": "dossier",
+  "path": "lab/scale_growth/Growth.pdf",
+  "git_blob": "3f1cd5dd268f4f4826ee981eb7f7c00452e1a12f",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/scale_growth/Growth.pdf"
+ },
+ {
+  "title": "GrowthII",
+  "repository": "dossier",
+  "path": "lab/scale_limits/GrowthII.pdf",
+  "git_blob": "e8fb6b2dee961d8f717e24dab01272544391ec3d",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/scale_limits/GrowthII.pdf"
+ },
+ {
+  "title": "FiveTerms",
+  "repository": "dossier",
+  "path": "lab/scale_stability/FiveTerms.pdf",
+  "git_blob": "d6e0e18fbb43cc06e57d7b952acb4ee0e3505d52",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/scale_stability/FiveTerms.pdf"
+ },
+ {
+  "title": "Stability",
+  "repository": "dossier",
+  "path": "lab/scale_stability/Stability.pdf",
+  "git_blob": "3ba49a1cb3f7594f712c4dba73e564509d6bc6c4",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/scale_stability/Stability.pdf"
+ },
+ {
+  "title": "Slots",
+  "repository": "dossier",
+  "path": "lab/scale_windows/Slots.pdf",
+  "git_blob": "fa2db9082aa5ba29124a845ed08ba144b8c0fc06",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/scale_windows/Slots.pdf"
+ },
+ {
+  "title": "Windows",
+  "repository": "dossier",
+  "path": "lab/scale_windows/Windows.pdf",
+  "git_blob": "b2ccf7964e46cf6db4016176d56e1e1fbb398e15",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/scale_windows/Windows.pdf"
+ },
+ {
+  "title": "ShortBlocks",
+  "repository": "dossier",
+  "path": "lab/short_blocks/ShortBlocks.pdf",
+  "git_blob": "bf1c37817da5c6ce3d722331c9221f6c2536d30a",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/short_blocks/ShortBlocks.pdf"
+ },
+ {
+  "title": "Bridge",
+  "repository": "dossier",
+  "path": "lab/sp34_bridge/Bridge.pdf",
+  "git_blob": "07a9f54c8289c495e99a49dd1502977605990880",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sp34_bridge/Bridge.pdf"
+ },
+ {
+  "title": "Cube",
+  "repository": "dossier",
+  "path": "lab/strict_cube/Cube.pdf",
+  "git_blob": "5030129a57a35fe80badb06670694612588c0d53",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/strict_cube/Cube.pdf"
+ },
+ {
+  "title": "Exposed",
+  "repository": "dossier",
+  "path": "lab/stride_centers/Exposed.pdf",
+  "git_blob": "7893d22773b1c4d77c9fe681aa7e27223a27b761",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/stride_centers/Exposed.pdf"
+ },
+ {
+  "title": "Strips",
+  "repository": "dossier",
+  "path": "lab/strip6/Strips.pdf",
+  "git_blob": "054388fff98855c8ee5cafbfde7cea05b546f8f3",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/strip6/Strips.pdf"
+ },
+ {
+  "title": "Splits",
+  "repository": "dossier",
+  "path": "lab/three_part_splits/Splits.pdf",
+  "git_blob": "6d3ddf495e4b1289b03a479518cc28598c457904",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/three_part_splits/Splits.pdf"
+ },
+ {
+  "title": "Torus",
+  "repository": "dossier",
+  "path": "lab/torus7/Torus.pdf",
+  "git_blob": "8a6534b36aed807094319e5d1b7435ad1aa7b0b1",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/torus7/Torus.pdf"
+ },
+ {
+  "title": "Envelope",
+  "repository": "dossier",
+  "path": "lab/tower_envelope/Envelope.pdf",
+  "git_blob": "2de95fd3b2a52b43adbacc68ba9db89b5a44f916",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/tower_envelope/Envelope.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "dossier",
+  "path": "lab/triangle_criterion/paper.pdf",
+  "git_blob": "6eabe9c8ea76d32fda26ea5d43f9d176036b8e30",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/triangle_criterion/paper.pdf"
+ },
+ {
+  "title": "Enclosure",
+  "repository": "dossier",
+  "path": "lab/two_sided_tower/Enclosure.pdf",
+  "git_blob": "cd9259c60fc8b21c24434838cb335ea6ba6a10f8",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/two_sided_tower/Enclosure.pdf"
+ },
+ {
+  "title": "Enclosure",
+  "repository": "dossier",
+  "path": "lab/two_state_audit/Enclosure.pdf",
+  "git_blob": "9e83829b5edaf1f9d312ca8d6d00bdd771863bfa",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/two_state_audit/Enclosure.pdf"
+ },
+ {
+  "title": "Doubling",
+  "repository": "dossier",
+  "path": "lab/uniform_doubling/Doubling.pdf",
+  "git_blob": "4af5ea2c5b8e40c2e2bb60a085c3200287354424",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/uniform_doubling/Doubling.pdf"
+ },
+ {
+  "title": "Paper",
+  "repository": "dossier",
+  "path": "lab/uniform_prefix/Paper.pdf",
+  "git_blob": "e131d24826722ed961f645de5d8525284ba6c174",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/uniform_prefix/Paper.pdf"
+ },
+ {
+  "title": "variation",
+  "repository": "dossier",
+  "path": "lab/uniform_variation/variation.pdf",
+  "git_blob": "c6096bcbc476af2df00b9bd572c4aac6d25f86bb",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/uniform_variation/variation.pdf"
+ },
+ {
+  "title": "NEON4_ERDOS142_WHITE_PAPER",
+  "repository": "dossier",
+  "path": "paper/NEON4_ERDOS142_WHITE_PAPER.pdf",
+  "git_blob": "67f17f8a1f4e00341c7499ebb030050e6a377c67",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/paper/NEON4_ERDOS142_WHITE_PAPER.pdf"
+ },
+ {
+  "title": "NEON4_ERDOS142_WHITE_PAPER_AMS",
+  "repository": "dossier",
+  "path": "paper/NEON4_ERDOS142_WHITE_PAPER_AMS.pdf",
+  "git_blob": "b4a0e07c4c82cf9440127e8fa4bffa2793dad8a0",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/paper/NEON4_ERDOS142_WHITE_PAPER_AMS.pdf"
+ },
+ {
+  "title": "paper",
+  "repository": "ten",
+  "path": "capacity32/paper.pdf",
+  "git_blob": "4d936bf8eeb0e128751fb3eee3b5d2b969d4ef63",
+  "url": "https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/capacity32/paper.pdf"
+ }
+]

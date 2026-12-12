@@ -1,0 +1,6 @@
+# The manifest and the original registers require byte-preserving checkouts.
+* -text
+*.pdf binary
+*.png binary
+*.xlsx binary
+*.py diff=python

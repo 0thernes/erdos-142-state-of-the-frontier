@@ -1,0 +1,191 @@
+[
+ {
+  "repository": "atlas",
+  "comments": 0,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/issues/13",
+  "number": 13,
+  "state": "open",
+  "title": "RC74F2 · When can two missing fibres contribute to the same product?",
+  "updated_at": "2026-12-12T11:51:19Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 0,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/issues/12",
+  "number": 12,
+  "state": "open",
+  "title": "Prime transversals · Independently verify the exceptional extremizer counts",
+  "updated_at": "2026-12-12T11:46:28Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 0,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/issues/11",
+  "number": 11,
+  "state": "open",
+  "title": "Five-term construction · Can correlated prefixes retain more than three fifths?",
+  "updated_at": "2026-12-12T11:40:44Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 0,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/issues/10",
+  "number": 10,
+  "state": "open",
+  "title": "ET16F2 · Does the inverse-density error of the triple cutoff tend to zero?",
+  "updated_at": "2026-12-12T11:36:39Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 3,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/issues/9",
+  "number": 9,
+  "state": "open",
+  "title": "Angle 28 · Can the three-scale ratio exceed 1 by a fixed amount infinitely often?",
+  "updated_at": "2026-12-12T12:26:05Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 2,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/issues/8",
+  "number": 8,
+  "state": "open",
+  "title": "SP-46 · Can a single infinite 3-AP-free set beat the quarter bound in liminf?",
+  "updated_at": "2026-12-12T11:48:39Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 2,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/issues/7",
+  "number": 7,
+  "state": "open",
+  "title": "SP-34 · Does every interval satisfy 4r₃(2N) ≥ 5r₃(N)?",
+  "updated_at": "2026-12-12T12:04:53Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 10,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/issues/6",
+  "number": 6,
+  "state": "closed",
+  "title": "Erdős 142 / Behrend constant: reflection-doubling bounds and a rational two-state tower refinement",
+  "updated_at": "2026-12-12T11:59:35Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 5,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/pull/5",
+  "number": 5,
+  "state": "closed",
+  "title": "Lean: sorry-free proved modules, Szekeres bound for every n, text hygiene scan",
+  "updated_at": "2026-12-08T09:30:17Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 3,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/pull/4",
+  "number": 4,
+  "state": "closed",
+  "title": "Correct the paper series and add Elsholtz-Roth to its frontier tables",
+  "updated_at": "2026-12-01T22:46:14Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 2,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/pull/3",
+  "number": 3,
+  "state": "closed",
+  "title": "Register the Elsholtz-Roth lower bound and bring the registers up to 1 December",
+  "updated_at": "2026-12-01T22:50:26Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 2,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/pull/2",
+  "number": 2,
+  "state": "closed",
+  "title": "Publish the multi-system research dossier on GitHub Pages",
+  "updated_at": "2026-12-01T22:50:26Z"
+ },
+ {
+  "repository": "atlas",
+  "comments": 2,
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/pull/1",
+  "number": 1,
+  "state": "closed",
+  "title": "Record the Linux Lean replay and the 1 December literature delta",
+  "updated_at": "2026-12-01T22:46:13Z"
+ },
+ {
+  "repository": "dossier",
+  "comments": 0,
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/issues/8",
+  "number": 8,
+  "state": "open",
+  "title": "WD12F3 · Connect finite-prefix attainment to the real limsup in Lean",
+  "updated_at": "2026-12-12T11:53:04Z"
+ },
+ {
+  "repository": "dossier",
+  "comments": 0,
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/issues/7",
+  "number": 7,
+  "state": "open",
+  "title": "Prime-length mixed thresholds · Connect the Lean lemmas to the full upper bound",
+  "updated_at": "2026-12-12T11:45:50Z"
+ },
+ {
+  "repository": "dossier",
+  "comments": 0,
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/issues/6",
+  "number": 6,
+  "state": "open",
+  "title": "Five.five_bound · Formalize the optimization of the five-term inequality",
+  "updated_at": "2026-12-12T11:40:49Z"
+ },
+ {
+  "repository": "dossier",
+  "comments": 0,
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/issues/5",
+  "number": 5,
+  "state": "open",
+  "title": "Relative asymptotics for triples · Can both signed power errors have mean zero?",
+  "updated_at": "2026-12-12T11:36:24Z"
+ },
+ {
+  "repository": "dossier",
+  "comments": 0,
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/issues/4",
+  "number": 4,
+  "state": "open",
+  "title": "Torus grid · Can a reducible line have fibre sizes 19, 18, 18?",
+  "updated_at": "2026-12-12T11:35:38Z"
+ },
+ {
+  "repository": "dossier",
+  "comments": 2,
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/issues/3",
+  "number": 3,
+  "state": "closed",
+  "title": "SP-34 · Verify the three interval extremum definitions agree in Lean",
+  "updated_at": "2026-12-12T11:45:23Z"
+ },
+ {
+  "repository": "dossier",
+  "comments": 1,
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/issues/2",
+  "number": 2,
+  "state": "open",
+  "title": "Interval splits · Determine the smallest additive constant when the density-drop coefficient is 14",
+  "updated_at": "2026-12-12T11:46:51Z"
+ },
+ {
+  "repository": "dossier",
+  "comments": 1,
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/issues/1",
+  "number": 1,
+  "state": "closed",
+  "title": "SP-35 · Formalize the remaining Kelley–Meka upper bound for triples",
+  "updated_at": "2026-12-12T11:49:15Z"
+ }
+]

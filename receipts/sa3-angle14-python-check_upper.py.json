@@ -1,0 +1,7 @@
+{
+  "folder": "sa3-angle14",
+  "command": "python -B check_upper.py",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "exit": 0,
+  "output": "35 lifts on [0,30]. Sum = 7776 - 20165 a - 54 y(0,2,11,23). Upper = 7776/20165.\nFour corruption tests rejected.\n"
+}

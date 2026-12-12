@@ -1,0 +1,7 @@
+{
+  "folder": "five_blocks",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "command": "python -B check_five.py",
+  "exit": 0,
+  "output": "Four gap and ten triple signs checked, 698,180 pairs in 420 packings.\nRounding, packing and descent checked in 76,940 parameter cases.\nAll 30,816 feasible (m,n,s) through m=75 at minimum j checked.\nk = 3, exact maxima through 18: [0, 1, 2, 2, 3, 4, 4, 4, 4, 5, 5, 6, 6, 7, 8, 8, 8, 8, 8]\nk = 4, exact maxima through 18: [0, 1, 2, 3, 3, 4, 5, 5, 6, 7, 8, 8, 8, 9, 9, 10, 10, 11, 11]\nk = 5, exact maxima through 18: [0, 1, 2, 3, 4, 4, 5, 6, 7, 8, 8, 9, 10, 11, 12, 12, 13, 14, 15]\nk = 6, exact maxima through 18: [0, 1, 2, 3, 4, 5, 5, 6, 7, 8, 9, 9, 10, 11, 12, 13, 13, 14, 15]\nk = 7, exact maxima through 18: [0, 1, 2, 3, 4, 5, 6, 6, 7, 8, 9, 10, 11, 12, 12, 13, 14, 15, 16]\nk = 8, exact maxima through 18: [0, 1, 2, 3, 4, 5, 6, 7, 7, 8, 9, 10, 11, 12, 13, 13, 14, 15, 16]\nChecked 6 x 2^18 masks and the finite inequalities at those lengths.\n"
+}

@@ -1,0 +1,7 @@
+{
+  "folder": "sa3-angle14",
+  "command": "node symbolic.mjs",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "exit": 0,
+  "output": "{\n  ranks: [ 1, 828, 180432, 6347322 ],\n  overlaps: [ 5965672, 539523, 23214, 174 ],\n  profiles: 240098,\n  exceptions: [\n    659748, 4338,\n      4350, 4074,\n      4158, 4224,\n      4326, 4302\n  ],\n  atomCount: 11524704,\n  rowCount: 1920784,\n  minAtom: 0,\n  minRow: 0\n}\nPASS | SA3 interval lower bound 952/2475\n"
+}

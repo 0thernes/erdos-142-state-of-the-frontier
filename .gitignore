@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+*.exe
+*.o
+*.obj
+*.zip
+*.zip.sha256
+*.tmp
+~$*
+.DS_Store
+Thumbs.db

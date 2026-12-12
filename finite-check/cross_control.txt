@@ -1,0 +1,4 @@
+controls K=9 D=11 feasible 16 infeasible 16
+controls K=8 D=10 feasible 16 infeasible 16
+controls K=7 D=9 feasible 16 infeasible 16
+controls K=9 D=10 feasible 15 infeasible 17

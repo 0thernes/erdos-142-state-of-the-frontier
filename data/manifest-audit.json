@@ -1,0 +1,20 @@
+{
+ "atlas/white-paper/MANIFEST.sha256": {
+  "counts": {
+   "match": 18
+  },
+  "exceptions": []
+ },
+ "atlas/MANIFEST.sha256": {
+  "counts": {
+   "match": 5061
+  },
+  "exceptions": []
+ },
+ "dossier/CHECKSUMS.sha256": {
+  "counts": {
+   "match": 1391
+  },
+  "exceptions": []
+ }
+}

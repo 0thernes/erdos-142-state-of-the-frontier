@@ -1,0 +1,91 @@
+﻿id,title,tier,edition,observation,sample path,atlas,dossier,ten
+A01,README with a one-line purpose,core,Documented,"README covers opening, filters, examples, versions, reproduction and status. Verify from a newly extracted package.",README.md,present,present,present
+A02,Badge ribbon,recommended,External,The README links to GitHub Actions and release v1.0.0. Check the live links for current hosted status.,,untested,untested,untested
+A03,Quickstart that works from a clean clone,core,Documented,"README covers opening, filters, examples, versions, reproduction and status. Verify from a newly extracted package.",,untested,untested,untested
+A04,Usage examples,core,Documented,"README covers opening, filters, examples, versions, reproduction and status. Verify from a newly extracted package.",,untested,untested,untested
+A05,Demo media,recommended,Included,Preview.png is a browser rendering of the working atlas.,,untested,untested,untested
+A06,LICENSE,core,Scoped,See THIRD_PARTY_NOTICES.md and the original licenses. No new blanket license granted over external works.,LICENSE,present,present,present
+A07,CHANGELOG,core,Partial,Edition 1.0.0 is dated and documented. Match VERSION to the release tag. Some display strings are also stored in templates.,CHANGELOG.md,present,present,absent
+A08,"Semantic version, tags and a single version source",core,Partial,Edition 1.0.0 is dated and documented. Match VERSION to the release tag. Some display strings are also stored in templates.,VERSION,present,present,absent
+A09,Automated tests that pass,core,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",,untested,untested,untested
+A10,Informational CI,core,Prepared,A read-only Linux and Windows workflow runs the offline package checks. Check the Actions page for the result on a given commit.,.github/workflows/,present,present,present
+A11,Releases,recommended,External,The README links to GitHub Actions and release v1.0.0. Check the live links for current hosted status.,,untested,untested,untested
+A12,.gitignore,core,Included,"Standard text settings, generated-file exclusions and CITATION.cff.",.gitignore,present,present,present
+A13,.gitattributes and .editorconfig,recommended,Included,"Standard text settings, generated-file exclusions and CITATION.cff.",.editorconfig,present,present,absent
+A14,CONTRIBUTING guide,recommended,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",CONTRIBUTING.md,present,present,absent
+A15,CODE_OF_CONDUCT,recommended,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",CODE_OF_CONDUCT.md,present,present,absent
+A16,SECURITY.md,core,Included,SECURITY.md distinguishes public mathematical corrections from private reports and explains file verification.,SECURITY.md,present,present,absent
+A17,SUPPORT.md,recommended,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",SUPPORT.md,present,present,absent
+A18,Issue templates,recommended,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",.github/ISSUE_TEMPLATE/,present,present,absent
+A19,About description and topics,core,External,Check repository settings separately. The frozen files cannot establish a live GitHub setting.,,untested,untested,untested
+A20,docs/ folder,recommended,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",docs/,present,present,absent
+A21,Architecture Decision Records,recommended,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",docs/adr/,present,present,absent
+A22,CITATION.cff,advanced,Included,"Standard text settings, generated-file exclusions and CITATION.cff.",CITATION.cff,present,present,present
+A23,Clean history and correct identity,core,External,Release history and commit dates are recorded separately by GitHub.,,untested,untested,untested
+A24,"No secrets, build output or huge files committed",core,Partial,"Public-scope inputs, path and secret-pattern screening, offline display and package checks. No formal security assessment or SBOM.",,untested,untested,untested
+A25,Cross-platform CI,recommended,Prepared,A read-only Linux and Windows workflow runs the offline package checks. Check the Actions page for the result on a given commit.,,untested,untested,untested
+A26,Social preview image,recommended,External,Check repository settings separately. The frozen files cannot establish a live GitHub setting.,,untested,untested,untested
+A27,Pages demo or docs site,advanced,External,Check repository settings separately. The frozen files cannot establish a live GitHub setting.,,untested,untested,untested
+A28,Package manifest,recommended,Outside scope,"Static review with no online service, model runtime, mutable store or hosted deployment.",,untested,untested,untested
+A29,ROADMAP.md,recommended,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",ROADMAP.md,present,present,absent
+A30,Labels for the finding classes,recommended,External,Check repository settings separately. The frozen files cannot establish a live GitHub setting.,,untested,untested,untested
+A31,Task runner with one-word commands,core,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",,untested,untested,untested
+A32,"Agent entry points: AGENTS.md canonical, plus CLAUDE.md, GEMINI.md, Cursor rules, llms.txt",core,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",AGENTS.md,present,present,absent
+A33,Environment and configuration documented,core,Documented,"README covers opening, filters, examples, versions, reproduction and status. Verify from a newly extracted package.",,untested,untested,untested
+A34,"Observability basics: logs, errors, health",recommended,Outside scope,"Static review with no online service, model runtime, mutable store or hosted deployment.",,untested,untested,untested
+A35,"Data, migrations, backups and an offsite repo mirror",recommended,Outside scope,"Static review with no online service, model runtime, mutable store or hosted deployment.",,untested,untested,untested
+A36,One-command deploy and rollback,recommended,Outside scope,"Static review with no online service, model runtime, mutable store or hosted deployment.",,untested,untested,untested
+A37,Performance budgets,advanced,Outside scope,"Static review with no online service, model runtime, mutable store or hosted deployment.",,untested,untested,untested
+A38,Accessibility and internationalization,core,Partial,"Semantic sections, text labels, keyboard controls, contrast, mobile checks and tagged PDF output. No full accessibility audit or translations.",,untested,untested,untested
+A39,Third-party licensing and attribution,recommended,Scoped,See THIRD_PARTY_NOTICES.md and the original licenses. No new blanket license granted over external works.,THIRD_PARTY_NOTICES.md,present,present,absent
+A40,"AI components pinned, evaluated and budgeted",core,Outside scope,"Static review with no online service, model runtime, mutable store or hosted deployment.",,untested,untested,untested
+A41,Deprecation and upgrade path,advanced,Outside scope,"Static review with no online service, model runtime, mutable store or hosted deployment.",,untested,untested,untested
+A42,Maintenance status,recommended,Documented,"README covers opening, filters, examples, versions, reproduction and status. Verify from a newly extracted package.",,untested,untested,untested
+A43,examples/ directory,recommended,Partial,"Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.",examples/,present,absent,absent
+A44,FAQ and glossary,recommended,Documented,"README covers opening, filters, examples, versions, reproduction and status. Verify from a newly extracted package.",,untested,untested,untested
+A45,Privacy and personal-data handling,core,Partial,"Public-scope inputs, path and secret-pattern screening, offline display and package checks. No formal security assessment or SBOM.",,untested,untested,untested
+B01,Reproducible build from a clean clone,core,Partial,"Hashed source snapshot and package, recorded tools, clean extraction and data checks. Browser PDF metadata and environment can vary. No byte-identical regeneration claim.",,untested,untested,untested
+B02,Pinned toolchains and lockfiles,core,Partial,"Hashed source snapshot and package, recorded tools, clean extraction and data checks. Browser PDF metadata and environment can vary. No byte-identical regeneration claim.",,untested,untested,untested
+B03,Determinism checks,core,Partial,"Hashed source snapshot and package, recorded tools, clean extraction and data checks. Browser PDF metadata and environment can vary. No byte-identical regeneration claim.",,untested,untested,untested
+B04,CLAIMS.md ledger,core,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",CLAIMS.md,present,present,absent
+B05,Falsifiable tests per claim,core,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",,untested,untested,untested
+B06,Negative tests,core,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",,untested,untested,untested
+B07,Regression test per fixed bug,core,Selected checks,"See finite controls, corrupted-input rejection and the interactive acceptance checks. No exhaustive mutation or property coverage claimed.",,untested,untested,untested
+B08,Golden and snapshot tests,recommended,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",,untested,untested,untested
+B09,Contract and API tests,recommended,Selected checks,"See finite controls, corrupted-input rejection and the interactive acceptance checks. No exhaustive mutation or property coverage claimed.",,untested,untested,untested
+B10,Property-based tests,core,Selected checks,"See finite controls, corrupted-input rejection and the interactive acceptance checks. No exhaustive mutation or property coverage claimed.",,untested,untested,untested
+B11,Differential testing,recommended,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",,untested,untested,untested
+B12,Reference implementation as test oracle,recommended,Selected checks,"Independent prefix, plane, catalogue and cycle calculations are limited to the stated cases.",,untested,untested,untested
+B13,Mutation testing,recommended,Selected checks,"See finite controls, corrupted-input rejection and the interactive acceptance checks. No exhaustive mutation or property coverage claimed.",,untested,untested,untested
+B14,Metamorphic testing,advanced,Selected checks,"See finite controls, corrupted-input rejection and the interactive acceptance checks. No exhaustive mutation or property coverage claimed.",,untested,untested,untested
+B15,Fuzzing,recommended,Not assessed,No additional qualification for this engineering control in the research edition.,,untested,untested,untested
+B16,Sanitizers and runtime checkers,core,Not assessed,No additional qualification for this engineering control in the research edition.,,untested,untested,untested
+B17,"Static analysis and linters, report-only",recommended,Not assessed,No additional qualification for this engineering control in the research edition.,,untested,untested,untested
+B18,Strict type checking,recommended,Not assessed,No additional qualification for this engineering control in the research edition.,,untested,untested,untested
+B19,Concurrency and race testing,advanced,Not assessed,No additional qualification for this engineering control in the research edition.,,untested,untested,untested
+B20,Numeric and floating-point stability,advanced,Included,Exact fractions and integers used in finite checks. Coefficient comparisons are rounded and identify the log base.,,untested,untested,untested
+B21,Failure injection,advanced,Selected checks,"See finite controls, corrupted-input rejection and the interactive acceptance checks. No exhaustive mutation or property coverage claimed.",,untested,untested,untested
+B22,Formal specification and proof,advanced,Selected checks,Proof receipts cover named upstream declarations. No claim that the review or all source papers are formalized.,,untested,untested,untested
+B23,Design model checking,advanced,Not assessed,No additional qualification for this engineering control in the research edition.,,untested,untested,untested
+B24,Verified implementation language,advanced,Not assessed,No additional qualification for this engineering control in the research edition.,,untested,untested,untested
+B25,Bounded model checking of real code,advanced,Not assessed,No additional qualification for this engineering control in the research edition.,,untested,untested,untested
+B26,Honest benchmarks,core,Outside scope,"Evidence census and deterministic comparisons. No sampled model benchmark, statistical generalization or prospective experiment.",,untested,untested,untested
+B27,"Performance tracking over time, report-only",advanced,Outside scope,"Evidence census and deterministic comparisons. No sampled model benchmark, statistical generalization or prospective experiment.",,untested,untested,untested
+B28,Controls and multiple seeds,core,Outside scope,"Evidence census and deterministic comparisons. No sampled model benchmark, statistical generalization or prospective experiment.",,untested,untested,untested
+B29,Significance testing,core,Outside scope,"Evidence census and deterministic comparisons. No sampled model benchmark, statistical generalization or prospective experiment.",,untested,untested,untested
+B30,Effect sizes and confidence intervals,core,Outside scope,"Evidence census and deterministic comparisons. No sampled model benchmark, statistical generalization or prospective experiment.",,untested,untested,untested
+B31,Multiple-comparison correction,recommended,Outside scope,"Evidence census and deterministic comparisons. No sampled model benchmark, statistical generalization or prospective experiment.",,untested,untested,untested
+B32,Pre-registration of hypotheses,advanced,Outside scope,"Evidence census and deterministic comparisons. No sampled model benchmark, statistical generalization or prospective experiment.",PREREGISTRATION.md,present,present,absent
+B33,ML evaluation on held-out data,core,Outside scope,"Evidence census and deterministic comparisons. No sampled model benchmark, statistical generalization or prospective experiment.",,untested,untested,untested
+B34,AI hallucination and regression evals,core,Partial,Adversarial cross-reading and independent implementations inside this review. External human refereeing and full third-party replication remain outstanding.,,untested,untested,untested
+B35,"Security scanning, report-only, with optional SBOM",recommended,Partial,"Public-scope inputs, path and secret-pattern screening, offline display and package checks. No formal security assessment or SBOM.",,untested,untested,untested
+B36,Threat model,recommended,Partial,"Public-scope inputs, path and secret-pattern screening, offline display and package checks. No formal security assessment or SBOM.",,untested,untested,untested
+B37,Release hashes and checksums,core,Included,"SHA-256 manifest, Git blob inventory and original source pins. No signed third-party attestation.",,untested,untested,untested
+B38,Build provenance and attestations,recommended,Included,"SHA-256 manifest, Git blob inventory and original source pins. No signed third-party attestation.",,untested,untested,untested
+B39,Data checksums and dataset versioning,recommended,Included,"SHA-256 manifest, Git blob inventory and original source pins. No signed third-party attestation.",,untested,untested,untested
+B40,Audit trail,recommended,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",,untested,untested,untested
+B41,Limitations and real-vs-metaphor,core,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",LIMITATIONS.md,present,present,absent
+B42,What would prove us wrong,core,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",FALSIFIABILITY.md,absent,present,absent
+B43,Replication protocol,core,Included,"Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.",REPLICATION.md,present,present,absent
+B44,Independent replication,advanced,Partial,Adversarial cross-reading and independent implementations inside this review. External human refereeing and full third-party replication remain outstanding.,,untested,untested,untested
+B45,Peer and red-team review,recommended,Partial,Adversarial cross-reading and independent implementations inside this review. External human refereeing and full third-party replication remain outstanding.,,untested,untested,untested

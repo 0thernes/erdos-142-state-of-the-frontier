@@ -1,0 +1,7 @@
+{
+  "folder": "sa3-angle14",
+  "command": "node refined.mjs",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "exit": 0,
+  "output": "19 tight rows, full affine residual {\n  a: -2475,\n  unit: 952,\n  't5,7': 112,\n  't2,3': -24,\n  't2,9': -8,\n  't5,22': -8,\n  't4,5': -16,\n  'q5,4,6': 8,\n  'q5,4,18': 8,\n  't2,5': -120,\n  't1,5': -252,\n  't1,8': -10,\n  'q1,5,3': -16,\n  't3,11': 112,\n  't3,5': -122,\n  't5,9': 168,\n  't7,11': 168\n}\nIndependent systems with distinct multiplier sites by overlap [ 5965672, 539523, 23214, 174 ]\nDistinct moment patterns 240098\nLeast four-site atom numerator 0\nLeast lifted numerators by overlap and mask [\n  [\n       0, 1732, 1732,\n    1936, 1732, 1936,\n    1936,    0\n  ],\n  [\n    5068, 0, 0, 0,\n       0, 0, 0, 0\n  ],\n  [\n    10716, 2604, 2604,\n        0, 2604,    0,\n        0,    0\n  ],\n  [\n    20448, 7144, 7144,\n        0, 7144,    0,\n        0,    0\n  ]\n]\nPASS | unrestricted SA3/N >= 952/2475; restricted optimum 952/2475 for N >= 28\n"
+}

@@ -1,0 +1,7 @@
+{
+  "folder": "p9",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "command": "python -B verify.py",
+  "exit": 0,
+  "output": "PASS order 3, power 1, ordinary error 1 and balanced error 0\nPASS order 5, power 2, ordinary error 1 and balanced error 0\nPASS order 19, power 9, ordinary error 1 and balanced error 0\nPASS order 37, power 18, ordinary error 1 and balanced error 0\nPASS regularity and lift\nPASS even moment\nPASS common dense slices\nPASS first sift\nPASS terminal sift\nPASS sifting cost\nPASS sample and spectrum\nPASS Fourier budget with failing q=8 control\nPASS increment\nPASS rank and radius\nPASS terminal majorants and coefficient\nPASS dyadic boundary including a failing m=5 control\nPASS Rankin length classes\nPASS scalar degree at D=3, C=0\nScope: finite arithmetic and witness checks only.\n"
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "revision": 2552,
+  "release": "85b6117a2b63bad9ddeb240721283bde8463e44ccb404569d9bfd126671bf427",
+  "totals": {
+    "results": 2606,
+    "projects": 1945
+  },
+  "entries": [
+    {
+      "abbreviated": false,
+      "abstract": "Zero-Mathlib Lean 4.35.0 formalization of 18 comparator targets (lean/comparator.json) covering four pillars for zero-error Shannon capacity of discrete torus and confusion graphs: (I) coset-quotient lifting and subgroup quotient upper bounds for H_BPZ and H*, intra-coset conflict/privacy checks, infinite coset-union families meeting the quotient ceilings, and the Baumert expansion pullback homomorphism; (II) four kernel-checked integer independent-set lower bounds for C_25, C_27, C_29, and C_31 (yielding 15-decimal capacity floors outside Lean: C_25 and C_29 exceed Codenotti-Gerace-Resta 2003 Table 1 d=4 values, while C_27 and C_31 are strictly below those 2003 values); (III) a 7-vertex separation graph G_7, a weighted fractional-clique-cover upper bound, and a two-alphabet form of the Buys-Polak-Zuiddam / Tandon Proposition 1 combining rule with admissibility of five BPZ substitution tables; and (IV) exact integer forms of Haemers's 1979 rank bound and Schlafli-graph example and Lovasz's 1979 pentagon upper bound. Shannon capacity Theta and real numbers are not defined in Lean; all capacity conclusions follow outside Lean from the proved integer power inequalities.",
+      "authors": [
+        {
+          "name": "Alexander Stephen Donahue"
+        }
+      ],
+      "classification": {
+        "arxiv": [
+          "math.CO",
+          "cs.IT",
+          "cs.LO"
+        ],
+        "msc2020": [
+          "94A24",
+          "05C69",
+          "03B35"
+        ]
+      },
+      "formalization": {
+        "theorem_names": [
+          "ZeroErrorFrontier.Palomar.prove_t1a",
+          "ZeroErrorFrontier.Palomar.prove_t1b",
+          "ZeroErrorFrontier.Palomar.prove_t1c",
+          "ZeroErrorFrontier.Palomar.prove_t1d",
+          "ZeroErrorFrontier.Palomar.prove_t1e",
+          "ZeroErrorFrontier.Palomar.prove_t1f",
+          "ZeroErrorFrontier.Palomar.prove_t2a",
+          "ZeroErrorFrontier.Palomar.prove_t2b",
+          "ZeroErrorFrontier.Palomar.prove_t2c",
+          "ZeroErrorFrontier.Palomar.prove_t2d",
+          "ZeroErrorFrontier.Palomar.prove_t3a",
+          "ZeroErrorFrontier.Palomar.prove_t3b",
+          "ZeroErrorFrontier.Palomar.prove_t3c",
+          "ZeroErrorFrontier.Palomar.prove_t4a",
+          "ZeroErrorFrontier.Palomar.prove_t4b",
+          "ZeroErrorFrontier.Palomar.prove_t4c",
+          "ZeroErrorFrontier.Palomar.prove_t4d",
+          "ZeroErrorFrontier.Palomar.prove_all_frontier_theorems"
+        ]
+      },
+      "id": "PALOMAR-2026-12-04-000017",
+      "path": "entries/PALOMAR-2026-12-04-000017-v1.json",
+      "preservation": {
+        "repositories": [
+          {
+            "commit": "0474bb0f092f75f8da3b93a4406f42ffc393cb90",
+            "fork_repository": "PalomarArchive/0thernes--zero-error-torus-frontier--edd9c005de9c",
+            "source_repository": "0thernes/zero-error-torus-frontier"
+          }
+        ]
+      },
+      "preview": {
+        "artifact_tree_sha256": "cd409adc9d27af56e88f3bc6fd6a3c3f9351502f189ef53040535a9257d0e84f",
+        "version": 1
+      },
+      "published_at": "2026-12-04T06:50:17Z",
+      "source": {
+        "commit": "0474bb0f092f75f8da3b93a4406f42ffc393cb90",
+        "project_path": "lean",
+        "repository": "0thernes/zero-error-torus-frontier"
+      },
+      "source_omitted": false,
+      "status": "registered",
+      "title": "Coset-Quotient Compression, Separation-Graph Barriers, and Machine-Checked Frontiers for Zero-Error Shannon Capacity",
+      "trust": {
+        "level": "high"
+      },
+      "version": 1,
+      "versions": 1
+    }
+  ],
+  "previous": null,
+  "next": null,
+  "dropped": [],
+  "message": null
+}

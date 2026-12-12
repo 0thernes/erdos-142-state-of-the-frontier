@@ -1,0 +1,940 @@
+{
+  "cutoffs": {
+    "rz": 52,
+    "cells": 226,
+    "extra": 174,
+    "both_sides": 179,
+    "extra_both_sides": 127,
+    "periodic_tests": 46829,
+    "upper_nodes": 549576548,
+    "rows": [
+      {
+        "k": 3,
+        "D": [
+          1,
+          2
+        ],
+        "value": "2/3",
+        "period": 3,
+        "first_violation": 3,
+        "upper_at": 1,
+        "nodes": 3,
+        "max_surplus": 2,
+        "peak_length": 2
+      },
+      {
+        "k": 3,
+        "D": [
+          3,
+          3
+        ],
+        "value": "1/2",
+        "period": 8,
+        "first_violation": 4,
+        "upper_at": 3,
+        "nodes": 9,
+        "max_surplus": 3,
+        "peak_length": 5
+      },
+      {
+        "k": 3,
+        "D": [
+          4,
+          8
+        ],
+        "value": "4/9",
+        "period": 9,
+        "first_violation": 9,
+        "upper_at": 4,
+        "nodes": 28,
+        "max_surplus": 16,
+        "peak_length": 5
+      },
+      {
+        "k": 3,
+        "D": [
+          9,
+          9
+        ],
+        "value": "2/5",
+        "period": 10,
+        "first_violation": 10,
+        "upper_at": 9,
+        "nodes": 164,
+        "max_surplus": 12,
+        "peak_length": 14
+      },
+      {
+        "k": 3,
+        "D": [
+          10,
+          10
+        ],
+        "value": "4/11",
+        "period": 11,
+        "first_violation": 11,
+        "upper_at": 10,
+        "nodes": 592,
+        "max_surplus": 32,
+        "peak_length": 14
+      },
+      {
+        "k": 3,
+        "D": [
+          11,
+          11
+        ],
+        "value": "1/3",
+        "period": 24,
+        "first_violation": 12,
+        "upper_at": 11,
+        "nodes": 3089,
+        "max_surplus": 10,
+        "peak_length": 14
+      },
+      {
+        "k": 3,
+        "D": [
+          12,
+          12
+        ],
+        "value": "56/177",
+        "period": 177,
+        "first_violation": 13,
+        "upper_at": 12,
+        "nodes": 62259,
+        "max_surplus": 632,
+        "peak_length": 14
+      },
+      {
+        "k": 3,
+        "D": [
+          13,
+          18
+        ],
+        "value": "6/19",
+        "period": 19,
+        "first_violation": 19,
+        "upper_at": 13,
+        "nodes": 11651,
+        "max_surplus": 68,
+        "peak_length": 14
+      },
+      {
+        "k": 3,
+        "D": [
+          19,
+          26
+        ],
+        "value": "8/27",
+        "period": 27,
+        "first_violation": 27,
+        "upper_at": 19,
+        "nodes": 33726,
+        "max_surplus": 104,
+        "peak_length": 14
+      },
+      {
+        "k": 3,
+        "D": [
+          27,
+          27
+        ],
+        "value": "2/7",
+        "period": 28,
+        "first_violation": 28,
+        "upper_at": 27,
+        "nodes": 79685,
+        "max_surplus": 30,
+        "peak_length": 41
+      },
+      {
+        "k": 3,
+        "D": [
+          28,
+          28
+        ],
+        "value": "8/29",
+        "period": 29,
+        "first_violation": 29,
+        "upper_at": 28,
+        "nodes": 285078,
+        "max_surplus": 136,
+        "peak_length": 41
+      },
+      {
+        "k": 3,
+        "D": [
+          29,
+          36
+        ],
+        "value": "10/37",
+        "period": 37,
+        "first_violation": 37,
+        "upper_at": 29,
+        "nodes": 549165,
+        "max_surplus": 182,
+        "peak_length": 41
+      },
+      {
+        "k": 3,
+        "D": [
+          37,
+          38
+        ],
+        "value": "10/39",
+        "period": 39,
+        "first_violation": 39,
+        "upper_at": 37,
+        "nodes": 2978195,
+        "max_surplus": 214,
+        "peak_length": 41
+      },
+      {
+        "k": 3,
+        "D": [
+          39,
+          51
+        ],
+        "value": "3/13",
+        "period": 52,
+        "first_violation": 52,
+        "upper_at": 39,
+        "nodes": 90756898,
+        "max_surplus": 85,
+        "peak_length": 41
+      },
+      {
+        "k": 3,
+        "D": [
+          52,
+          64
+        ],
+        "value": "14/65",
+        "period": 65,
+        "first_violation": 65
+      },
+      {
+        "k": 3,
+        "D": [
+          65,
+          68
+        ],
+        "value": "14/69",
+        "period": 69,
+        "first_violation": 69
+      },
+      {
+        "k": 3,
+        "D": [
+          69,
+          84
+        ],
+        "value": "1/5",
+        "period": 85,
+        "first_violation": 85
+      },
+      {
+        "k": 4,
+        "D": [
+          1,
+          1
+        ],
+        "value": "3/4",
+        "period": 4,
+        "first_violation": 2,
+        "upper_at": 1,
+        "nodes": 4,
+        "max_surplus": 3,
+        "peak_length": 3
+      },
+      {
+        "k": 4,
+        "D": [
+          2,
+          3
+        ],
+        "value": "2/3",
+        "period": 12,
+        "first_violation": 4,
+        "upper_at": 2,
+        "nodes": 13,
+        "max_surplus": 4,
+        "peak_length": 10
+      },
+      {
+        "k": 4,
+        "D": [
+          4,
+          4
+        ],
+        "value": "3/5",
+        "period": 5,
+        "first_violation": 5,
+        "upper_at": 4,
+        "nodes": 66,
+        "max_surplus": 10,
+        "peak_length": 10
+      },
+      {
+        "k": 4,
+        "D": [
+          5,
+          6
+        ],
+        "value": "4/7",
+        "period": 7,
+        "first_violation": 7,
+        "upper_at": 5,
+        "nodes": 128,
+        "max_surplus": 16,
+        "peak_length": 10
+      },
+      {
+        "k": 4,
+        "D": [
+          7,
+          10
+        ],
+        "value": "6/11",
+        "period": 11,
+        "first_violation": 11,
+        "upper_at": 7,
+        "nodes": 410,
+        "max_surplus": 28,
+        "peak_length": 10
+      },
+      {
+        "k": 4,
+        "D": [
+          11,
+          11
+        ],
+        "value": "27/56",
+        "period": 56,
+        "first_violation": 12,
+        "upper_at": 11,
+        "nodes": 194741,
+        "max_surplus": 215,
+        "peak_length": 75
+      },
+      {
+        "k": 4,
+        "D": [
+          12,
+          13
+        ],
+        "value": "33/70",
+        "period": 140,
+        "first_violation": 14,
+        "upper_at": 12,
+        "nodes": 2298968,
+        "max_surplus": 278,
+        "peak_length": 34
+      },
+      {
+        "k": 4,
+        "D": [
+          14,
+          16
+        ],
+        "value": "8/17",
+        "period": 17,
+        "first_violation": 17,
+        "upper_at": 14,
+        "nodes": 213576,
+        "max_surplus": 68,
+        "peak_length": 34
+      },
+      {
+        "k": 4,
+        "D": [
+          17,
+          21
+        ],
+        "value": "5/11",
+        "period": 22,
+        "first_violation": 22,
+        "upper_at": 17,
+        "nodes": 1480031,
+        "max_surplus": 50,
+        "peak_length": 34
+      },
+      {
+        "k": 4,
+        "D": [
+          22,
+          22
+        ],
+        "value": "16/39",
+        "period": 78,
+        "first_violation": 23
+      },
+      {
+        "k": 4,
+        "D": [
+          23,
+          26
+        ],
+        "value": "11/27",
+        "period": 27,
+        "first_violation": 27
+      },
+      {
+        "k": 4,
+        "D": [
+          27,
+          34
+        ],
+        "value": "2/5",
+        "period": 35,
+        "first_violation": 35
+      },
+      {
+        "k": 5,
+        "D": [
+          1,
+          4
+        ],
+        "value": "4/5",
+        "period": 5,
+        "first_violation": 5,
+        "upper_at": 1,
+        "nodes": 5,
+        "max_surplus": 4,
+        "peak_length": 4
+      },
+      {
+        "k": 5,
+        "D": [
+          5,
+          5
+        ],
+        "value": "2/3",
+        "period": 24,
+        "first_violation": 6,
+        "upper_at": 5,
+        "nodes": 763,
+        "max_surplus": 10,
+        "peak_length": 19
+      },
+      {
+        "k": 5,
+        "D": [
+          6,
+          6
+        ],
+        "value": "11/17",
+        "period": 34,
+        "first_violation": 7,
+        "upper_at": 6,
+        "nodes": 9126,
+        "max_surplus": 63,
+        "peak_length": 19
+      },
+      {
+        "k": 5,
+        "D": [
+          7,
+          24
+        ],
+        "value": "16/25",
+        "period": 25,
+        "first_violation": 25,
+        "upper_at": 7,
+        "nodes": 6322,
+        "max_surplus": 96,
+        "peak_length": 19
+      },
+      {
+        "k": 6,
+        "D": [
+          1,
+          1
+        ],
+        "value": "5/6",
+        "period": 6,
+        "first_violation": 2,
+        "upper_at": 1,
+        "nodes": 6,
+        "max_surplus": 5,
+        "peak_length": 5
+      },
+      {
+        "k": 6,
+        "D": [
+          2,
+          4
+        ],
+        "value": "4/5",
+        "period": 5,
+        "first_violation": 5,
+        "upper_at": 2,
+        "nodes": 19,
+        "max_surplus": 6,
+        "peak_length": 16
+      },
+      {
+        "k": 6,
+        "D": [
+          5,
+          5
+        ],
+        "value": "11/15",
+        "period": 30,
+        "first_violation": 6,
+        "upper_at": 5,
+        "nodes": 1562,
+        "max_surplus": 44,
+        "peak_length": 26
+      },
+      {
+        "k": 6,
+        "D": [
+          6,
+          6
+        ],
+        "value": "5/7",
+        "period": 7,
+        "first_violation": 7,
+        "upper_at": 6,
+        "nodes": 3428,
+        "max_surplus": 24,
+        "peak_length": 26
+      },
+      {
+        "k": 6,
+        "D": [
+          7,
+          7
+        ],
+        "value": "28/41",
+        "period": 123,
+        "first_violation": 8,
+        "upper_at": 7,
+        "nodes": 401551,
+        "max_surplus": 174,
+        "peak_length": 26
+      },
+      {
+        "k": 6,
+        "D": [
+          8,
+          8
+        ],
+        "value": "277/412",
+        "period": 412,
+        "first_violation": 9,
+        "upper_at": 8,
+        "nodes": 15556858,
+        "max_surplus": 1862,
+        "peak_length": 26
+      },
+      {
+        "k": 6,
+        "D": [
+          9,
+          9
+        ],
+        "value": "75/112",
+        "period": 112,
+        "first_violation": 10,
+        "upper_at": 9,
+        "nodes": 7952354,
+        "max_surplus": 514,
+        "peak_length": 26
+      },
+      {
+        "k": 6,
+        "D": [
+          10,
+          10
+        ],
+        "value": "17/26",
+        "period": 26,
+        "first_violation": 11,
+        "upper_at": 10,
+        "nodes": 268677954,
+        "max_surplus": 131,
+        "peak_length": 81
+      },
+      {
+        "k": 6,
+        "D": [
+          11,
+          11
+        ],
+        "value": "58/89",
+        "period": 89,
+        "first_violation": 12,
+        "upper_at": 11,
+        "nodes": 97431846,
+        "max_surplus": 464,
+        "peak_length": 81
+      },
+      {
+        "k": 7,
+        "D": [
+          1,
+          6
+        ],
+        "value": "6/7",
+        "period": 7,
+        "first_violation": 7,
+        "upper_at": 1,
+        "nodes": 7,
+        "max_surplus": 6,
+        "peak_length": 6
+      },
+      {
+        "k": 7,
+        "D": [
+          7,
+          7
+        ],
+        "value": "37/49",
+        "period": 49,
+        "first_violation": 8,
+        "upper_at": 7,
+        "nodes": 274103,
+        "max_surplus": 247,
+        "peak_length": 41
+      },
+      {
+        "k": 7,
+        "D": [
+          8,
+          8
+        ],
+        "value": "31/42",
+        "period": 84,
+        "first_violation": 9
+      },
+      {
+        "k": 7,
+        "D": [
+          9,
+          48
+        ],
+        "value": "36/49",
+        "period": 49,
+        "first_violation": 49,
+        "upper_at": 9,
+        "nodes": 21003914,
+        "max_surplus": 288,
+        "peak_length": 41
+      },
+      {
+        "k": 8,
+        "D": [
+          1,
+          1
+        ],
+        "value": "7/8",
+        "period": 8,
+        "first_violation": 2,
+        "upper_at": 1,
+        "nodes": 8,
+        "max_surplus": 7,
+        "peak_length": 7
+      },
+      {
+        "k": 8,
+        "D": [
+          2,
+          6
+        ],
+        "value": "6/7",
+        "period": 7,
+        "first_violation": 7,
+        "upper_at": 2,
+        "nodes": 25,
+        "max_surplus": 8,
+        "peak_length": 22
+      },
+      {
+        "k": 8,
+        "D": [
+          7,
+          7
+        ],
+        "value": "11/14",
+        "period": 56,
+        "first_violation": 8,
+        "upper_at": 7,
+        "nodes": 412276,
+        "max_surplus": 66,
+        "peak_length": 50
+      },
+      {
+        "k": 8,
+        "D": [
+          8,
+          10
+        ],
+        "value": "43/56",
+        "period": 56,
+        "first_violation": 11,
+        "upper_at": 8,
+        "nodes": 19086348,
+        "max_surplus": 314,
+        "peak_length": 50
+      },
+      {
+        "k": 9,
+        "D": [
+          1,
+          2
+        ],
+        "value": "8/9",
+        "period": 9,
+        "first_violation": 3,
+        "upper_at": 1,
+        "nodes": 9,
+        "max_surplus": 8,
+        "peak_length": 8
+      },
+      {
+        "k": 9,
+        "D": [
+          3,
+          6
+        ],
+        "value": "6/7",
+        "period": 7,
+        "first_violation": 7,
+        "upper_at": 3,
+        "nodes": 125,
+        "max_surplus": 10,
+        "peak_length": 17
+      },
+      {
+        "k": 9,
+        "D": [
+          7,
+          8
+        ],
+        "value": "22/27",
+        "period": 27,
+        "first_violation": 9,
+        "upper_at": 7,
+        "nodes": 203830,
+        "max_surplus": 98,
+        "peak_length": 52
+      },
+      {
+        "k": 9,
+        "D": [
+          9,
+          9
+        ],
+        "value": "50/63",
+        "period": 63,
+        "first_violation": 10,
+        "upper_at": 9,
+        "nodes": 19603883,
+        "max_surplus": 300,
+        "peak_length": 57
+      },
+      {
+        "k": 10,
+        "D": [
+          1,
+          1
+        ],
+        "value": "9/10",
+        "period": 10,
+        "first_violation": 2,
+        "upper_at": 1,
+        "nodes": 10,
+        "max_surplus": 9,
+        "peak_length": 9
+      },
+      {
+        "k": 10,
+        "D": [
+          2,
+          2
+        ],
+        "value": "8/9",
+        "period": 9,
+        "first_violation": 3,
+        "upper_at": 2,
+        "nodes": 31,
+        "max_surplus": 10,
+        "peak_length": 28
+      },
+      {
+        "k": 10,
+        "D": [
+          3,
+          3
+        ],
+        "value": "20/23",
+        "period": 23,
+        "first_violation": 4,
+        "upper_at": 3,
+        "nodes": 204,
+        "max_surplus": 38,
+        "peak_length": 28
+      },
+      {
+        "k": 10,
+        "D": [
+          4,
+          4
+        ],
+        "value": "13/15",
+        "period": 30,
+        "first_violation": 5,
+        "upper_at": 4,
+        "nodes": 276,
+        "max_surplus": 26,
+        "peak_length": 28
+      },
+      {
+        "k": 10,
+        "D": [
+          5,
+          6
+        ],
+        "value": "6/7",
+        "period": 7,
+        "first_violation": 7,
+        "upper_at": 5,
+        "nodes": 1226,
+        "max_surplus": 14,
+        "peak_length": 28
+      }
+    ]
+  },
+  "planes": {
+    "chart_progressions": 15500,
+    "lines": 775,
+    "occupancy": {
+      "42": [
+        [
+          0,
+          132
+        ],
+        [
+          1,
+          186
+        ],
+        [
+          2,
+          255
+        ],
+        [
+          3,
+          202
+        ]
+      ],
+      "70": [
+        [
+          0,
+          35
+        ],
+        [
+          1,
+          40
+        ],
+        [
+          2,
+          225
+        ],
+        [
+          3,
+          220
+        ],
+        [
+          4,
+          255
+        ]
+      ]
+    },
+    "plane_minima": [
+      -1650,
+      -705,
+      261,
+      1233,
+      2121,
+      2835,
+      3770
+    ],
+    "class_minimum": 5,
+    "profiles": [
+      [
+        9,
+        9,
+        9,
+        9,
+        18
+      ],
+      [
+        9,
+        9,
+        9,
+        10,
+        17
+      ],
+      [
+        9,
+        9,
+        9,
+        11,
+        16
+      ],
+      [
+        9,
+        9,
+        10,
+        10,
+        16
+      ]
+    ]
+  },
+  "witnesses": {
+    "ergezer_triples": 12341,
+    "ergezer_steps": 11025,
+    "saturation_witnesses": {
+      "3": 65,
+      "4": 54
+    },
+    "ternary_histogram_only": {
+      "deletion_sets": 704494193,
+      "viable_deletions": 560940,
+      "full_candidates": 4893284
+    }
+  },
+  "prime": {
+    "cover_edges": 24088,
+    "lcm_pairs": 365,
+    "exceptional_lcm_cases": [
+      [
+        29,
+        4,
+        15
+      ],
+      [
+        29,
+        6,
+        16
+      ]
+    ]
+  },
+  "digests": {
+    "planes.txt": "8825a005162fe35877b02aef6c3c5a873a9b95391db3cecaa6fc028bfcb89732",
+    "upper.txt": "20c011730a32321ab12d83a43ed4ba43609526d842a5c66e4fd17777d785bea1",
+    "positive.txt": "a99f2bb78c322535fb903a42a61a7cb9d620dbdd23a1c0206806b1a0b2a235d2",
+    "cross_control.txt": "52b1769958926a9dcf47936f432af18020154b35b6c72f28d4da03ceec047220",
+    "search.txt": "a3172af4cb00c3e22f9ba065b7893ac43986037578fe22f2ba87b48295839b5e",
+    "cross.txt": "18a1163b713fb7271267659cd401b386e6194587fbc4f80d44dc39d8e123e888",
+    "primes.txt": "276579cdfe5b0005710028afeef12f0ab4c704b538eb169cd504499b9629acf1",
+    "evidence.json": "939c4b0b5e6b4b72d9e16c41d3b39d282b5bba1bf802274cfc6e1fabee8f59ae",
+    "oeis.json": "1315ad6f4cd4eee95c2b846f12d0508930b46d233c5dbfdff32c04d051a1ec4f",
+    "prefix.cpp": "807379741cd39bc17870c856d109aa2afc081601cf1fd21b06994f04bcb0f56b",
+    "planes.cpp": "cb95edf49153b1208a934d478266a21557a9d5f13155a73151991d2e97d73554",
+    "extract.py": "d10025f89db0c75faa08febcd124e121e0f2672150d87a33df57ff1a8114388e"
+  }
+}

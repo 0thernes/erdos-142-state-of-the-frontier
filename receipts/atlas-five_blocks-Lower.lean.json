@@ -1,0 +1,7 @@
+{
+  "folder": "five_blocks",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "command": "lean -s65536 -j1 -DwarningAsError=true Lower.lean",
+  "exit": 0,
+  "output": "'IntervalGrowth.mono' depends on axioms: [propext, choice, Quot.sound]\n'IntervalGrowth.sub' depends on axioms: [propext, choice, Quot.sound]\n'IntervalGrowth.glue' depends on axioms: [propext, choice, Quot.sound]\n'IntervalGrowth.fivePack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGrowth.fiveBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGrowth.fiveGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGrowth.at809' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGrowth.halfBlock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGrowth.doubleFour' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGrowth.sharpFour' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

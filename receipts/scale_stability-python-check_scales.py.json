@@ -1,0 +1,7 @@
+{
+  "folder": "scale_stability",
+  "command": "python -B check_scales.py",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "exit": 0,
+  "output": "524280 words checked, 271647 nonempty admissible words\n76933427 single-AP and 14115047 selected multi-AP word/list pairs\nk=3: r(1,2,4,8,16)=[1, 2, 3, 4, 8], 60 common-error tests, 30 reverse bounds\nk=4: r(1,2,4,8,16)=[1, 2, 3, 6, 10], 60 common-error tests, 30 reverse bounds\nk=5: r(1,2,4,8,16)=[1, 2, 4, 7, 13], 60 common-error tests, 30 reverse bounds\nk=6: r(1,2,4,8,16)=[1, 2, 4, 7, 13], 60 common-error tests, 30 reverse bounds\nNegative controls passed: prefix excess 1/6, residual needed at 3/20, deficit tight at 1/4.\n"
+}

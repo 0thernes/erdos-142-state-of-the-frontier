@@ -1,0 +1,132 @@
+[
+ {
+  "repository": "atlas",
+  "conclusion": "success",
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973990065",
+  "id": 48973990065,
+  "name": "grok-novelty-gate",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:26:15Z"
+ },
+ {
+  "repository": "atlas",
+  "conclusion": "success",
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973989948",
+  "id": 48973989948,
+  "name": "grok-papers-check",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:26:15Z"
+ },
+ {
+  "repository": "atlas",
+  "conclusion": "success",
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973989976",
+  "id": 48973989976,
+  "name": "grok-lean-core",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:26:56Z"
+ },
+ {
+  "repository": "atlas",
+  "conclusion": "success",
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973989972",
+  "id": 48973989972,
+  "name": "grok-lean-mathlib (optional)",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:30:18Z"
+ },
+ {
+  "repository": "atlas",
+  "conclusion": "success",
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780306",
+  "id": 48973780306,
+  "name": "grok-novelty-gate",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:23:51Z"
+ },
+ {
+  "repository": "atlas",
+  "conclusion": "success",
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780365",
+  "id": 48973780365,
+  "name": "grok-papers-check",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:23:54Z"
+ },
+ {
+  "repository": "atlas",
+  "conclusion": "success",
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780370",
+  "id": 48973780370,
+  "name": "grok-lean-core",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:24:26Z"
+ },
+ {
+  "repository": "atlas",
+  "conclusion": "success",
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780329",
+  "id": 48973780329,
+  "name": "pages",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:24:11Z"
+ },
+ {
+  "repository": "atlas",
+  "conclusion": "success",
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780332",
+  "id": 48973780332,
+  "name": "Complete dyadic blocks",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:25:23Z"
+ },
+ {
+  "repository": "atlas",
+  "conclusion": null,
+  "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780352",
+  "id": 48973780352,
+  "name": "ci",
+  "status": "in_progress",
+  "updated_at": "2026-12-12T12:53:38Z"
+ },
+ {
+  "repository": "dossier",
+  "conclusion": "success",
+  "head_sha": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/48973785493",
+  "id": 48973785493,
+  "name": "Complete dyadic blocks",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:25:14Z"
+ },
+ {
+  "repository": "dossier",
+  "conclusion": "success",
+  "head_sha": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "html_url": "https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/48973785521",
+  "id": 48973785521,
+  "name": "CI — Lean 4.35.0, Zero-Unsafe Rust, Cross-Platform Parity & Provenance",
+  "status": "completed",
+  "updated_at": "2026-12-12T12:27:00Z"
+ },
+ {
+  "repository": "ten",
+  "conclusion": "success",
+  "head_sha": "30528345af76f4597fff1fab317832fef6ad5cdd",
+  "html_url": "https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/48939822565",
+  "id": 48939822565,
+  "name": "CI",
+  "status": "completed",
+  "updated_at": "2026-12-12T06:30:48Z"
+ }
+]

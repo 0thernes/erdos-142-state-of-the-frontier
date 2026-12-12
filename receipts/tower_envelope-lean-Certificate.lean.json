@@ -1,0 +1,7 @@
+{
+  "folder": "tower_envelope",
+  "command": "lean -s65536 -j1 -DwarningAsError=true Certificate.lean",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "exit": 0,
+  "output": "'PowerEnvelope.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PowerEnvelope.bernoulli' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PowerEnvelope.compare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PowerEnvelope.rates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PowerEnvelope.ratArch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BandComparison.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BandComparison.covered' depends on axioms: [propext, Quot.sound]\n'BandComparison.sound' depends on axioms: [propext, Quot.sound]\n'BandComparison.checked' does not depend on any axioms\n'BandComparison.allRows' depends on axioms: [propext, Quot.sound]\n'BandComparison.everyCell' depends on axioms: [propext, Quot.sound]\n'BandComparison.testFunctions' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BandComparison.volume' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BandComparison.seedThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BandComparison.allDepths' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

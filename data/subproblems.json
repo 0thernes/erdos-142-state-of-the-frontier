@@ -1,0 +1,344 @@
+[
+ {
+  "id": "E142-SP-01",
+  "title": "Lean: #3(k) ⇒ `erdos_142.variants.lower` by dyadic block gluing",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L170"
+ },
+ {
+  "id": "E142-SP-02",
+  "title": "Lean bridge H4: OpenAI `QuantitativeDensityBound` ⇒ FC `variants.lower`",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L205"
+ },
+ {
+  "id": "E142-SP-03",
+  "title": "Strict independent replay of the OpenAI family-159 Lean",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L234"
+ },
+ {
+  "id": "E142-SP-04",
+  "title": "Well-posedness kit: non-vacuous formal variants of #142",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L263"
+ },
+ {
+  "id": "E142-SP-05",
+  "title": "The weak ratio theorem: write-up, uniform form, thresholds, novelty",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L302"
+ },
+ {
+  "id": "E142-SP-06",
+  "title": "The additive gap r_{k+1}(N) − r_k(N) diverges on a density-one set [D-here, new]",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L331"
+ },
+ {
+  "id": "E142-SP-07",
+  "title": "\"No formula of type X\": exclusion theorems as negated variants",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L376"
+ },
+ {
+  "id": "E142-SP-08",
+  "title": "The diagonal model: Behrend shape both ways in Z_p^n with ln p ≍ n",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L404"
+ },
+ {
+  "id": "E142-SP-09",
+  "title": "Certified recomputation of the exact-value frontier",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L426"
+ },
+ {
+  "id": "E142-SP-10",
+  "title": "Szekeres at n = 6: is r₃(365) > 64? (And is r₅(469) > 256?)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L455"
+ },
+ {
+  "id": "E142-SP-11",
+  "title": "Doubling minima sit at 2·T_n: test r₃(244) = 47 [OBS, new]",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L481"
+ },
+ {
+  "id": "E142-SP-12",
+  "title": "Replay the late-November cap-set certificates",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L506"
+ },
+ {
+  "id": "E142-SP-13",
+  "title": "Finite-range densities δ₃(D): verify 8/27, extend, compress, prove PoC ≤ Δ",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L525"
+ },
+ {
+  "id": "E142-SP-14",
+  "title": "Line-by-line verification of Raghavan (and of the Kıral claim)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L559"
+ },
+ {
+  "id": "E142-SP-15",
+  "title": "Exact counts of optimized Behrend and EHPS sets: oscillation and the crossover",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L582"
+ },
+ {
+  "id": "E142-SP-16",
+  "title": "Certified upper bounds for r₃ at moderate N, and the window-LP dead end",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L609"
+ },
+ {
+  "id": "E142-SP-17",
+  "title": "Close r₃(212) and replay the Ergezer campaign",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L637"
+ },
+ {
+  "id": "E142-SP-18",
+  "title": "Beat 7/24: numerical optimization of the EHPS building block",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L663"
+ },
+ {
+  "id": "E142-SP-19",
+  "title": "The EHPS premises, and the torus-slice wall as a theorem for a precise class",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L689"
+ },
+ {
+  "id": "E142-SP-20",
+  "title": "The convexity wall: a shape barrier for convex-potential slice constructions",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L712"
+ },
+ {
+  "id": "E142-SP-21",
+  "title": "Hunter's (1−η)·c_k improvement for k ≥ 4",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L728"
+ },
+ {
+  "id": "E142-SP-22",
+  "title": "A 4-AP construction beating the inherited EHPS constant",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L747"
+ },
+ {
+  "id": "E142-SP-23",
+  "title": "Explicit lower-order terms in EHPS, and an infinite-set version",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L765"
+ },
+ {
+  "id": "E142-SP-24",
+  "title": "Structure of extremal sets: counts, uniqueness islands, the echo, commitment",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L785"
+ },
+ {
+  "id": "E142-SP-25",
+  "title": "The regime k ≫ ln N, and the threshold k_{1/2}(N)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L808"
+ },
+ {
+  "id": "E142-SP-26",
+  "title": "The √N scale: is the hitting number f(n², n) ~ n, ~2n, or in between?",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L830"
+ },
+ {
+  "id": "E142-SP-27",
+  "title": "Exact formulas when N is linear in k",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L846"
+ },
+ {
+  "id": "E142-SP-28",
+  "title": "Measure the per-step density-increment cost on Behrend-type sets",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L862"
+ },
+ {
+  "id": "E142-SP-29",
+  "title": "Fully explicit constants and thresholds for KM, BS and Raghavan",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L881"
+ },
+ {
+  "id": "E142-SP-30",
+  "title": "Proof complexity of exact values",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L899"
+ },
+ {
+  "id": "E142-SP-31",
+  "title": "Lean: O'Bryant/Rankin lower bounds for all k",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L915"
+ },
+ {
+  "id": "E142-SP-32",
+  "title": "[N] versus Z/MZ: an exact-constant transfer",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L931"
+ },
+ {
+  "id": "E142-SP-33",
+  "title": "Bad doubling scales: from logarithmic to natural density",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L952"
+ },
+ {
+  "id": "E142-SP-34",
+  "title": "Uniform doubling: is liminf_N r₃(2N)/r₃(N) > 1?",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L975"
+ },
+ {
+  "id": "E142-SP-35",
+  "title": "The liminf of the additive gap",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1003"
+ },
+ {
+  "id": "E142-SP-36",
+  "title": "The ratio question in F_p^n: where it is provable, and the case F₅^n [D-here, new]",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1020"
+ },
+ {
+  "id": "E142-SP-37",
+  "title": "The (p, n) twilight regime",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1053"
+ },
+ {
+  "id": "E142-SP-38",
+  "title": "A density-increment barrier theorem for r₃",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1069"
+ },
+ {
+  "id": "E142-SP-39",
+  "title": "Method test-bed: how far can analytic increments go in F_q^n?",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1088"
+ },
+ {
+  "id": "E142-SP-40",
+  "title": "Protocol portal: number-on-forehead protocols as constructions",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1107"
+ },
+ {
+  "id": "E142-SP-41",
+  "title": "Supersaturation: the minimal 3-AP count at density α",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1123"
+ },
+ {
+  "id": "E142-SP-42",
+  "title": "Sharp transference to sparse random hosts",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1138"
+ },
+ {
+  "id": "E142-SP-43",
+  "title": "Counting AP-free sets for k = 3, 4 at every n (MOR Q7.1)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1153"
+ },
+ {
+  "id": "E142-SP-44",
+  "title": "Sister problems: #201, #1186 and #1178",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1171"
+ },
+ {
+  "id": "E142-SP-45",
+  "title": "LeanAPAP: Kelley–Meka, then Raghavan, in Lean",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1194"
+ },
+ {
+  "id": "E142-SP-46",
+  "title": "Infinite 3-AP-free sets: the best liminf |A ∩ [N]|/r₃(N)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1212"
+ },
+ {
+  "id": "E142-SP-47",
+  "title": "Raise the k = 3 upper exponent above 1/6 (target 1/5)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1231"
+ },
+ {
+  "id": "E142-SP-48",
+  "title": "Regular variation H1: r_k(2N) ~ 2·r_k(N)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1255"
+ },
+ {
+  "id": "E142-SP-49",
+  "title": "OpenAI Theorem 1.1: human verification and an explicit ε_k",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1273"
+ },
+ {
+  "id": "E142-SP-50",
+  "title": "A power-of-two transition: r₄ = o(r₅) from an exponent above 1/3",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1296"
+ },
+ {
+  "id": "E142-SP-51",
+  "title": "Stability and inverse theorems for near-extremal 3-AP-free sets",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1312"
+ },
+ {
+  "id": "E142-SP-52",
+  "title": "Existence and value of θ₃",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1332"
+ },
+ {
+  "id": "E142-SP-53",
+  "title": "A Behrend-shape upper bound r₃(N) ≤ N·exp(−c√log N)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1352"
+ },
+ {
+  "id": "E142-SP-54",
+  "title": "A super-Behrend construction (θ₃ < 1/2)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1370"
+ },
+ {
+  "id": "E142-SP-55",
+  "title": "r₃ = o(r₄)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1392"
+ },
+ {
+  "id": "E142-SP-56",
+  "title": "A negative answer: no asymptotic formula in a fixed class (H5)",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1412"
+ },
+ {
+  "id": "E142-SP-57",
+  "title": "The asymptotic formula itself",
+  "status": "Historical question",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md#L1431"
+ }
+]

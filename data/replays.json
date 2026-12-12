@@ -1,0 +1,191 @@
+[
+ {
+  "title": "angle23",
+  "status": "Passed",
+  "summary": "python -B verify.py",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/angle23",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "angle23-python-verify.py.json",
+  "sha256": "e02268cfda5b5a7b83969121a3dd064793d6eabdcce40dc41996217147766c88"
+ },
+ {
+  "title": "angle23",
+  "status": "Passed",
+  "summary": "python -B check_doubling.py --atlas ../out/beta_decay.json",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-angle23-check_doubling.py.json",
+  "sha256": "06e843765772fe42cf0632e787baf89706cf391b5d5905fc61d123ed6ffeada5"
+ },
+ {
+  "title": "five_blocks",
+  "status": "Passed",
+  "summary": "python -B check_five.py",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/five_blocks",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-five_blocks-check_five.py.json",
+  "sha256": "da47c75f024ea7e2ea3d74aa3740a97aa26d98d0878c4fba9aaa69b43ffaddcf"
+ },
+ {
+  "title": "five_blocks",
+  "status": "Passed",
+  "summary": "lean -s65536 -j1 -DwarningAsError=true Lower.lean",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/five_blocks",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-five_blocks-Lower.lean.json",
+  "sha256": "774bada39032185b11b786009455e8bc7d5384e8d8bee7027c50c5d2ce9deeed"
+ },
+ {
+  "title": "interval_growth",
+  "status": "Passed",
+  "summary": "python -B check.py",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/interval_growth",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-interval_growth-check.py.json",
+  "sha256": "bf2144d262c32ce9b039065ddb88104fdf3ef6abc2f4d694c43e4827a033ad12"
+ },
+ {
+  "title": "interval_growth",
+  "status": "Passed",
+  "summary": "lean -s65536 -j1 -DwarningAsError=true IntervalGrowth.lean",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/interval_growth",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-interval_growth-IntervalGrowth.lean.json",
+  "sha256": "752ad502d295c3c7b413b03d60fd27fdb44ef78b76c11d8b3c256789a7ccc940"
+ },
+ {
+  "title": "p9",
+  "status": "Passed",
+  "summary": "lean -s65536 -j1 -DwarningAsError=true AlmostPeriod.lean",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-p9-AlmostPeriod.lean.json",
+  "sha256": "4572869bbfa9fb6e42d347260ea641ef98ee4195ee8d82258317f738e8b93b14"
+ },
+ {
+  "title": "p9",
+  "status": "Passed",
+  "summary": "lean -s65536 -j1 -DwarningAsError=true Scale.lean",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-p9-Scale.lean.json",
+  "sha256": "94c4ee3e97f55effaa9f0f47499b2ea8684f240d33efb505ed53a9ec5f3009e2"
+ },
+ {
+  "title": "p9",
+  "status": "Passed",
+  "summary": "python -B verify.py",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-p9-verify.py.json",
+  "sha256": "8924583a45cb29fe85c7d5eecbb09b0a4b5ff5bb68fb73be85903882801c2c7c"
+ },
+ {
+  "title": "sa2_step_budget",
+  "status": "Passed",
+  "summary": "python -B check.py",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/sa2_step_budget",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-sa2_step_budget-check.py.json",
+  "sha256": "fb0e6ed009c83fb59cdd11c054fe9562fac061a10e3d7cdf01d4a6d503521d60"
+ },
+ {
+  "title": "sa2_step_budget",
+  "status": "Passed",
+  "summary": "lean -s65536 -j1 -DwarningAsError=true StepBudget.lean",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/sa2_step_budget",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "record": "atlas-sa2_step_budget-StepBudget.lean.json",
+  "sha256": "4502223c867a6cf5f9c7d1d9bc0e70cfd82929f7f861623348da4dafe12019f2"
+ },
+ {
+  "title": "capacity32",
+  "status": "Passed",
+  "summary": "python -B verify_walk.py",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/capacity32",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "capacity32-python-verify_walk.py.json",
+  "sha256": "890ee9f9a76fde5d632e98c1bcc3021f585832e68a5bfafc21d0e86d8146309b"
+ },
+ {
+  "title": "interval_l2_13",
+  "status": "Passed",
+  "summary": "python -B replay.py",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/interval_l2_13",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "interval_l2_13-python-replay.py.json",
+  "sha256": "df28272cca6d19a56a6b1c615fc2807f81ce1aab493c11659e3fe8728c1639b4"
+ },
+ {
+  "title": "sa2_sparse_steps",
+  "status": "Passed",
+  "summary": "python -B verify.py",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sa2_sparse_steps",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "sa2_sparse_steps-python-verify.py.json",
+  "sha256": "e73e1ed2a4fc3bcf9a3b7a9bb7f1774edb8f9695a34350f8475f5a069830c031"
+ },
+ {
+  "title": "sa3-angle14",
+  "status": "Passed",
+  "summary": "node refined.mjs",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sa3-angle14",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "sa3-angle14-node-refined.mjs.json",
+  "sha256": "759ba624fe634d16db9a156a4a17e80e85f863bd337069e89f22d1b6cd1a7b7f"
+ },
+ {
+  "title": "sa3-angle14",
+  "status": "Passed",
+  "summary": "node symbolic.mjs",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sa3-angle14",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "sa3-angle14-node-symbolic.mjs.json",
+  "sha256": "f6f48e62c5aa16ae75e029908f37461be08ec81d8f56a43077c9479a68bfc8b2"
+ },
+ {
+  "title": "sa3-angle14",
+  "status": "Passed",
+  "summary": "python -B check_upper.py",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sa3-angle14",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "sa3-angle14-python-check_upper.py.json",
+  "sha256": "16add48f15bafa903d36bc8bb20086091ac269a3a76b59ebd1652f254b97bbb3"
+ },
+ {
+  "title": "saturation_powers",
+  "status": "Passed",
+  "summary": "python -B verify.py --lean",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/saturation_powers",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "saturation_powers-python---lean.json",
+  "sha256": "9cc04cab9ae5015c54304c8546d7645eb0a03fa0f2d49fac8a0a592e09354cfc"
+ },
+ {
+  "title": "scale_stability",
+  "status": "Passed",
+  "summary": "python -B check_five.py",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/scale_stability",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "scale_stability-python-check_five.py.json",
+  "sha256": "6292228a59bf4a3d74e4f83a1960fece537ed9fcead11183be9f35a6caa2b371"
+ },
+ {
+  "title": "scale_stability",
+  "status": "Passed",
+  "summary": "python -B check_scales.py",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/scale_stability",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "scale_stability-python-check_scales.py.json",
+  "sha256": "ec0541cfa5d7e5a33dc28deef720ccaa805145170c6612ce6d79902c05aaec77"
+ },
+ {
+  "title": "tower_envelope",
+  "status": "Passed",
+  "summary": "lean -s65536 -j1 -DwarningAsError=true Certificate.lean",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/tree/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/tower_envelope",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "record": "tower_envelope-lean-Certificate.lean.json",
+  "sha256": "6609518c867edbf80d989b46f4c044f13dfcffa18516a9aa484f559e042aac6b"
+ }
+]

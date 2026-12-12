@@ -1,0 +1,7 @@
+{
+  "folder": "angle23",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "command": "python -B check_doubling.py --atlas ../out/beta_decay.json",
+  "exit": 0,
+  "output": "PASS: 10 periodic witnesses, 17 exact quotients, 3 enclosures, strict separation\nUpper bounds imported from the Atlas, no upper-certificate replay.\n"
+}

@@ -1,0 +1,95 @@
+# How to reproduce the checks
+
+The edition has three levels of verification. Each answers a different question. Use Python 3.12 with UTF-8 enabled and run the commands from the package root. On Windows, `py -3.12` can replace `python`. Leave optimization disabled. The source collection tools use assertions.
+
+## 1 · Check the distributed edition
+
+Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.0.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-2026-12-12.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-2026-12-12.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
+
+```sh
+python -B verify.py
+```
+
+This uses only the standard library. It checks all entries in SHA256SUMS when present, the two registers against original bytes, the ID and decision counts, all 226 periodic witnesses, 21 receipt hashes and exit codes, the finite evidence kit, the 29-cycle code and other portfolio examples. It checks stored proof references and catalogue relationships. The reference links in the report are compared with [the frozen citation inventory](data/citations.json). Of 296 distinct destinations, 117 paths were checked against the three public revisions, 177 returned HTTP 200, and two intentionally point to the withdrawn record and its API response (HTTP 410). These are observations, with no assurance about future availability, peer review or the correctness of a source.
+
+In a Git checkout, run `python -B release.py --check` too. This verifies that the manifest covers exactly the tracked files except itself and checks for unstaged changes. A fresh ZIP has no Git metadata, so the default verifier is the portable option. GitHub Actions runs both tests on Linux and Windows. A green check covers this level only.
+
+## 2 · Inspect the published outputs or rebuild them
+
+Use an isolated Python environment for these optional commands. Only rendering and the full tests require the extra dependencies.
+
+```sh
+python -m pip install -r requirements.txt
+python -m playwright install chromium
+python -B verify.py --full
+```
+
+Skip the browser download when setting the environment variable `CHROME` to an existing compatible executable. The builder also looks for standard Windows installations of Chrome and Edge. The full test compares the embedded atlas payload to the underlying data, exercises filtering, paging, expansion, comparison, geometry, each cutoff length, the 58/89 example and the no-results path. At widths 1440 and 390 it checks overflow and records page errors and remote requests. It extracts both PDF texts, checks all 28 decision headings and external link coverage, then compares workbook records cell by cell, including data types and the no-formula condition on record sheets. It checks the checklist row count. Manual review is still needed for typography, mathematical meaning and assistive technology.
+
+To regenerate the outputs, **work in a disposable copy**. Keep the original release intact. Rename SHA256SUMS in the copy to SHA256SUMS.original so the verifier will test regenerated content independently of the release hashes. Rebuild with the same dependencies and browser.
+
+```sh
+python -B prepare.py
+python -B build.py
+python -B verify.py --full
+```
+
+The inputs are the six review chapters, [roadmap.txt](roadmap.txt), [atlas template](atlas-template.html), CSS, source and catalogue extracts, finite kit and saved receipts. The preparation step derives the dossier, replay index and expanded cutoffs. The builder emits the combined report and renders the atlas, preview, PDFs, HTML and workbook. Font availability, PDF metadata, ZIP metadata, line endings and browser versions can alter bytes or pagination. For verification of the distributed bytes, use the original package. Never regenerate a manifest to make an unexpected mismatch disappear.
+
+## 3 · Recompute from the research sources
+
+### Pinned inputs
+
+Create clean checkouts in a sibling directory named `inputs` with the following local names. Use the exact commits in [corpus.json](data/corpus.json). Configure Git to preserve original bytes (`core.autocrlf=false`) before checkout. On Windows use a short parent path and enable long path handling if necessary.
+
+| Directory | Public source | Commit |
+|---|---|---|
+| atlas | [Erdős 142 Atlas](https://github.com/0thernes/erdos-142-atlas) | `58561c07aa30982ed1fe9545a3eb8e961358403e` |
+| dossier | [Frontier Dossier](https://github.com/0thernes/erdos-142-frontier-dossier) | `9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce` |
+| ten | [Ten Frontiers](https://github.com/0thernes/erdos-142-ten-frontiers) | `30528345af76f4597fff1fab317832fef6ad5cdd` |
+
+In a disposable review copy, the following commands rebuild the Git census, manifest observations and historical extracts.
+
+```sh
+python -B collect.py ../inputs/atlas ../inputs/dossier ../inputs/ten
+python -B history.py ../inputs/atlas
+```
+
+The fixed Git snapshot is recoverable separately from the time-sensitive issue, workflow, repository-visibility, local-scale, DOI and registry observations. Those observations are supplied as frozen data. The local scale is reported only in aggregate. The review judgments and underlying literature comparisons are authored analysis and must be examined directly.
+
+### Direct finite computations
+
+Use the [finite kit](finite-check/README.md). The two additional independent C++17 checks implement planar mask enumeration and upper-bound prefix search. The separate source replay runs seven SAT tests and two overlapping searches for the 54-point blocker. The compiler, solver and expert review of the mathematical reduction remain in the trust boundary.
+
+```sh
+python -B finite-check/audit.py --build
+python -B finite-check/audit.py --repo ../inputs/atlas
+```
+
+Use GCC or Clang for the first command. The second also requires python-sat with CaDiCaL support and runs upstream code. The heavy passes compare outputs with saved transcripts. The transcript-only pass in level 1 does much less work.
+
+### Selected source proof and calculation replays
+
+Use Git, Python 3.12, Node (tested with 25.8.2), and elan with Lean 4.35.0 installed and available on PATH. The scripts copy the selected public source directories to temporary working folders and execute the recorded commands. Inspect them before use. They replace receipts in the disposable review copy. The Ten Frontiers repository is included in the census but its newer toolchain is outside this 21-command selection.
+
+```sh
+python -B replay.py ../inputs
+python -B standalone.py ../inputs
+python -B prepare.py
+```
+
+Compare the resulting 11 Dossier records and 10 Atlas records to [receipts](receipts). Check commands, exit codes, statements and calculations even when environment-specific timing text differs. Rebuild level 2 outputs to reflect changed evidence. Read [Audit](Audit.md) before extrapolating from a selected theorem to an entire proof chain.
+
+### Portfolio and catalogues
+
+```sh
+python -B portfolio-check/verify.py --check
+python -B portfolio-check/catalog_audit.py
+python -B portfolio-check/catalog_audit.py --sources
+```
+
+Only the last command fetches public sources. It compares the selected ledger fields, two catalogues, their external-match counts and 711 declaration pointers in 189 files with the pinned material. A matching token at a given line establishes traceability. It does not establish the meaning or validity of a proof. The independent portfolio checks use concrete examples described in [Portfolio](Portfolio.md).
+
+## Preparing a new distribution
+
+In a dedicated Git repository, review the files to include, update the edition text, dates, version and archive name for a new edition, then stage the intended files. Run `python -B release.py --manifest`, stage SHA256SUMS, run `python -B release.py --check` and the full verifier, then commit. On a clean commit, `python -B release.py --zip` writes a ZIP and sidecar in the parent directory and compares every archived file with its original. It refuses to overwrite an existing ZIP. Never include temporary source checkouts, local working notes, browser profiles, credentials or privately shared materials.

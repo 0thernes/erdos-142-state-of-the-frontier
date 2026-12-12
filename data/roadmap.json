@@ -1,0 +1,448 @@
+[
+ {
+  "id": 1,
+  "field": "Registry",
+  "title": "Palomar registration",
+  "status": "Unconfirmed",
+  "goal": "Two or more external registry IDs for Lasserre results.",
+  "summary": "The Atlas has a challenge, solution, nonvacuity file, adversarial tests and a six-kernel receipt. Palomar lists Ten Frontiers at e7743b1 as PALOMAR-2026-12-07-000031, covering six statements from four prior preprints. The exact Atlas and Dossier repository filters both returned zero entries at revision 2552.",
+  "scope": "No two matching public registry identifiers were established here. Local comparator success and a public registry entry are different events.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/palomar-package/STATEMENT_FIDELITY.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/palomar-package/STATEMENT_FIDELITY.md",
+   "https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/README.md",
+   "https://data.palomar-registry.org/entries/PALOMAR-2026-12-07-000031-v1.json"
+  ],
+  "ref": "a:palomar-package/STATEMENT_FIDELITY.md t:README.md https://data.palomar-registry.org/entries/PALOMAR-2026-12-07-000031-v1.json"
+ },
+ {
+  "id": 2,
+  "field": "Registry",
+  "title": "Upstream formal statement",
+  "status": "Open",
+  "goal": "Merge a repair to the formal-conjectures interface.",
+  "summary": "The Dossier includes an issue proposal and patch. The Google DeepMind source still carries unconstrained k in the principal and Θ targets, answer placeholders, and a separate 1 < k hypothesis on the little-o variant.",
+  "scope": "No corresponding merged fix was established. A corrected interface still needs an explicit, independently defined answer and a proof.",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/upstream-proposal/UPSTREAM_ISSUE_PROPOSAL.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/upstream-proposal/UPSTREAM_ISSUE_PROPOSAL.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/upstream-proposal/FormalConjectures142Patch.lean",
+   "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/142.lean"
+  ],
+  "ref": "d:upstream-proposal/UPSTREAM_ISSUE_PROPOSAL.md d:upstream-proposal/FormalConjectures142Patch.lean https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/142.lean"
+ },
+ {
+  "id": 3,
+  "field": "Registry",
+  "title": "Standalone dissemination",
+  "status": "Partial",
+  "goal": "Extract and submit focused papers and establish external review.",
+  "summary": "The Atlas now has 23 directories under papers/journal and many separate lab manuscripts. Deposits include the thinning paper and adjacent profiles. The Dossier index groups the latest studies by mathematical question.",
+  "scope": "A directory, preprint DOI or automated check does not document referee acceptance. No journal acceptance for these campaign results was established.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/papers/journal",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/docs/STUDY_INDEX.md",
+   "https://doi.org/10.5281/zenodo.25116121"
+  ],
+  "ref": "a:papers/journal d:docs/STUDY_INDEX.md https://doi.org/10.5281/zenodo.25116121"
+ },
+ {
+  "id": 4,
+  "field": "Registry",
+  "title": "Prior work on hierarchies",
+  "status": "Partial",
+  "goal": "Distinguish progression-specific results from general SoS and CSP barriers.",
+  "summary": "The Fourier manuscript discusses Lasserre, Schoenebeck, Tulsiani, Sjöland and the cap-set line. The forbidden progression hypergraph is deterministic. A random constraint lower bound alone would leave this family untreated.",
+  "scope": "Structured instance, degree convention, nonnegativity, localizers and size equations all matter. Coverage of every requested reference and an external priority review remain unconfirmed.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/lasserre_fourier/FourierLasserre.tex",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/lasserre_fourier/FourierLasserre.tex",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/edge_transfer/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/exact_cardinality/README.md"
+  ],
+  "ref": "a:lab/lasserre_fourier/FourierLasserre.tex a:lab/edge_transfer/README.md a:lab/exact_cardinality/README.md"
+ },
+ {
+  "id": 5,
+  "field": "Registry",
+  "title": "Worldwide priority",
+  "status": "Unconfirmed",
+  "goal": "Find an equal or stronger previous result for each flagship.",
+  "summary": "This edition compares the affine and two-state constructions, cap growth, five-term constants, the finite line problem, saturation, cutoff densities and prime thresholds with identifiable earlier authors.",
+  "scope": "Claim-by-claim searches cannot certify a global first. Close candidates may be absent from indexes or share a witness. Preserve dated proof files and solicit replication of the strongest cases.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/SOURCES.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/SOURCES.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/Review.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/README.md"
+  ],
+  "ref": "a:SOURCES.md a:lab/tower_envelope/Review.md d:lab/h5_five/README.md"
+ },
+ {
+  "id": 6,
+  "field": "Registry",
+  "title": "Edition and archival integrity",
+  "status": "Partial",
+  "goal": "Correct the baseline export and verify permanent identifiers.",
+  "summary": "The named 0.26.0 export now carries 873 findings and 321 bounds at the snapshot. Its 18-entry manifest matched. The Dossier and several studies have resolvable records. One withdrawn source has a correction in the register.",
+  "scope": "Several cited record endpoints returned 404 in the metadata sweep. An intrinsic content identifier alone cannot demonstrate archival custody. Recheck each release and its exact version before representing it as deposited.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/white-paper/INDEX.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/white-paper/INDEX.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/short_blocks/IDENTIFIERS.md",
+   "https://zenodo.org/records/24851292"
+  ],
+  "ref": "a:white-paper/INDEX.md d:lab/short_blocks/IDENTIFIERS.md https://zenodo.org/records/24851292"
+ },
+ {
+  "id": 7,
+  "field": "Registry",
+  "title": "Specification and parser chain",
+  "status": "Partial",
+  "goal": "Align counts, models, proof statements and actual input bytes.",
+  "summary": "The audit distinguishes central extension presentations from abstract isomorphism classes. The register includes a typed counter-extension theorem and historical caveats on DIMACS. The live coefficient comparison follows the new tower proofs.",
+  "scope": "A typed encoding lemma cannot by itself validate serialization, parsing, solver transformations or replay of a file. No complete end-to-end bridge was established for every certificate here.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/docs/STATEMENT_FIDELITY.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/docs/STATEMENT_FIDELITY.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/CLAIMS.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/BOUND_ZOO.csv"
+  ],
+  "ref": "a:docs/STATEMENT_FIDELITY.md a:CLAIMS.md a:BOUND_ZOO.csv"
+ },
+ {
+  "id": 8,
+  "field": "Construction",
+  "title": "End-to-end Behrend transfer",
+  "status": "Partial",
+  "goal": "Formalize the full lift from a tower to an integer bound.",
+  "summary": "The continuous Green–Wolf transfer, floor obstructions and signed kernel estimates address distinct links. The exact-domain obstruction in Remark 6.7 covers pointwise potentials. Bounded thinning cost on the first floor has order 1/M.",
+  "scope": "Check the hypotheses on the exact candidate geometry, its measure and its integer transfer together. The two-state scalar proof alone cannot close that chain.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_4c/GreenWolfAsymptotic.lean",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_4c/GreenWolfAsymptotic.lean",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/remark67/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_signed_radius/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/reflection_transfer/README.md"
+  ],
+  "ref": "a:lab/behrend_4c/GreenWolfAsymptotic.lean a:lab/remark67/README.md a:lab/behrend_signed_radius/README.md a:lab/reflection_transfer/README.md"
+ },
+ {
+  "id": 9,
+  "field": "Construction",
+  "title": "Three-term coefficient",
+  "status": "Conditional",
+  "goal": "Beat the 2.5857265253 base-two benchmark in the supplied plan.",
+  "summary": "The six-stage proposal reached 2.585685086003. The two-state comparison gives a candidate below 2.50536707966 for a different family. The fixed-displacement volume bracket has width 7.9 × 10⁻¹⁰. Deldor14 had already proposed 2.5053671669 in that family.",
+  "scope": "The closest comparison saves about 0.0000000872 in the coefficient. The original witness and geometry are external. Full transfer and global optimality remain distinct.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_depth5/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_depth5/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/affine_ceiling/README.md",
+   "https://github.com/555tery/quandle-orbit-series/issues/78#issuecomment-7586641111"
+  ],
+  "ref": "a:lab/behrend_depth5/README.md a:lab/tower_envelope/README.md a:lab/affine_ceiling/README.md https://github.com/555tery/quandle-orbit-series/issues/78#issuecomment-7586641111"
+ },
+ {
+  "id": 10,
+  "field": "Construction",
+  "title": "Ternary cap-set capacity",
+  "status": "Conditional",
+  "goal": "Improve the Lu, LaVerdi and Linge rates.",
+  "summary": "The 32-step project certificate yields a candidate Λ > 2.22965686417. The margin over Linge’s displayed endpoint is 0.00000725827. The finite walk checker passed again here.",
+  "scope": "The alphabet, program-to-walk interpretation, filling hypotheses and asymptotic transfer are additional steps. Λ measures powers of a finite field.",
+  "url": "https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/capacity32/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/capacity32/README.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/capacity32/README.md",
+   "https://teorth.github.io/optimizationproblems/constants/4a.html"
+  ],
+  "ref": "t:capacity32/README.md d:lab/capacity32/README.md https://teorth.github.io/optimizationproblems/constants/4a.html"
+ },
+ {
+  "id": 11,
+  "field": "Construction",
+  "title": "Higher-length staircase",
+  "status": "Partial",
+  "goal": "Test k = 3 through 16 and improve the four- and five-term constructions.",
+  "summary": "P11 supplies a finite comparison and the earlier 5.51744584. The later two-band construction keeps 3/5 of the alphabet and gives a written coefficient 5.4195969 for five terms. The finite inequality is formalized.",
+  "scope": "The exponent remains 1/3. The optimization and concentration require the paper. Four-term improvement from the same digit argument was not established. Hunter already announced a saving.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/Bound.lean",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/issues/6"
+  ],
+  "ref": "a:lab/p11_staircase/README.md a:lab/scale_stability/README.md a:lab/scale_stability/Bound.lean https://github.com/0thernes/erdos-142-frontier-dossier/issues/6"
+ },
+ {
+  "id": 12,
+  "field": "Relaxations",
+  "title": "Fixed-order Lasserre",
+  "status": "Draft",
+  "goal": "Decide linear versus sublinear growth at order three for triples.",
+  "summary": "A Fourier-mixture draft proposes Lᵣ⁺ ≥ N exp(−O(r log(2r))) for the Boolean union model without a size equation. Its order-three constant is about 2.54 × 10⁻¹⁰⁹. A later size-transfer study formalizes a finite implication from stronger positivity.",
+  "scope": "Audit the masked positive form and its uniformity in N. The all-order equivalence with exact size still uses written arguments. Positive pseudomoments need not come from sets.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/lasserre_fourier/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/lasserre_fourier/README.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/exact_cardinality/README.md"
+  ],
+  "ref": "a:lab/lasserre_fourier/README.md d:lab/exact_cardinality/README.md"
+ },
+ {
+  "id": 13,
+  "field": "Relaxations",
+  "title": "Interval level two",
+  "status": "Partial",
+  "goal": "Certify the 17-site value and determine the limiting normalized optimum.",
+  "summary": "Exact arithmetic gives L₂(H₃(17)) = 8. The 43 optimal eight-sets span a 42-simplex. The limiting ordinary density lies between 384/2687 and 0.27624251, strictly below the latter. This edition replayed the two 59-site expansions and corruption tests.",
+  "scope": "Equality at one length does not determine the limiting value. The interval has no wraparound.",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/interval_l2_13/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/interval_l2_13/README.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/interval_l2_13/replay.py"
+  ],
+  "ref": "d:lab/interval_l2_13/README.md d:lab/interval_l2_13/replay.py"
+ },
+ {
+  "id": 14,
+  "field": "Relaxations",
+  "title": "Round-three Sherali–Adams",
+  "status": "Refuted target",
+  "goal": "Test the conjectured limit 8/21 for intervals.",
+  "summary": "Two lower checks give 952/2475, exceeding 8/21 by 64/17325. A 35-row dual and transfer give the upper 7776/20165. The width fell to 9704/9981675, about 0.00097218. The limit exists by block restriction.",
+  "scope": "The desired equality is false in this interval model. The sharp value remains open. Cyclic optima and extra shape constraints describe different problems.",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sa3-angle14/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/sa3-angle14/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/sa3-angle14/Angle14.lean"
+  ],
+  "ref": "d:lab/sa3-angle14/README.md a:lab/sa3-angle14/Angle14.lean"
+ },
+ {
+  "id": 15,
+  "field": "Relaxations",
+  "title": "Round two at every length",
+  "status": "Draft",
+  "goal": "Settle k = 7 and give a general closed law.",
+  "summary": "The 7-term interval value 186/229 already had a formal proof. The general manuscript gives (k−1)(k²−3k+3)/(k³−3k²+5k−2). For triples there exists a step set achieving limit 6/13 under budget b(N) exactly when b(N) tends to infinity.",
+  "scope": "The full all-k proof is written. Checks at 99 lengths test arithmetic and shape. The necessity of unbounded budget at larger k needs its own argument.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lean/SA2PrimeResonanceClosure.lean",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lean/SA2PrimeResonanceClosure.lean",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/sa2_sparse_steps/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/sa2_step_budget/README.md"
+  ],
+  "ref": "a:lean/SA2PrimeResonanceClosure.lean a:lab/sa2_sparse_steps/README.md a:lab/sa2_step_budget/README.md"
+ },
+ {
+  "id": 16,
+  "field": "Relaxations",
+  "title": "First strict separation",
+  "status": "Partial",
+  "goal": "Establish interval separation and discharge cyclic orders 23 and 29 in the kernel.",
+  "summary": "The first strict interval separation occurs at eight sites. Level three gives 4 and positive level two reaches at least 4.00304. At cyclic orders 23 and 29 executable certificates separate the levels. A related study finds sharp localizing row degree t + ⌈k/2⌉ for sufficiently long intervals.",
+  "scope": "The cyclic formal checker still needs the concrete acceptance facts in the kernel. Keep the real-moment passage separate from integer identities.",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/angle16/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/angle16/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/edge_transfer/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/edge_moments/README.md"
+  ],
+  "ref": "d:lab/angle16/README.md a:lab/edge_transfer/README.md a:lab/edge_moments/README.md"
+ },
+ {
+  "id": 17,
+  "field": "Finite",
+  "title": "Four bounded-step brackets",
+  "status": "Partial",
+  "goal": "Close all four listed cutoff ranges.",
+  "summary": "For six terms and D = 11 the density is 58/89, with a unique maximizing periodic word up to translation. The old interval had width 1/460. At k = 3, 4, 5 there is no improvement up to periods 105, 73 and 55 respectively.",
+  "scope": "D = 85–90 for triples, 35–54 for fours and 25–26 for fives still require all-period exclusions or improvements. One of four brackets closed.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/dflow17/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/dflow17/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/dflow17/k34/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/dflow17/k5/README.md"
+  ],
+  "ref": "a:lab/dflow17/README.md a:lab/dflow17/k34/README.md a:lab/dflow17/k5/README.md"
+ },
+ {
+  "id": 18,
+  "field": "Finite",
+  "title": "The 212 and 365 barriers",
+  "status": "Open",
+  "goal": "Exclude or exhibit 44 sites at length 212 and 65 sites at length 365.",
+  "summary": "At 212 a 44-set could have at most 19 unordered distinct pairs at each sum. At 365 a 65-set could keep at most 51 ternary-seed sites. The latter requires at least 13 deletions and 14 additions.",
+  "scope": "A search outside the restricted families remains necessary. A finite witness of 43 at 212 is a lower bound.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/attack18/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/attack18/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/szekeres365-neighborhood"
+  ],
+  "ref": "a:lab/attack18/README.md a:lab/szekeres365-neighborhood"
+ },
+ {
+  "id": 19,
+  "field": "Finite",
+  "title": "Breaker-first threshold",
+  "status": "Partial",
+  "goal": "Pin the five-term threshold with a formal proof and executable search.",
+  "summary": "The earlier CP20B2 computation already reports 32. For Breaker opening at 16 on 31 sites the later search gives the minimum second-move menu {13,15,17}. Maker-first 28 concerns the opposite turn order.",
+  "scope": "Separate the prior computed threshold from the later menu theorem. A complete kernel proof of the requested threshold was not established in this audit.",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/mb5_boundary/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/mb5_boundary/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/maker_breaker",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/BOUND_ZOO.csv"
+  ],
+  "ref": "d:lab/mb5_boundary/README.md a:lab/maker_breaker a:BOUND_ZOO.csv"
+ },
+ {
+  "id": 20,
+  "field": "Finite",
+  "title": "Saturation power gain",
+  "status": "Met",
+  "goal": "Improve the lower exponent beyond one half for the minimum maximal size.",
+  "summary": "Lean proves exponents 12/23 for k ≥ 4, 10/19 for k = 5 and 4/7 for k ≥ 6. The six modules and dependency checks passed here. These are explicit gains of 1/46, 1/38 and 1/14 over the square-root exponent.",
+  "scope": "The optimal exponents and matching upper constructions remain open. Prior projection results matter to novelty. The smallest inclusion-maximal set differs from the largest set.",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/saturation_powers/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/saturation_powers/README.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/saturation_powers/Saturation.tex"
+  ],
+  "ref": "d:lab/saturation_powers/README.md d:lab/saturation_powers/Saturation.tex"
+ },
+ {
+  "id": 21,
+  "field": "Finite",
+  "title": "Five-term group cap",
+  "status": "Met",
+  "goal": "Close the finite interval 70–73 for the specified five-term right progressions.",
+  "summary": "The project gives 70 in AG(3,5) and in the order-125 Heisenberg model. A known 70-point set supplies the lower endpoint. The upper computation rules out a 54-site blocking set by a plane reduction and two searches.",
+  "scope": "This is a computer-assisted closure in the stated model. Both searches depend on the reduction. Credit the earlier example and flag method. External review and priority remain open.",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/README.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/paper.pdf",
+   "https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd"
+  ],
+  "ref": "d:lab/h5_five/README.md d:lab/h5_five/paper.pdf https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd"
+ },
+ {
+  "id": 22,
+  "field": "Finite",
+  "title": "Rank-sequence shape",
+  "status": "Open",
+  "goal": "Prove infinitely many log-concavity failures or settle universal unimodality.",
+  "summary": "Complete rows through 80 are reported unimodal. Top-end failures include 104. A later analysis bounds exceptional centers for all chord tests on a logarithmic-density-one set of lengths, and a local curvature result treats smaller ranks.",
+  "scope": "A single failed log-concavity inequality can coexist with unimodality. Neither a density statement nor the finite tail gives an infinite unit-stride family.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/logconcavity_zig/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/logconcavity_zig/README.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/stride_centers/README.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/local_curvature/README.md"
+  ],
+  "ref": "a:lab/logconcavity_zig/README.md d:lab/stride_centers/README.md d:lab/local_curvature/README.md"
+ },
+ {
+  "id": 23,
+  "field": "Finite",
+  "title": "Doubling table and interval proof",
+  "status": "Met",
+  "goal": "Replace 26–42 by exact ratios and extend formal maxima past 51.",
+  "summary": "The table now has 42 exact ratios. The 17 added entries use the existing cutoff ladder. Lean verifies r₃ = 17 at 51–53, 18 at 54–57 and 19 at 58–59. This edition reran the interval proof with leanchecker.",
+  "scope": "Q(43) through Q(45) are enclosures. Formal verification of known values and first numerical discovery carry different credit.",
+  "url": "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/angle23/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/angle23/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/RothInterval59.lean"
+  ],
+  "ref": "d:lab/angle23/README.md a:lab/angle23/doubling.csv a:lab/angle23/RothInterval59.lean"
+ },
+ {
+  "id": 24,
+  "field": "Asymptotic",
+  "title": "Explicit upper-bound audit",
+  "status": "Partial",
+  "goal": "Audit the triple theorem and longer-length transfer.",
+  "summary": "For G = ℤ/3, A = M = L = {0}, S = {1}, the project checks that the only nonempty X ⊆ S shifts a value at zero from 1 to 0, violating the 1/2 tolerance of Raghavan v3 Theorem 4.9 as printed. A repair draft proposes coefficient 2⁻²² for n ≥ 16 at the same sixth-root scale. The higher-length note distinguishes OpenAI’s paper, Lean theorem and comparator.",
+  "scope": "The repair is unrefereed. The auxiliary defect alone does not disprove the main bound. The same sixth-root scale is incompatible with known constructions at k ≥ 65.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9/AlmostPeriod.lean",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p9/HigherLengths.md"
+  ],
+  "ref": "a:lab/p9/README.md a:lab/p9/AlmostPeriod.lean a:lab/p9/HigherLengths.md"
+ },
+ {
+  "id": 25,
+  "field": "Asymptotic",
+  "title": "Exceptional scales",
+  "status": "Open",
+  "goal": "Prove pointwise cutoff slow variation or exhibit persistent losses.",
+  "summary": "The derived triple infimum for cutoff doubling is 2/3. The lift to 3D+2 is sharp at D = 2. Shell counts bound exceptional scales and the later stability paper relates near-optimizer discrepancy to interval regularity.",
+  "scope": "Infinitely many isolated exceptions can survive a vanishing average. The pointwise cutoff and interval limits and the full transfer remain unresolved.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/exceptional_cutoffs/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/exceptional_cutoffs/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/three_part_splits/README.md"
+  ],
+  "ref": "a:lab/exceptional_cutoffs/README.md a:lab/scale_stability/README.md a:lab/three_part_splits/README.md"
+ },
+ {
+  "id": 26,
+  "field": "Asymptotic",
+  "title": "Sharp entropy",
+  "status": "Open",
+  "goal": "Prove log₂ of the family size is asymptotic to rₖ at every length.",
+  "summary": "The project gives finite dependence corrections and a host exchange that drops the number of triples from 9 to 8 while reducing the number of free subsets from 125 to 124. A lower-bound score can move in the opposite direction from the true count.",
+  "scope": "Global logarithmic-density-one results allow exceptions. This finite example cannot supply a countersequence for the full interval count.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_exchange/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_exchange/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_distance/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/entropy_stability/README.md"
+  ],
+  "ref": "a:lab/entropy_exchange/README.md a:lab/entropy_distance/README.md a:lab/entropy_stability/README.md"
+ },
+ {
+  "id": 27,
+  "field": "Asymptotic",
+  "title": "Adjacent lengths",
+  "status": "Partial",
+  "goal": "Remove the preprint dependence, name an index or prove a full limit.",
+  "summary": "Published inputs give one fixed but unnamed j in 3–4096 with arbitrarily long power windows of small rⱼ/rⱼ₊₁. A distinct formal theorem obtains divergence of the additive gap for some fixed index in that range at all sufficiently large lengths.",
+  "scope": "The shorter 3–64 range uses a preprint. Neither an explicit index nor all-length decay of the ratio follows. The two existential indices can differ.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/adjacent_windows/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/adjacent_windows/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/power_profiles/README.md",
+   "https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/persistent_gap_km/Complete.lean"
+  ],
+  "ref": "a:lab/adjacent_windows/README.md a:lab/power_profiles/README.md d:lab/persistent_gap_km/Complete.lean"
+ },
+ {
+  "id": 28,
+  "field": "Asymptotic",
+  "title": "Countermodels and tests",
+  "status": "Partial",
+  "goal": "Formalize the ramp obstruction and isolate a condition excluding it.",
+  "summary": "The rounded comparison sequence has normalized doubling cluster interval [2^(−1/100),1]. Given growth hypotheses the criterion tests limsup f(n)f(4n)/f(2n)² ≤ 1. A separate two-power study asks for vanishing signed means.",
+  "scope": "The ramp is an abstract comparison. No failure for actual progressions or universally minimal extra axiom follows. A formula for the true maximum remains open.",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle28/README.md",
+  "sources": [
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle28/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/order_criterion/README.md",
+   "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/mesh_barrier/README.md"
+  ],
+  "ref": "a:lab/angle28/README.md a:lab/order_criterion/README.md a:lab/mesh_barrier/README.md"
+ }
+]

@@ -1,0 +1,7 @@
+{
+  "folder": "scale_stability",
+  "command": "python -B check_five.py",
+  "commit": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+  "exit": 0,
+  "output": "00000 00000 0 5/2 0\n00000 01234 55/2 30 0\n00011 01223 25 26 1\n01010 00112 38/3 52/3 0\n10101 01122 13 17 0\n11000 00111 4 5 1\n11111 00000 0 2 0\n11111 01234 28 30 0\n512 cases, 8 feasible, 6 ordinary lifts, 2 positive costs\nq=45 d=2 words=729 constant-weight positive-step APs=3960\nq=15 d=3 words=729 constant-weight positive-step APs=501\nweight slice=300 sphere=3 shift=233 retained=12\n"
+}

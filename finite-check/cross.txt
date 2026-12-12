@@ -1,0 +1,7 @@
+planar 28375 252600 translation reps 1135 ordered 2759 unordered 1425 covered 1288225
+done 1 4 3 K=9 D=11 cases 78286625 relaxed hits 0
+done 1 4 3 K=8 D=10 cases 78286625 relaxed hits 0
+done 1 4 3 K=7 D=9 cases 78286625 relaxed hits 0
+done 1 4 3 K=9 D=10 cases 696923400 relaxed hits 0
+done 3 1 4 K=9 D=10 cases 359955000 relaxed hits 0
+full task -1 relaxed hits 0

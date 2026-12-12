@@ -1,0 +1,145 @@
+{
+  "R100_pentagon": {
+    "associative_first_coordinates": 113,
+    "bijective_orbits": 3,
+    "fixed_by_permutation": {
+      "012": 1115,
+      "021": 23,
+      "102": 23,
+      "120": 2,
+      "201": 2,
+      "210": 23
+    },
+    "labeled": 1115,
+    "map_space": 387420489,
+    "orbit_sizes": {
+      "1": 2,
+      "3": 21,
+      "6": 175
+    },
+    "orbits": 198,
+    "pairs_after_filter": 2224179
+  },
+  "R1_finite_only": [
+    {
+      "difference": "0.003811818228",
+      "n": 60,
+      "n_mod_3": 0,
+      "proposed_limit": "0.217808946339",
+      "scaled_residual": "0.221620764568"
+    },
+    {
+      "difference": "-0.002353912675",
+      "n": 61,
+      "n_mod_3": 1,
+      "proposed_limit": "-0.149743650608",
+      "scaled_residual": "-0.152097563283"
+    },
+    {
+      "difference": "-0.002245979216",
+      "n": 62,
+      "n_mod_3": 2,
+      "proposed_limit": "-0.149743650608",
+      "scaled_residual": "-0.151989629824"
+    },
+    {
+      "difference": "0.000757546998",
+      "n": 300,
+      "n_mod_3": 0,
+      "proposed_limit": "0.217808946339",
+      "scaled_residual": "0.218566493338"
+    },
+    {
+      "difference": "-0.000469238912",
+      "n": 301,
+      "n_mod_3": 1,
+      "proposed_limit": "-0.149743650608",
+      "scaled_residual": "-0.150212889520"
+    },
+    {
+      "difference": "-0.000464946349",
+      "n": 302,
+      "n_mod_3": 2,
+      "proposed_limit": "-0.149743650608",
+      "scaled_residual": "-0.150208596957"
+    },
+    {
+      "difference": "0.000189149921",
+      "n": 1200,
+      "n_mod_3": 0,
+      "proposed_limit": "0.217808946339",
+      "scaled_residual": "0.217998096260"
+    },
+    {
+      "difference": "-0.000117244706",
+      "n": 1201,
+      "n_mod_3": 1,
+      "proposed_limit": "-0.149743650608",
+      "scaled_residual": "-0.149860895315"
+    },
+    {
+      "difference": "-0.000116976746",
+      "n": 1202,
+      "n_mod_3": 2,
+      "proposed_limit": "-0.149743650608",
+      "scaled_residual": "-0.149860627355"
+    }
+  ],
+  "R44_contexts": {
+    "doily": {
+      "lines": 15,
+      "negative": 3,
+      "observables": 15,
+      "score": [
+        -8,
+        10
+      ],
+      "violations": {
+        "10": 2304,
+        "11": 1920,
+        "12": 640,
+        "3": 640,
+        "4": 1920,
+        "5": 2304,
+        "6": 3840,
+        "7": 7680,
+        "8": 7680,
+        "9": 3840
+      }
+    },
+    "pentagram": {
+      "lines": 5,
+      "negative": 1,
+      "observables": 10,
+      "score": [
+        -4,
+        4
+      ],
+      "violations": {
+        "1": 320,
+        "3": 640,
+        "5": 64
+      }
+    },
+    "square": {
+      "lines": 6,
+      "negative": 1,
+      "observables": 9,
+      "score": [
+        -3,
+        5
+      ],
+      "violations": {
+        "1": 96,
+        "3": 320,
+        "5": 96
+      }
+    }
+  },
+  "R5_C29": {
+    "capacity_lower_bound": "14.319949949077991",
+    "directed_neighbors_checked": 3364000,
+    "gain_over_CGR_2003": 33,
+    "size": 42050
+  }
+}

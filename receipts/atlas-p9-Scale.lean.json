@@ -1,0 +1,7 @@
+{
+  "folder": "p9",
+  "commit": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "command": "lean -s65536 -j1 -DwarningAsError=true Scale.lean",
+  "exit": 0,
+  "output": "'P9Scale.dyadicGap' depends on axioms: [propext, Quot.sound]\n'P9Scale.separateScales' depends on axioms: [propext, Quot.sound]\n'P9Scale.separateDefects' depends on axioms: [propext, Quot.sound]\n"
+}

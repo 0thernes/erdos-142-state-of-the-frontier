@@ -1,0 +1,7 @@
+sizes 28375 252600 1135 2759
+job 3 2 4 11 2759/2759 checked 78286625 candidates 0
+job 3 2 4 10 2759/2759 checked 156573250 candidates 0
+job 3 2 4 9 2759/2759 checked 234859875 candidates 0
+job 2 3 4 10 2759/2759 checked 931783275 candidates 0
+job 2 4 3 10 2759/2759 checked 1628706675 candidates 0
+complete 1628706675 0
