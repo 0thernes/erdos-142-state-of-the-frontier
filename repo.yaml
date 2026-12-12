@@ -1,0 +1,483 @@
+{
+  "standard": "1.2.0",
+  "name": "erdos-142-state-of-the-frontier",
+  "description": "Comparative mathematical review, interactive atlas and verification tools",
+  "owner": "0thernes",
+  "year": 2026,
+  "project_type": "research",
+  "stack": [
+    "python",
+    "c-cpp",
+    "other"
+  ],
+  "flags": {
+    "public": true,
+    "package": false,
+    "visual": true,
+    "ui": true,
+    "native": true,
+    "ai": false,
+    "personal_data": true,
+    "service": false,
+    "deployed": true,
+    "api": true,
+    "perf": false,
+    "concurrent": true,
+    "numeric": true,
+    "experimental": false,
+    "ml": false,
+    "formal": true
+  },
+  "items": {
+    "A01": {
+      "status": "done",
+      "evidence": "README.md",
+      "note": "Purpose, active status, short examples, local opening and the rendered atlas preview."
+    },
+    "A02": {
+      "status": "partial",
+      "evidence": "README.md",
+      "note": "Live GitHub badges and metadata vary with the hosting service. Verify public rendering separately."
+    },
+    "A03": {
+      "status": "done",
+      "evidence": "README.md",
+      "note": "Purpose, active status, short examples, local opening and the rendered atlas preview."
+    },
+    "A04": {
+      "status": "done",
+      "evidence": "README.md",
+      "note": "Purpose, active status, short examples, local opening and the rendered atlas preview."
+    },
+    "A05": {
+      "status": "done",
+      "evidence": "README.md",
+      "note": "Purpose, active status, short examples, local opening and the rendered atlas preview."
+    },
+    "A06": {
+      "status": "done",
+      "evidence": "LICENSE",
+      "note": "Apache-2.0 for original materials. External terms in NOTICE and THIRD_PARTY_NOTICES.md."
+    },
+    "A07": {
+      "status": "done",
+      "evidence": "CHANGELOG.md",
+      "note": "Version history preserves the first release and explains changes to the evidence schema."
+    },
+    "A08": {
+      "status": "done",
+      "evidence": "VERSION",
+      "note": "The edition check compares the tag when present, source version, citation, report and paper input."
+    },
+    "A09": {
+      "status": "done",
+      "evidence": "verify.py",
+      "note": "Default checks use Python 3.12 and include adversarial fixtures. Full mode also inspects rendered outputs."
+    },
+    "A10": {
+      "status": "partial",
+      "evidence": ".github/workflows/verify.yml",
+      "note": "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external."
+    },
+    "A11": {
+      "status": "partial",
+      "evidence": ".github/workflows/verify.yml",
+      "note": "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external."
+    },
+    "A12": {
+      "status": "done",
+      "evidence": ".gitignore",
+      "note": "Raw checkpoints, local environments and transient builds excluded. Release deliverables are intentional tracked files."
+    },
+    "A13": {
+      "status": "done",
+      "evidence": ".gitattributes",
+      "note": "Checkout preserves upstream hashes. Linguist excludes generated exhibits. Editor settings are versioned."
+    },
+    "A14": {
+      "status": "done",
+      "evidence": "CONTRIBUTING.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A15": {
+      "status": "done",
+      "evidence": "CODE_OF_CONDUCT.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A16": {
+      "status": "done",
+      "evidence": "SECURITY.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A17": {
+      "status": "done",
+      "evidence": "SUPPORT.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A18": {
+      "status": "partial",
+      "evidence": ".github/ISSUE_TEMPLATE/config.yml",
+      "note": "Three structured forms. The live issue chooser depends on the default branch."
+    },
+    "A19": {
+      "status": "partial",
+      "evidence": "README.md",
+      "note": "Live GitHub badges and metadata vary with the hosting service. Verify public rendering separately."
+    },
+    "A20": {
+      "status": "done",
+      "evidence": "docs/ARCHITECTURE.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A21": {
+      "status": "done",
+      "evidence": "docs/adr/README.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A22": {
+      "status": "done",
+      "evidence": "CITATION.cff",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A23": {
+      "status": "done",
+      "evidence": "CHANGELOG.md",
+      "note": "Git history distinguishes the original edition, comparative changes, proof kit and publication."
+    },
+    "A24": {
+      "status": "partial",
+      "evidence": "SECURITY.md",
+      "note": "Private reporting, repository protections and local screening. No exhaustive third-party security review."
+    },
+    "A25": {
+      "status": "partial",
+      "evidence": ".github/workflows/verify.yml",
+      "note": "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external."
+    },
+    "A26": {
+      "status": "partial",
+      "evidence": "Preview.png",
+      "note": "Browser rendering and site preview metadata supplied. The repository social preview is a separate setting."
+    },
+    "A27": {
+      "status": "partial",
+      "evidence": ".github/workflows/verify.yml",
+      "note": "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external."
+    },
+    "A28": {
+      "status": "n/a",
+      "evidence": "requirements.txt",
+      "note": "A static publication with a rendering toolchain. No installable application package."
+    },
+    "A29": {
+      "status": "done",
+      "evidence": "ROADMAP.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A30": {
+      "status": "done",
+      "evidence": "docs/labels.tsv",
+      "note": "All ten issue classes are present alongside review-specific labels."
+    },
+    "A31": {
+      "status": "done",
+      "evidence": "tasks.py",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A32": {
+      "status": "done",
+      "evidence": "AGENTS.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A33": {
+      "status": "done",
+      "evidence": ".env.example",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A34": {
+      "status": "partial",
+      "evidence": "docs/operations.md",
+      "note": "Local verification, recovery and file budgets documented. No continuous monitoring or second archive service assumed."
+    },
+    "A35": {
+      "status": "partial",
+      "evidence": "docs/operations.md",
+      "note": "Local verification, recovery and file budgets documented. No continuous monitoring or second archive service assumed."
+    },
+    "A36": {
+      "status": "partial",
+      "evidence": ".github/workflows/verify.yml",
+      "note": "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external."
+    },
+    "A37": {
+      "status": "partial",
+      "evidence": "docs/operations.md",
+      "note": "Local verification, recovery and file budgets documented. No continuous monitoring or second archive service assumed."
+    },
+    "A38": {
+      "status": "partial",
+      "evidence": "web/atlas.css",
+      "note": "Keyboard controls, reduced motion, text alternatives and viewport checks. No outside accessibility assessment."
+    },
+    "A39": {
+      "status": "done",
+      "evidence": "THIRD_PARTY_NOTICES.md",
+      "note": "Upstream notices retained. Bundled Lean source, public datasets and adapted controls identified."
+    },
+    "A40": {
+      "status": "n/a",
+      "evidence": "Audit.md",
+      "note": "No trained system or model inference in the distributed application."
+    },
+    "A41": {
+      "status": "done",
+      "evidence": "CHANGELOG.md",
+      "note": "Version history preserves the first release and explains changes to the evidence schema."
+    },
+    "A42": {
+      "status": "done",
+      "evidence": "README.md",
+      "note": "Purpose, active status, short examples, local opening and the rendered atlas preview."
+    },
+    "A43": {
+      "status": "done",
+      "evidence": "examples/README.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A44": {
+      "status": "done",
+      "evidence": "docs/faq.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "A45": {
+      "status": "done",
+      "evidence": "docs/privacy.md",
+      "note": "Project-specific instructions or metadata. See the linked file and the verification guide."
+    },
+    "B01": {
+      "status": "partial",
+      "evidence": "REPLICATION.md",
+      "note": "Pinned source and Python dependencies with reproducible checks. Browser fonts, system packages and TeX bundle can vary."
+    },
+    "B02": {
+      "status": "partial",
+      "evidence": "REPLICATION.md",
+      "note": "Pinned source and Python dependencies with reproducible checks. Browser fonts, system packages and TeX bundle can vary."
+    },
+    "B03": {
+      "status": "partial",
+      "evidence": "REPLICATION.md",
+      "note": "Pinned source and Python dependencies with reproducible checks. Browser fonts, system packages and TeX bundle can vary."
+    },
+    "B04": {
+      "status": "done",
+      "evidence": "CLAIMS.md",
+      "note": "Lead comparisons have a precise scope, linked evidence, limits and explicit falsifiers."
+    },
+    "B05": {
+      "status": "done",
+      "evidence": "CLAIMS.md",
+      "note": "Lead comparisons have a precise scope, linked evidence, limits and explicit falsifiers."
+    },
+    "B06": {
+      "status": "done",
+      "evidence": "finite-check/supplement.json",
+      "note": "Independent finite fixtures, differential checks and negative controls. Receipts preserve original counts separately."
+    },
+    "B07": {
+      "status": "partial",
+      "evidence": "tests/contracts.py",
+      "note": "Includes generated comparisons, boundary cases, corrupted inputs and metamorphic checks. Limited to named properties."
+    },
+    "B08": {
+      "status": "done",
+      "evidence": "finite-check/supplement.json",
+      "note": "Independent finite fixtures, differential checks and negative controls. Receipts preserve original counts separately."
+    },
+    "B09": {
+      "status": "partial",
+      "evidence": "tests/contracts.py",
+      "note": "Includes generated comparisons, boundary cases, corrupted inputs and metamorphic checks. Limited to named properties."
+    },
+    "B10": {
+      "status": "partial",
+      "evidence": "tests/contracts.py",
+      "note": "Includes generated comparisons, boundary cases, corrupted inputs and metamorphic checks. Limited to named properties."
+    },
+    "B11": {
+      "status": "partial",
+      "evidence": "tests/contracts.py",
+      "note": "Includes generated comparisons, boundary cases, corrupted inputs and metamorphic checks. Limited to named properties."
+    },
+    "B12": {
+      "status": "done",
+      "evidence": "finite-check/supplement.json",
+      "note": "Independent finite fixtures, differential checks and negative controls. Receipts preserve original counts separately."
+    },
+    "B13": {
+      "status": "partial",
+      "evidence": "tests/contracts.py",
+      "note": "Includes generated comparisons, boundary cases, corrupted inputs and metamorphic checks. Limited to named properties."
+    },
+    "B14": {
+      "status": "partial",
+      "evidence": "tests/contracts.py",
+      "note": "Includes generated comparisons, boundary cases, corrupted inputs and metamorphic checks. Limited to named properties."
+    },
+    "B15": {
+      "status": "partial",
+      "evidence": "tests/contracts.py",
+      "note": "Includes generated comparisons, boundary cases, corrupted inputs and metamorphic checks. Limited to named properties."
+    },
+    "B16": {
+      "status": "todo",
+      "evidence": "LIMITATIONS.md",
+      "note": "No complete qualification at this level is claimed. See the verification boundaries."
+    },
+    "B17": {
+      "status": "partial",
+      "evidence": ".github/workflows/verify.yml",
+      "note": "Python compilation and local static review cover selected failure modes. Full strict lint remains open."
+    },
+    "B18": {
+      "status": "todo",
+      "evidence": "LIMITATIONS.md",
+      "note": "No complete qualification at this level is claimed. See the verification boundaries."
+    },
+    "B19": {
+      "status": "todo",
+      "evidence": "LIMITATIONS.md",
+      "note": "No complete qualification at this level is claimed. See the verification boundaries."
+    },
+    "B20": {
+      "status": "done",
+      "evidence": "tests/contracts.py",
+      "note": "Compare integer and rational results exactly. Rounding illustrations use stated tolerances."
+    },
+    "B21": {
+      "status": "partial",
+      "evidence": "tests/contracts.py",
+      "note": "Includes generated comparisons, boundary cases, corrupted inputs and metamorphic checks. Limited to named properties."
+    },
+    "B22": {
+      "status": "partial",
+      "evidence": "formal/README.md",
+      "note": "Three standalone Lean files, same-kernel replay and six axiom reports. The full geometric exclusion is outside this boundary."
+    },
+    "B23": {
+      "status": "todo",
+      "evidence": "LIMITATIONS.md",
+      "note": "No complete qualification at this level is claimed. See the verification boundaries."
+    },
+    "B24": {
+      "status": "todo",
+      "evidence": "LIMITATIONS.md",
+      "note": "No complete qualification at this level is claimed. See the verification boundaries."
+    },
+    "B25": {
+      "status": "todo",
+      "evidence": "LIMITATIONS.md",
+      "note": "No complete qualification at this level is claimed. See the verification boundaries."
+    },
+    "B26": {
+      "status": "n/a",
+      "evidence": "Audit.md",
+      "note": "Retrospective mathematical review and exact enumerations. No performance comparison, sampling inference or prospective intervention."
+    },
+    "B27": {
+      "status": "n/a",
+      "evidence": "Audit.md",
+      "note": "Retrospective mathematical review and exact enumerations. No performance comparison, sampling inference or prospective intervention."
+    },
+    "B28": {
+      "status": "n/a",
+      "evidence": "Audit.md",
+      "note": "Retrospective mathematical review and exact enumerations. No performance comparison, sampling inference or prospective intervention."
+    },
+    "B29": {
+      "status": "n/a",
+      "evidence": "Audit.md",
+      "note": "Retrospective mathematical review and exact enumerations. No performance comparison, sampling inference or prospective intervention."
+    },
+    "B30": {
+      "status": "n/a",
+      "evidence": "Audit.md",
+      "note": "Retrospective mathematical review and exact enumerations. No performance comparison, sampling inference or prospective intervention."
+    },
+    "B31": {
+      "status": "n/a",
+      "evidence": "Audit.md",
+      "note": "Retrospective mathematical review and exact enumerations. No performance comparison, sampling inference or prospective intervention."
+    },
+    "B32": {
+      "status": "n/a",
+      "evidence": "Audit.md",
+      "note": "Retrospective mathematical review and exact enumerations. No performance comparison, sampling inference or prospective intervention."
+    },
+    "B33": {
+      "status": "n/a",
+      "evidence": "Audit.md",
+      "note": "No trained system or model inference in the distributed application."
+    },
+    "B34": {
+      "status": "partial",
+      "evidence": "docs/PAPER_REVIEW.md",
+      "note": "Adversarial examination and alternative implementations in this program. External human review remains open."
+    },
+    "B35": {
+      "status": "partial",
+      "evidence": "SECURITY.md",
+      "note": "Private reporting, repository protections and local screening. No exhaustive third-party security review."
+    },
+    "B36": {
+      "status": "done",
+      "evidence": "SECURITY.md",
+      "note": "Assets, entry points and remaining trust assumptions are documented."
+    },
+    "B37": {
+      "status": "done",
+      "evidence": "SHA256SUMS",
+      "note": "All distributed files except the manifest itself are hashed. The complete ZIP has its own digest."
+    },
+    "B38": {
+      "status": "partial",
+      "evidence": ".github/workflows/verify.yml",
+      "note": "Attestation is a tag-time service operation. Check its actual subject digest externally."
+    },
+    "B39": {
+      "status": "done",
+      "evidence": "SHA256SUMS",
+      "note": "All distributed files except the manifest itself are hashed. The complete ZIP has its own digest."
+    },
+    "B40": {
+      "status": "partial",
+      "evidence": "data/replays.json",
+      "note": "Selected commands with receipts, plus separately documented finite and portfolio checks."
+    },
+    "B41": {
+      "status": "done",
+      "evidence": "CLAIMS.md",
+      "note": "Lead comparisons have a precise scope, linked evidence, limits and explicit falsifiers."
+    },
+    "B42": {
+      "status": "done",
+      "evidence": "CLAIMS.md",
+      "note": "Lead comparisons have a precise scope, linked evidence, limits and explicit falsifiers."
+    },
+    "B43": {
+      "status": "done",
+      "evidence": "REPLICATION.md",
+      "note": "Local offline, optional browser and native, and independent checkout levels are separated."
+    },
+    "B44": {
+      "status": "partial",
+      "evidence": "docs/PAPER_REVIEW.md",
+      "note": "Adversarial examination and alternative implementations in this program. External human review remains open."
+    },
+    "B45": {
+      "status": "partial",
+      "evidence": "docs/PAPER_REVIEW.md",
+      "note": "Adversarial examination and alternative implementations in this program. External human review remains open."
+    }
+  }
+}

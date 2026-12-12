@@ -40,6 +40,8 @@ The evidence explorer preserves the source labels. Among findings there are 262 
 
 ## Fresh computation and the trust boundary
 
+Three further Lean files in the formal directory are recorded separately. An initial 1,500 MiB attempt at Witness70 ended with a kernel memory error. A sequential replay at a ceiling of 8,300 MiB succeeded on all three. Six axiom reports list only propext, Quot.sound and, for three of the pencil results, Classical.choice. The two successful end-to-end invocations used the same Lean kernel.
+
 The main replay set used isolated source copies, single-job Lean 4.35.0, Python 3.12 and Node. The two scripts preserve individual transcripts in the receipts directory. The finite and portfolio kits add separate computations, including exhaustive searches. They are kept separate to avoid counting a transcript comparison as an additional exhaustive search.
 
 | Topic | Direct checks in the 21-command set | Principal limit |
@@ -73,6 +75,12 @@ The main replay set used isolated source copies, single-job Lean 4.35.0, Python 
 | 25120734 | [Torus obstruction](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/torus7/Torus.pdf) |
 
 For comparison, the [thinning study](https://zenodo.org/records/25116121), [exchange study](https://zenodo.org/records/25120541), [joint profiles](https://zenodo.org/records/25120777) and [power-residual dossier](https://zenodo.org/records/25120975) returned metadata. A record proves neither correctness nor priority for earlier or later versions. Git blob identifiers in the source index provide content identifiers. They do not by themselves establish that Software Heritage has archived the corresponding revision.
+
+## Contributions, competing interests and deviations
+
+Alexander Stephen Donahue directed the project. This review evaluates the collaboration’s own output, which creates a selection risk. Research choices, author-specific results, prior constructions and external objections are distinguished in the source chapters. OpenAI Codex assisted with literature retrieval, independent implementations, verification, drafting, typesetting and review. This publication has no external referee decision. No personal financial declaration is inferred.
+
+The design was retrospective. There was no prospectively registered sample, blind grading or statistical hypothesis test. No empirical speedup is inferred from different node counts. The first edition checked 179 upper cells. The supplement expanded the scope to all 226, using the same panel. The new analyses on the 25-cycle, the 29-cycle and the pentagon classification are separate from the original archive ratings. A later verification cannot establish earlier priority. The dated repository and issue samples have been retained. The 13 source workflow observations now all report success.
 
 ## What would change these verdicts?
 

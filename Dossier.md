@@ -1,6 +1,6 @@
 # Dossier · 28 decisions against the original plan
 
-**Assessment date 12 December 2026.** The first seven items concern verification and dissemination. Items 8–28 are the 21 research targets in the December 8 plan. Status refers to the stated target. Each entry distinguishes the strongest located result from what would still have to be established. The thresholds are intentionally strict. A conjunction needs both parts. For alternatives, a single demonstrated branch can suffice. A preprint with a claimed proof receives a draft label if its central argument is still at manuscript level.
+**Edition 1.1.0 · 12 December 2026.** The first seven items concern verification and dissemination. Items 8–28 are the 21 research targets in the December 8 plan. Status refers to the stated target. Each entry distinguishes the strongest located result from what would still have to be established. The thresholds are intentionally strict. A conjunction needs both parts. For alternatives, a single demonstrated branch can suffice. A preprint with a claimed proof receives a draft label if its central argument is still at manuscript level.
 
 **How to read the decisions.** Met means the specified milestone has supporting evidence at the level described. Partial means the work established a component or reached a weaker scope. Conditional means a comparison depends on a transfer beyond the demonstrated checks. Draft identifies an affirmative argument in a paper. Refuted target records negative evidence against the proposed answer. Open means the central choice remains undecided. Unconfirmed denotes a missing external confirmation.
 
@@ -436,7 +436,7 @@ The rows below use only the three commits in the corpus index. Multiple triggers
 | atlas | [grok-lean-core · 48973780370](https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780370) | success |
 | atlas | [pages · 48973780329](https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780329) | success |
 | atlas | [Complete dyadic blocks · 48973780332](https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780332) | success |
-| atlas | [ci · 48973780352](https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780352) | in_progress |
+| atlas | [ci · 48973780352](https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780352) | success |
 | dossier | [Complete dyadic blocks · 48973785493](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/48973785493) | success |
 | dossier | [CI — Lean 4.35.0, Zero-Unsafe Rust, Cross-Platform Parity & Provenance · 48973785521](https://github.com/0thernes/erdos-142-frontier-dossier/actions/runs/48973785521) | success |
 | ten | [CI · 48939822565](https://github.com/0thernes/erdos-142-ten-frontiers/actions/runs/48939822565) | success |

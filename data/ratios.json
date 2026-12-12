@@ -1,0 +1,380 @@
+[
+ {
+  "id": 1,
+  "title": "Doubling at D = 1",
+  "density": "2/3",
+  "doubled": "2/3",
+  "summary": "1",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 2,
+  "title": "Doubling at D = 2",
+  "density": "2/3",
+  "doubled": "4/9",
+  "summary": "2/3",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 3,
+  "title": "Doubling at D = 3",
+  "density": "1/2",
+  "doubled": "4/9",
+  "summary": "8/9",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 4,
+  "title": "Doubling at D = 4",
+  "density": "4/9",
+  "doubled": "4/9",
+  "summary": "1",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 5,
+  "title": "Doubling at D = 5",
+  "density": "4/9",
+  "doubled": "4/11",
+  "summary": "9/11",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 6,
+  "title": "Doubling at D = 6",
+  "density": "4/9",
+  "doubled": "56/177",
+  "summary": "42/59",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 7,
+  "title": "Doubling at D = 7",
+  "density": "4/9",
+  "doubled": "6/19",
+  "summary": "27/38",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 8,
+  "title": "Doubling at D = 8",
+  "density": "4/9",
+  "doubled": "6/19",
+  "summary": "27/38",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 9,
+  "title": "Doubling at D = 9",
+  "density": "2/5",
+  "doubled": "6/19",
+  "summary": "15/19",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 10,
+  "title": "Doubling at D = 10",
+  "density": "4/11",
+  "doubled": "8/27",
+  "summary": "22/27",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 11,
+  "title": "Doubling at D = 11",
+  "density": "1/3",
+  "doubled": "8/27",
+  "summary": "8/9",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 12,
+  "title": "Doubling at D = 12",
+  "density": "56/177",
+  "doubled": "8/27",
+  "summary": "59/63",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 13,
+  "title": "Doubling at D = 13",
+  "density": "6/19",
+  "doubled": "8/27",
+  "summary": "76/81",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 14,
+  "title": "Doubling at D = 14",
+  "density": "6/19",
+  "doubled": "8/29",
+  "summary": "76/87",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 15,
+  "title": "Doubling at D = 15",
+  "density": "6/19",
+  "doubled": "10/37",
+  "summary": "95/111",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 16,
+  "title": "Doubling at D = 16",
+  "density": "6/19",
+  "doubled": "10/37",
+  "summary": "95/111",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 17,
+  "title": "Doubling at D = 17",
+  "density": "6/19",
+  "doubled": "10/37",
+  "summary": "95/111",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 18,
+  "title": "Doubling at D = 18",
+  "density": "6/19",
+  "doubled": "10/37",
+  "summary": "95/111",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 19,
+  "title": "Doubling at D = 19",
+  "density": "8/27",
+  "doubled": "10/39",
+  "summary": "45/52",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 20,
+  "title": "Doubling at D = 20",
+  "density": "8/27",
+  "doubled": "3/13",
+  "summary": "81/104",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 21,
+  "title": "Doubling at D = 21",
+  "density": "8/27",
+  "doubled": "3/13",
+  "summary": "81/104",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 22,
+  "title": "Doubling at D = 22",
+  "density": "8/27",
+  "doubled": "3/13",
+  "summary": "81/104",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 23,
+  "title": "Doubling at D = 23",
+  "density": "8/27",
+  "doubled": "3/13",
+  "summary": "81/104",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 24,
+  "title": "Doubling at D = 24",
+  "density": "8/27",
+  "doubled": "3/13",
+  "summary": "81/104",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 25,
+  "title": "Doubling at D = 25",
+  "density": "8/27",
+  "doubled": "3/13",
+  "summary": "81/104",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/README.md"
+ },
+ {
+  "id": 26,
+  "title": "Doubling at D = 26",
+  "density": "8/27",
+  "doubled": "14/65",
+  "summary": "189/260",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 27,
+  "title": "Doubling at D = 27",
+  "density": "2/7",
+  "doubled": "14/65",
+  "summary": "49/65",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 28,
+  "title": "Doubling at D = 28",
+  "density": "8/29",
+  "doubled": "14/65",
+  "summary": "203/260",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 29,
+  "title": "Doubling at D = 29",
+  "density": "10/37",
+  "doubled": "14/65",
+  "summary": "259/325",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 30,
+  "title": "Doubling at D = 30",
+  "density": "10/37",
+  "doubled": "14/65",
+  "summary": "259/325",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 31,
+  "title": "Doubling at D = 31",
+  "density": "10/37",
+  "doubled": "14/65",
+  "summary": "259/325",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 32,
+  "title": "Doubling at D = 32",
+  "density": "10/37",
+  "doubled": "14/65",
+  "summary": "259/325",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 33,
+  "title": "Doubling at D = 33",
+  "density": "10/37",
+  "doubled": "14/69",
+  "summary": "259/345",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 34,
+  "title": "Doubling at D = 34",
+  "density": "10/37",
+  "doubled": "14/69",
+  "summary": "259/345",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 35,
+  "title": "Doubling at D = 35",
+  "density": "10/37",
+  "doubled": "1/5",
+  "summary": "37/50",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 36,
+  "title": "Doubling at D = 36",
+  "density": "10/37",
+  "doubled": "1/5",
+  "summary": "37/50",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 37,
+  "title": "Doubling at D = 37",
+  "density": "10/39",
+  "doubled": "1/5",
+  "summary": "39/50",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 38,
+  "title": "Doubling at D = 38",
+  "density": "10/39",
+  "doubled": "1/5",
+  "summary": "39/50",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 39,
+  "title": "Doubling at D = 39",
+  "density": "3/13",
+  "doubled": "1/5",
+  "summary": "13/15",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 40,
+  "title": "Doubling at D = 40",
+  "density": "3/13",
+  "doubled": "1/5",
+  "summary": "13/15",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 41,
+  "title": "Doubling at D = 41",
+  "density": "3/13",
+  "doubled": "1/5",
+  "summary": "13/15",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ },
+ {
+  "id": 42,
+  "title": "Doubling at D = 42",
+  "density": "3/13",
+  "doubled": "1/5",
+  "summary": "13/15",
+  "status": "Exact",
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/angle23/doubling.csv"
+ }
+]

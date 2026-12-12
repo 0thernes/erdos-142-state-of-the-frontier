@@ -91,13 +91,13 @@
  },
  {
   "repository": "atlas",
-  "conclusion": null,
+  "conclusion": "success",
   "head_sha": "58561c07aa30982ed1fe9545a3eb8e961358403e",
   "html_url": "https://github.com/0thernes/erdos-142-atlas/actions/runs/48973780352",
   "id": 48973780352,
   "name": "ci",
-  "status": "in_progress",
-  "updated_at": "2026-12-12T12:53:38Z"
+  "status": "completed",
+  "updated_at": "2026-12-12T13:23:45Z"
  },
  {
   "repository": "dossier",

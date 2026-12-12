@@ -1,0 +1,303 @@
+[
+  {
+    "id": "WP01",
+    "title": "Claims and evidence classes",
+    "status": "Partial",
+    "observation": "The indexed claims carry historical statuses. The finite review distinguishes proof, computation and open questions, but individual prose claims lack exhaustive tags.",
+    "evidence": "data/claims.json"
+  },
+  {
+    "id": "WP02",
+    "title": "Lean source scan",
+    "status": "Partial",
+    "observation": "A local scan of the three supplied Lean sources found no listed proof escapes or added axioms. Continuous scanning across all source repositories is unverified.",
+    "evidence": "formal/README.md"
+  },
+  {
+    "id": "WP03",
+    "title": "Axiom dependencies",
+    "status": "Supported",
+    "observation": "The six printed dependency lists from the three rerun files stay within propext, Classical.choice and Quot.sound. They cover selected declarations only.",
+    "evidence": "formal/replay.py"
+  },
+  {
+    "id": "WP04",
+    "title": "Exact dependency output",
+    "status": "Partial",
+    "observation": "The six exact lines are preserved in the formal transcripts. The replay compares fresh output line by line. Hosted regeneration for this revision requires a run record.",
+    "evidence": "formal/Pencil54.txt"
+  },
+  {
+    "id": "WP05",
+    "title": "Formal linting",
+    "status": "Partial",
+    "observation": "The Lean rerun treats warnings as errors. No complete Mathlib style or declaration linter report accompanies these Std-only imports.",
+    "evidence": "formal/replay.py"
+  },
+  {
+    "id": "WP06",
+    "title": "Fresh toolchain build",
+    "status": "Supported",
+    "observation": "The three standalone files were run directly with pinned Lean 4.35.0. They import Std only and use no project Lake dependency cache or manifest.",
+    "evidence": "formal/lean-toolchain"
+  },
+  {
+    "id": "WP07",
+    "title": "Independent kernel replay",
+    "status": "Open",
+    "observation": "The recorded execution uses Lean. Multiple independent kernel verdicts on the bundled declarations remain unestablished.",
+    "evidence": "formal/README.md"
+  },
+  {
+    "id": "WP08",
+    "title": "Satisfiable hypotheses",
+    "status": "Partial",
+    "observation": "The 70-point construction is explicit. Arithmetic implications for a hypothetical 54-point blocker need an audit of each premise and its geometric derivation.",
+    "evidence": "formal/Pencil54.lean"
+  },
+  {
+    "id": "WP09",
+    "title": "Isolated challenge comparison",
+    "status": "Open",
+    "observation": "No challenge and solution pair or external comparator receipt accompanies the three imports. Acceptance by a registry is unverified.",
+    "evidence": "formal/README.md"
+  },
+  {
+    "id": "WP10",
+    "title": "Statement correspondence",
+    "status": "Partial",
+    "observation": "The formal table relates each file to its claim and outstanding dependencies. Human approval of each statement is unrecorded.",
+    "evidence": "formal/README.md"
+  },
+  {
+    "id": "WP11",
+    "title": "Dependency map",
+    "status": "Supported",
+    "observation": "Three standalone Std imports have no interfile proof dependencies. A file-to-claim table describes their role. A separate Blueprint would omit the decisive native search.",
+    "evidence": "formal/README.md"
+  },
+  {
+    "id": "WP12",
+    "title": "Falsification tests",
+    "status": "Partial",
+    "observation": "Small cases, deliberately corrupted records and a planted completion exercise the checks. A false Lean variant for each headline declaration remains untested here.",
+    "evidence": "finite-check/README.md"
+  },
+  {
+    "id": "WP13",
+    "title": "SAT proof traces",
+    "status": "Open",
+    "observation": "The prime solver returned seven infeasibility verdicts. This replay retained no independently checked LRAT traces for them.",
+    "evidence": "finite-check/primes.txt"
+  },
+  {
+    "id": "WP14",
+    "title": "Encoding equivalence",
+    "status": "Partial",
+    "observation": "Separate direct searches exclude covers for primes 5 and 7. A full equivalence test of both CNF encoders and a complete numerical code classification remain outstanding.",
+    "evidence": "finite-check/independent.py"
+  },
+  {
+    "id": "WP15",
+    "title": "Dated literature search",
+    "status": "Partial",
+    "observation": "The review dates its corpus and gives search terms, alternate definitions and primary references. It lacks a complete query log for all scholarly databases.",
+    "evidence": "Audit.md"
+  },
+  {
+    "id": "WP16",
+    "title": "Citation integrity",
+    "status": "Partial",
+    "observation": "Source links and DOI exceptions are documented. Resolution of every reference and a comprehensive retraction database check remain unverified.",
+    "evidence": "Audit.md"
+  },
+  {
+    "id": "WP17",
+    "title": "Advance registration",
+    "status": "Outside scope",
+    "observation": "The paper retrospectively compares known results and retained runs. It claims no timestamped plan preceding the data.",
+    "evidence": "paper/Frontier.tex"
+  },
+  {
+    "id": "WP18",
+    "title": "Deviations and retries",
+    "status": "Partial",
+    "observation": "A failed low-memory witness run and its successful retry are documented. There was no prospective protocol against which to enumerate every change.",
+    "evidence": "formal/README.md"
+  },
+  {
+    "id": "WP19",
+    "title": "Negative findings",
+    "status": "Supported",
+    "observation": "The review discloses failed extensions, unresolved gaps and restricted exclusions, including the distinction between a local search and unrestricted existence.",
+    "evidence": "Finite.md"
+  },
+  {
+    "id": "WP20",
+    "title": "Prespecified inference",
+    "status": "Outside scope",
+    "observation": "The main comparisons use integer counts, rational bounds and descriptive differences. No sampling distribution or significance test underlies them.",
+    "evidence": "Finite.md"
+  },
+  {
+    "id": "WP21",
+    "title": "Blinded scoring",
+    "status": "Outside scope",
+    "observation": "The public projects and their outcomes were known when the comparison was designed. No blinded ranking is claimed.",
+    "evidence": "paper/Frontier.tex"
+  },
+  {
+    "id": "WP22",
+    "title": "Execution details",
+    "status": "Partial",
+    "observation": "Selected commands, limits, deterministic counts and results are supplied. Uniform hardware records and seeds for every upstream experiment are unavailable.",
+    "evidence": "REPLICATION.md"
+  },
+  {
+    "id": "WP23",
+    "title": "Rebuild environment",
+    "status": "Partial",
+    "observation": "The Lean version and Python rendering packages are pinned. A digest-pinned system image and complete lock of native tools are absent from this review.",
+    "evidence": "requirements.txt"
+  },
+  {
+    "id": "WP24",
+    "title": "Redistribution and attribution",
+    "status": "Partial",
+    "observation": "The notices identify upstream projects, modified extracts, witness authors and data terms. They do not establish a file-by-file legal clearance.",
+    "evidence": "THIRD_PARTY_NOTICES.md"
+  },
+  {
+    "id": "WP25",
+    "title": "Artifact inventory",
+    "status": "Provisional",
+    "observation": "The release script hashes tracked files except the manifest itself. Verify the final staged file set with release.py --check after the edition freezes.",
+    "evidence": "release.py"
+  },
+  {
+    "id": "WP26",
+    "title": "Independent time evidence",
+    "status": "Open",
+    "observation": "No paired OpenTimestamps proof and RFC 3161 token for this edition’s manifest are evidenced here.",
+    "evidence": "SHA256SUMS"
+  },
+  {
+    "id": "WP27",
+    "title": "Edition tag",
+    "status": "Provisional",
+    "observation": "The version and citation target v1.1.0. Confirm that the public tag resolves to the intended commit before citing that release.",
+    "evidence": "CITATION.cff"
+  },
+  {
+    "id": "WP28",
+    "title": "Build provenance",
+    "status": "Provisional",
+    "observation": "Hosted attestation coverage remains to be verified against the final PDF, certificate records and dependency transcripts by digest.",
+    "evidence": ".github/workflows/verify.yml"
+  },
+  {
+    "id": "WP29",
+    "title": "Permanent archive identifiers",
+    "status": "Open",
+    "observation": "The citation file identifies the project. No edition-specific DOI or Software Heritage identifier has been established here.",
+    "evidence": "CITATION.cff"
+  },
+  {
+    "id": "WP30",
+    "title": "Citation metadata",
+    "status": "Partial",
+    "observation": "The edition’s CFF metadata passed validation. Archive identifiers are absent. Schema validation alone cannot establish preservation.",
+    "evidence": "CITATION.cff"
+  },
+  {
+    "id": "WP31",
+    "title": "Researcher identity",
+    "status": "Partial",
+    "observation": "The named researcher has an ORCID link and an independent researcher designation. A DOI-linked profile update is unverified.",
+    "evidence": "CITATION.cff"
+  },
+  {
+    "id": "WP32",
+    "title": "Contributions and AI use",
+    "status": "Partial",
+    "observation": "The paper identifies program direction and Codex assistance in research, writing and computation. It gives no complete contributor-approved CRediT matrix.",
+    "evidence": "paper/Frontier.tex"
+  },
+  {
+    "id": "WP33",
+    "title": "Private research logs",
+    "status": "Open",
+    "observation": "The public distribution records selected computational outputs. A redacted, hashed archive of prompts and conversations is unconfirmed.",
+    "evidence": "REPLICATION.md"
+  },
+  {
+    "id": "WP34",
+    "title": "Competing interests",
+    "status": "Supported",
+    "observation": "The paper discloses that contributors are assessing their own program and identifies possible selection bias.",
+    "evidence": "paper/Frontier.tex"
+  },
+  {
+    "id": "WP35",
+    "title": "Distribution terms",
+    "status": "Partial",
+    "observation": "Apache-2.0 covers original code and exposition. Separate upstream terms persist. The suggested CC BY text split and universal SPDX headers are absent.",
+    "evidence": "NOTICE"
+  },
+  {
+    "id": "WP36",
+    "title": "Threats to validity",
+    "status": "Supported",
+    "observation": "The review names the shared search reduction, limited source coverage and unresolved outside replication. It distinguishes the finite and asymptotic claims.",
+    "evidence": "WhitePaper.pdf"
+  },
+  {
+    "id": "WP37",
+    "title": "Export review",
+    "status": "Open",
+    "observation": "No documented export screening or professional opinion is cited. This evidence review makes no compliance finding.",
+    "evidence": "NOTICE"
+  },
+  {
+    "id": "WP38",
+    "title": "Title and abstract",
+    "status": "Supported",
+    "observation": "The abstract describes an examination of the 71-point exclusion and leaves the interval asymptotic open. It attributes the construction to prior work.",
+    "evidence": "paper/Frontier.tex"
+  },
+  {
+    "id": "WP39",
+    "title": "Corrections and version history",
+    "status": "Partial",
+    "observation": "The paper and citation metadata specify 1.1.0. The change record and corrections document revisions. Alignment with external archive versions remains provisional.",
+    "evidence": "CHANGELOG.md"
+  },
+  {
+    "id": "WP40",
+    "title": "Venue disclosures",
+    "status": "Outside scope",
+    "observation": "This is a project review. Any later venue submission needs human confirmation of its contribution statement and applicable disclosure rules.",
+    "evidence": "paper/Frontier.tex"
+  },
+  {
+    "id": "WP41",
+    "title": "Outside reproduction",
+    "status": "Open",
+    "observation": "Repeatable instructions and local reruns are available. No unaffiliated person’s clean build and report are evidenced here.",
+    "evidence": "REPLICATION.md"
+  },
+  {
+    "id": "WP42",
+    "title": "Separate review sessions",
+    "status": "Open",
+    "observation": "The ten lenses below organize one assessment. There is no record here of ten independent sessions with separate outcomes.",
+    "evidence": "docs/PAPER_REVIEW.md"
+  },
+  {
+    "id": "WP43",
+    "title": "Dissemination sequence",
+    "status": "Outside scope",
+    "observation": "The reference proposes a publication sequence. This inventory establishes no journal submission, registry acceptance, archive deposit or outreach.",
+    "evidence": "CITATION.cff"
+  }
+]

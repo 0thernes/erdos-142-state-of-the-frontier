@@ -1,43 +1,277 @@
-"""Editorial checklist mapping for this release, plus a deliberately narrow file-presence test on the source projects."""
-from collect import *
-items={}
-def note(ids,state,observation):
- for k in ids.split():
-  assert k not in items,k
-  items[k]=state,observation
-note('A01 A03 A04 A33 A42 A44','Documented','README covers opening, filters, examples, versions, reproduction and status. Verify from a newly extracted package.')
-note('A02 A11','External','The README links to GitHub Actions and release v1.0.0. Check the live links for current hosted status.')
-note('A19 A26 A27 A30','External','Check repository settings separately. The frozen files cannot establish a live GitHub setting.')
-note('A05','Included','Preview.png is a browser rendering of the working atlas.')
-note('A06 A39','Scoped','See THIRD_PARTY_NOTICES.md and the original licenses. No new blanket license granted over external works.')
-note('A07 A08','Partial','Edition 1.0.0 is dated and documented. Match VERSION to the release tag. Some display strings are also stored in templates.')
-note('A09 B04 B05 B06 B08 B11 B40 B41 B42 B43','Included','Dossier decisions, verification scripts, receipts, finite controls, audit limits and reproduction instructions. Scope varies by claim.')
-note('A10 A25','Prepared','A read-only Linux and Windows workflow runs the offline package checks. Check the Actions page for the result on a given commit.')
-note('A12 A13 A22','Included','Standard text settings, generated-file exclusions and CITATION.cff.')
-note('A16','Included','SECURITY.md distinguishes public mathematical corrections from private reports and explains file verification.')
-note('A14 A15 A17 A18 A20 A21 A29 A31 A32 A43','Partial','Review, maintenance and reproduction guidance is consolidated in README, Audit and the evidence kits. Full community template set is not included.')
-note('A23','External','Release history and commit dates are recorded separately by GitHub.')
-note('A24 A45 B35 B36','Partial','Public-scope inputs, path and secret-pattern screening, offline display and package checks. No formal security assessment or SBOM.')
-note('A28 A34 A35 A36 A37 A40 A41','Outside scope','Static review with no online service, model runtime, mutable store or hosted deployment.')
-note('A38','Partial','Semantic sections, text labels, keyboard controls, contrast, mobile checks and tagged PDF output. No full accessibility audit or translations.')
-note('B01 B02 B03','Partial','Hashed source snapshot and package, recorded tools, clean extraction and data checks. Browser PDF metadata and environment can vary. No byte-identical regeneration claim.')
-note('B07 B09 B10 B13 B14 B21','Selected checks','See finite controls, corrupted-input rejection and the interactive acceptance checks. No exhaustive mutation or property coverage claimed.')
-note('B12','Selected checks','Independent prefix, plane, catalogue and cycle calculations are limited to the stated cases.')
-note('B15 B16 B17 B18 B19 B23 B24 B25','Not assessed','No additional qualification for this engineering control in the research edition.')
-note('B20','Included','Exact fractions and integers used in finite checks. Coefficient comparisons are rounded and identify the log base.')
-note('B22','Selected checks','Proof receipts cover named upstream declarations. No claim that the review or all source papers are formalized.')
-note('B26 B27 B28 B29 B30 B31 B32 B33','Outside scope','Evidence census and deterministic comparisons. No sampled model benchmark, statistical generalization or prospective experiment.')
-note('B34 B44 B45','Partial','Adversarial cross-reading and independent implementations inside this review. External human refereeing and full third-party replication remain outstanding.')
-note('B37 B38 B39','Included','SHA-256 manifest, Git blob inventory and original source pins. No signed third-party attestation.')
+"""Maintain the owner's 90 control observations and regenerate the review and schema-compatible manifest."""
+
+import csv
+import json
+
+from collect import out, root, table
+
+groups = {}
+
+
+def record(ids, status, path, note):
+    for code in ids.split():
+        if code in groups:
+            raise ValueError(code)
+        groups[code] = dict(status=status, evidence=path, note=note)
+
+
+record(
+    "A01 A03 A04 A05 A42",
+    "done",
+    "README.md",
+    "Purpose, active status, short examples, local opening and the rendered atlas preview.",
+)
+record(
+    "A02 A19",
+    "partial",
+    "README.md",
+    "Live GitHub badges and metadata vary with the hosting service. Verify public rendering separately.",
+)
+record(
+    "A06",
+    "done",
+    "LICENSE",
+    "Apache-2.0 for original materials. External terms in NOTICE and THIRD_PARTY_NOTICES.md.",
+)
+record(
+    "A07 A41",
+    "done",
+    "CHANGELOG.md",
+    "Version history preserves the first release and explains changes to the evidence schema.",
+)
+record(
+    "A08",
+    "done",
+    "VERSION",
+    "The edition check compares the tag when present, source version, citation, report and paper input.",
+)
+record(
+    "A09",
+    "done",
+    "verify.py",
+    "Default checks use Python 3.12 and include adversarial fixtures. Full mode also inspects rendered outputs.",
+)
+record(
+    "A10 A11 A25 A27 A36",
+    "partial",
+    ".github/workflows/verify.yml",
+    "Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external.",
+)
+record(
+    "A12",
+    "done",
+    ".gitignore",
+    "Raw checkpoints, local environments and transient builds excluded. Release deliverables are intentional tracked files.",
+)
+record(
+    "A13",
+    "done",
+    ".gitattributes",
+    "Checkout preserves upstream hashes. Linguist excludes generated exhibits. Editor settings are versioned.",
+)
+for i, p in {
+    "14": "CONTRIBUTING.md",
+    "15": "CODE_OF_CONDUCT.md",
+    "16": "SECURITY.md",
+    "17": "SUPPORT.md",
+    "20": "docs/ARCHITECTURE.md",
+    "21": "docs/adr/README.md",
+    "22": "CITATION.cff",
+    "29": "ROADMAP.md",
+    "31": "tasks.py",
+    "32": "AGENTS.md",
+    "33": ".env.example",
+    "43": "examples/README.md",
+    "44": "docs/faq.md",
+    "45": "docs/privacy.md",
+}.items():
+    record(
+        "A" + i,
+        "done",
+        p,
+        "Project-specific instructions or metadata. See the linked file and the verification guide.",
+    )
+record(
+    "A18",
+    "partial",
+    ".github/ISSUE_TEMPLATE/config.yml",
+    "Three structured forms. The live issue chooser depends on the default branch.",
+)
+record(
+    "A23",
+    "done",
+    "CHANGELOG.md",
+    "Git history distinguishes the original edition, comparative changes, proof kit and publication.",
+)
+record(
+    "A24 B35",
+    "partial",
+    "SECURITY.md",
+    "Private reporting, repository protections and local screening. No exhaustive third-party security review.",
+)
+record(
+    "A26",
+    "partial",
+    "Preview.png",
+    "Browser rendering and site preview metadata supplied. The repository social preview is a separate setting.",
+)
+record(
+    "A28",
+    "n/a",
+    "requirements.txt",
+    "A static publication with a rendering toolchain. No installable application package.",
+)
+record(
+    "A30",
+    "done",
+    "docs/labels.tsv",
+    "All ten issue classes are present alongside review-specific labels.",
+)
+record(
+    "A34 A35 A37",
+    "partial",
+    "docs/operations.md",
+    "Local verification, recovery and file budgets documented. No continuous monitoring or second archive service assumed.",
+)
+record(
+    "A38",
+    "partial",
+    "web/atlas.css",
+    "Keyboard controls, reduced motion, text alternatives and viewport checks. No outside accessibility assessment.",
+)
+record(
+    "A39",
+    "done",
+    "THIRD_PARTY_NOTICES.md",
+    "Upstream notices retained. Bundled Lean source, public datasets and adapted controls identified.",
+)
+record(
+    "A40 B33",
+    "n/a",
+    "Audit.md",
+    "No trained system or model inference in the distributed application.",
+)
+record(
+    "B01 B02 B03",
+    "partial",
+    "REPLICATION.md",
+    "Pinned source and Python dependencies with reproducible checks. Browser fonts, system packages and TeX bundle can vary.",
+)
+record(
+    "B04 B05 B41 B42",
+    "done",
+    "CLAIMS.md",
+    "Lead comparisons have a precise scope, linked evidence, limits and explicit falsifiers.",
+)
+record(
+    "B06 B08 B12",
+    "done",
+    "finite-check/supplement.json",
+    "Independent finite fixtures, differential checks and negative controls. Receipts preserve original counts separately.",
+)
+record(
+    "B07 B09 B10 B11 B13 B14 B15 B21",
+    "partial",
+    "tests/contracts.py",
+    "Includes generated comparisons, boundary cases, corrupted inputs and metamorphic checks. Limited to named properties.",
+)
+record(
+    "B16 B18 B19 B23 B24 B25",
+    "todo",
+    "LIMITATIONS.md",
+    "No complete qualification at this level is claimed. See the verification boundaries.",
+)
+record(
+    "B17",
+    "partial",
+    ".github/workflows/verify.yml",
+    "Python compilation and local static review cover selected failure modes. Full strict lint remains open.",
+)
+record(
+    "B20",
+    "done",
+    "tests/contracts.py",
+    "Compare integer and rational results exactly. Rounding illustrations use stated tolerances.",
+)
+record(
+    "B22",
+    "partial",
+    "formal/README.md",
+    "Three standalone Lean files, same-kernel replay and six axiom reports. The full geometric exclusion is outside this boundary.",
+)
+record(
+    "B26 B27 B28 B29 B30 B31 B32",
+    "n/a",
+    "Audit.md",
+    "Retrospective mathematical review and exact enumerations. No performance comparison, sampling inference or prospective intervention.",
+)
+record(
+    "B34 B44 B45",
+    "partial",
+    "docs/PAPER_REVIEW.md",
+    "Adversarial examination and alternative implementations in this program. External human review remains open.",
+)
+record(
+    "B36",
+    "done",
+    "SECURITY.md",
+    "Assets, entry points and remaining trust assumptions are documented.",
+)
+record(
+    "B37 B39",
+    "done",
+    "SHA256SUMS",
+    "All distributed files except the manifest itself are hashed. The complete ZIP has its own digest.",
+)
+record(
+    "B38",
+    "partial",
+    ".github/workflows/verify.yml",
+    "Attestation is a tag-time service operation. Check its actual subject digest externally.",
+)
+record(
+    "B40",
+    "partial",
+    "data/replays.json",
+    "Selected commands with receipts, plus separately documented finite and portfolio checks.",
+)
+record(
+    "B43",
+    "done",
+    "REPLICATION.md",
+    "Local offline, optional browser and native, and independent checkout levels are separated.",
+)
+
+
 def build_checks():
- rows=list(csv.DictReader((out/'checklist-keys.csv').open(encoding='utf8')))
- assert len(items)==len(rows)==90
- paths={k:set() for k in repos}
- for x in csv.DictReader((out/'paths.csv').open(encoding='utf-8-sig')):paths[x['repository']].add(x['path'])
- files={'A01':'README.md','A06':'LICENSE','A07':'CHANGELOG.md','A08':'VERSION','A10':'.github/workflows/','A12':'.gitignore','A13':'.editorconfig','A14':'CONTRIBUTING.md','A15':'CODE_OF_CONDUCT.md','A16':'SECURITY.md','A17':'SUPPORT.md','A18':'.github/ISSUE_TEMPLATE/','A20':'docs/','A21':'docs/adr/','A22':'CITATION.cff','A29':'ROADMAP.md','A32':'AGENTS.md','A39':'THIRD_PARTY_NOTICES.md','A43':'examples/','B04':'CLAIMS.md','B32':'PREREGISTRATION.md','B41':'LIMITATIONS.md','B42':'FALSIFIABILITY.md','B43':'REPLICATION.md'}
- for r in rows:
-  k=r['id'];r['edition'],r['observation']=items[k];f=files.get(k,'');r['sample path']=f
-  for rep,fs in paths.items():r[rep]=('present' if (f in fs or (f.endswith('/') and any(p.startswith(f) for p in fs))) else 'absent') if f else 'untested'
- table('checklist',rows)
- return rows
-if __name__=='__main__':build_checks()
+    with (out / "checklist-keys.csv").open(encoding="utf8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    if set(groups) != {r["id"] for r in rows} or len(rows) != 90:
+        raise ValueError("standards")
+    for r in rows:
+        e = groups[r["id"]]
+        r.update(edition=e["status"], evidence=e["evidence"], observation=e["note"])
+    table("checklist", rows)
+    flags = {
+        k: k not in ("package", "ai", "service", "perf", "experimental", "ml")
+        for k in "public package visual ui native ai personal_data service deployed api perf concurrent numeric experimental ml formal".split()
+    }
+    config = dict(
+        standard="1.2.0",
+        name="erdos-142-state-of-the-frontier",
+        description="Comparative mathematical review, interactive atlas and verification tools",
+        owner="0thernes",
+        year=2026,
+        project_type="research",
+        stack=["python", "c-cpp", "other"],
+        flags=flags,
+        items=dict(sorted(groups.items())),
+    )
+    (root / "repo.yaml").write_bytes(
+        (json.dumps(config, indent=2, ensure_ascii=False) + "\n").encode()
+    )
+    return rows
+
+
+if __name__ == "__main__":
+    build_checks()

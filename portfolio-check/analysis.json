@@ -1,0 +1,192 @@
+{
+  "bridge_ids": 34,
+  "bridge_pairs": 150,
+  "controls_rejected": [
+    "duplicate IDs",
+    "duplicate JSON key",
+    "invalid source URL",
+    "pinned length or digest mismatch",
+    "reference pin",
+    "proof digest",
+    "line reference",
+    "topic reciprocity",
+    "dangling edge or self-loop",
+    "ambiguous or missing declaration sample near 2",
+    "ambiguous or missing declaration sample near 1",
+    "cut vertex in three-node path"
+  ],
+  "graph": {
+    "arcs": 8515,
+    "bridge_nodes": 97,
+    "connected_deletions": 2006,
+    "distances": {
+      "0": 1,
+      "1": 5,
+      "2": 11,
+      "3": 193,
+      "4": 347,
+      "5": 735,
+      "6": 570,
+      "7": 122,
+      "8": 19,
+      "9": 3
+    },
+    "edges": 6136,
+    "nearest_bridge_distance": 2,
+    "nearest_bridge_ids": [
+      "COMB-002",
+      "CS-001",
+      "CS-004"
+    ],
+    "neighbors": [
+      "COMB-037",
+      "COMB-048",
+      "COMB-049",
+      "COMB-064",
+      "NT-076"
+    ],
+    "one_way": 3757,
+    "reciprocal_pairs": 2379,
+    "start": "COMB-039"
+  },
+  "ledger_categories": {
+    "Bounded or partial": 16,
+    "Engineering model": 14,
+    "Known result formalized": 55,
+    "Literature response": 4,
+    "Proposed new result": 38
+  },
+  "ledger_rows_with_bridge": 107,
+  "math": {
+    "editorial_degree": {
+      "0": 6,
+      "1": 112,
+      "2": 2
+    },
+    "external_links": 186,
+    "overlap": {
+      "both": 105,
+      "editorial_only": 9,
+      "external_only": 5,
+      "neither": 1
+    }
+  },
+  "mega": {
+    "editorial_degree": {
+      "0": 1895,
+      "1": 106,
+      "2": 5
+    },
+    "external_links": 367,
+    "overlap": {
+      "both": 101,
+      "editorial_only": 10,
+      "external_only": 181,
+      "neither": 1714
+    }
+  },
+  "mega_pillars": {
+    "AI, Quantum Tech, Hardware & Systems": 205,
+    "Engineering, Design, Earth & Energy": 202,
+    "Fundamental Physics & Cosmos": 201,
+    "Life, Mind & Medicine": 224,
+    "Logic, Statistics & Computing": 201,
+    "Matter, Materials & Chemistry": 199,
+    "Philosophy, Social & Humanities": 177,
+    "Pure Mathematics": 597
+  },
+  "prior_work": {
+    "KNOWN": 55,
+    "NONE_FOUND": 43,
+    "NOT_SEARCHED": 7,
+    "OVERLAP_FOUND": 22
+  },
+  "review_ids": [
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R46",
+    "R53",
+    "R56",
+    "R98",
+    "R99",
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R108",
+    "R109",
+    "R110",
+    "R111",
+    "R112",
+    "R115",
+    "R116",
+    "R117",
+    "R121",
+    "R123",
+    "R124",
+    "R125",
+    "R126",
+    "R127"
+  ],
+  "roles": {
+    "counts": {
+      "def": 17,
+      "theorem": 694
+    },
+    "definitions_by_record": {
+      "R11": 2,
+      "R12": 1,
+      "R18": 2,
+      "R2": 2,
+      "R3": 3,
+      "R4": 1,
+      "R45": 1,
+      "R47": 1,
+      "R58": 1,
+      "R83": 1,
+      "R96": 2
+    },
+    "shifted": [
+      "FugledeSolution.solution_tile_divisibility",
+      "FugledeSolution.solution_farkas_duality",
+      "FugledeSolution.solution_functional_t2_m144",
+      "FugledeSolution.solution_fuglede_st_Z3_4"
+    ]
+  },
+  "same_pin_review_ids": [
+    "R46",
+    "R98",
+    "R99",
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R115",
+    "R116",
+    "R121",
+    "R124",
+    "R125"
+  ],
+  "sampled_rollup": {
+    "FAILURE": 6,
+    "No rollup": 10,
+    "PENDING": 2,
+    "SUCCESS": 71
+  },
+  "sha256": {
+    "catalog.json": "a5e66a5f81cf450668b6f29b3c7742d4dfabdba3c1a20050113d1cea3a6f47dc",
+    "portfolio-check/c25-witness.json": "6e1782d64838c58dc0de1a133c351e4287521ae646ee96fc28ab449b14297b5e",
+    "portfolio-check/declaration-roles.json": "e039e7c8b54117018741294c6aa0146b4e02093a5d439b472ae189e4b61bfd41",
+    "portfolio-check/observations.json": "d0fa2080b0d066e2f5aeca389df39f3507f90b64d92cdfac0767a9a5bfeebce1",
+    "portfolio-check/pointers.json": "2e8e1449cf7fd84e52bc6cd21f5fd143c315883639dfcf83f669650398258aed",
+    "portfolio-check/source-map.json": "714bd98cc72fb6c851806bf10284a9308f9ee9cee0bc9f75bc904cbc4dc44ff6",
+    "portfolio.json": "b3c7c61c1908f31962376e7b2152208cb8a698476fb5411bd4b93b14435d59d4"
+  },
+  "source_bytes": 21191140,
+  "topics": 116
+}

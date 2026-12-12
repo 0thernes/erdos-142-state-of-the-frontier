@@ -1,0 +1,1101 @@
+{
+  "sample_date": "2026-12-12",
+  "public_repositories": 119,
+  "excluded_forks": 30,
+  "projects": {
+    "0thernes-research-archive": {
+      "head": "9e5f9c3f462814bde6e85daf834aeb9eb44a2563",
+      "committed_at": "2026-12-12T11:24:41Z",
+      "rollup": "No rollup",
+      "archived": false,
+      "group": "Reference",
+      "description": "Research ledger and release pins across preprints, builds and reference works."
+    },
+    "ALife-Framework": {
+      "head": "3a9a310cfe582618a3f17683359a72ee3dec5f2c",
+      "committed_at": "2026-11-27T19:37:47Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Artificial-life simulation and integer model checks."
+    },
+    "Asmodensius": {
+      "head": "c72a4ec9a0cba60b302a796be48def072abe9f53",
+      "committed_at": "2026-11-17T08:56:46Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Experimental artificial-life environment."
+    },
+    "CQM2": {
+      "head": "9950e84c1dd20f012285c73d057cdb31922a1251",
+      "committed_at": "2026-11-28T04:05:14Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Second Cosmogonic Quantum Mechalogodrom project."
+    },
+    "Dales-Zelazko-Persistent-Products": {
+      "head": "fc93ade5e0d97c1cb70401f56dbb39c5a53125c0",
+      "committed_at": "2026-12-09T07:23:39Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Division and consecutive-block bounds for the submitted exterior tower."
+    },
+    "HumanLean": {
+      "head": "9242c138ebd718d26f001d09cdc73a0bf00a4747",
+      "committed_at": "2026-12-08T03:42:09Z",
+      "rollup": "No rollup",
+      "archived": false,
+      "group": "Verification infrastructure",
+      "description": "Formal claim certification and argument graphs."
+    },
+    "alife-singularity-omega-package": {
+      "head": "af0b6fb7838e95a686aa6f16b86d71f6d29f9c06",
+      "committed_at": "2026-11-28T04:14:58Z",
+      "rollup": "FAILURE",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Artificial-life research package and integration."
+    },
+    "apollonian-sandpile-markov": {
+      "head": "0661b87477fba2e4c776034299fd27a6c215fda9",
+      "committed_at": "2026-11-28T06:09:30Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Apollonian packings, sandpile stabilization and Markov descent"
+    },
+    "art-provenance-vault": {
+      "head": "172ab626a531781170dbd57d2fd6fda26bf1ce5a",
+      "committed_at": "2026-11-28T04:05:39Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Provenance application."
+    },
+    "asmodensius-native": {
+      "head": "3397bf92895d2229e27d75a9754c0e94737785a4",
+      "committed_at": "2026-11-27T18:05:26Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Native artificial-life simulator and abstract conservation model."
+    },
+    "autophage": {
+      "head": "0cc9a0cadfea9d178a9ce0f8e882e7162c5fb45b",
+      "committed_at": "2026-12-03T03:09:21Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Finite-field and bit-vector checks for a software model."
+    },
+    "barker-hadamard-frontier": {
+      "head": "4687b1576e90bd730573c4665d6f1958940a7f67",
+      "committed_at": "2026-12-04T07:03:42Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Odd Barker sequences and conditional reduction of the even case"
+    },
+    "beast-civilization": {
+      "head": "52a239c18ca8788298fcf0d604ba7a855bd68b4d",
+      "committed_at": "2026-12-03T03:16:08Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Discrete model invariants for a software system."
+    },
+    "black-hole-simulation-lab": {
+      "head": "5e49e2ceaf0d0c354fed486cea0c0062c5f03e9f",
+      "committed_at": "2026-11-27T18:09:40Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mixed studies",
+      "description": "Numerical and analytical demonstrations of classical spacetime models."
+    },
+    "catalytic-register-frontiers": {
+      "head": "3b7b6e693bd69ce9706926dfb6d7e37638b2e642",
+      "committed_at": "2026-11-28T04:42:55Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Finite-field catalytic register programs and exact cost bounds"
+    },
+    "cayley-dickson-terrace-frontier": {
+      "head": "7e2a03df34c91e57e4466758fc255456bfbff4af",
+      "committed_at": "2026-12-04T07:03:46Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Cayley–Dickson terrace constructions and higher-dimensional obstructions"
+    },
+    "cellular-engine-omega": {
+      "head": "bf7391d104bb217eb8835018e9f218b29376f2fe",
+      "committed_at": "2026-11-27T17:49:48Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Discrete simulation of cellular processes."
+    },
+    "cellulogonic-mecha": {
+      "head": "da99b117f888eb6557e351f8252baec41c76d387",
+      "committed_at": "2026-11-27T17:49:56Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Cellular artificial-life model and conservation checks."
+    },
+    "chiral-group-tiling-frontier": {
+      "head": "673ed1c3e0fb8a0ab08aa2f8a093529b58b7b464",
+      "committed_at": "2026-12-06T11:27:01Z",
+      "rollup": "FAILURE",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Handedness in group factorizations, with finite tiling examples."
+    },
+    "clifford-radon-stabilizers": {
+      "head": "be745d372dcbfba0d3d0e57b1ba9269fae44815f",
+      "committed_at": "2026-12-03T10:44:31Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Clifford gates, Radon transforms and finite symplectic geometry"
+    },
+    "coded-pir-mlwe-complexity-lab": {
+      "head": "87187302007b08e10eb0d7a519b0932cde95ed36",
+      "committed_at": "2026-12-03T17:44:25Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Coded private information retrieval and algebraic complexity"
+    },
+    "collatz-conjecture": {
+      "head": "f750e5f18e32703c4df71f73a9f71e61864a8db5",
+      "committed_at": "2026-12-08T11:36:47Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Parity words, unconditional finite descent, cycle restrictions and conditional extensions."
+    },
+    "computer-evolution-lab": {
+      "head": "cef52dc2e60a2831f0cce01e9171e6fcf0fea240",
+      "committed_at": "2026-11-28T04:05:19Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Interactive computer architecture museum."
+    },
+    "contextuality-evidence-lab": {
+      "head": "e3811f332ca4d908b4a91474bc667a0584d8ac28",
+      "committed_at": "2026-11-24T09:33:54Z",
+      "rollup": "No rollup",
+      "archived": true,
+      "group": "Historical predecessor",
+      "description": "Earlier sequential contextuality study consolidated into pauli-contextuality-lab."
+    },
+    "contextuality-tensor-lab": {
+      "head": "81f8d20c95339f8b2161abc971882e60c954aab9",
+      "committed_at": "2026-11-24T09:33:43Z",
+      "rollup": "No rollup",
+      "archived": true,
+      "group": "Historical predecessor",
+      "description": "Earlier disjoint Mermin work consolidated into pauli-contextuality-lab."
+    },
+    "cosmogonic-quantum-mechalogodrom": {
+      "head": "cbfcca867a5fe0d3d24080854cdaba1a777bfe09",
+      "committed_at": "2026-11-27T23:03:33Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Artificial-life experiments and integer invariants."
+    },
+    "crystal-mountain-requiem": {
+      "head": "d734999ad4edd3bbe4bc6c1d5c299d6377a010ee",
+      "committed_at": "2026-12-11T00:19:02Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Procedural music and game software."
+    },
+    "dales-zelazko-exterior-tower": {
+      "head": "3eb89e395db9301042559d5c21ca12bf64263559",
+      "committed_at": "2026-12-09T06:58:34Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Independent audit, generator radii and positive finite-dimensionality criteria."
+    },
+    "dales-zelazko-spectral-lab": {
+      "head": "e9c3c38e861718c1fa22f4007ef301a4164e37d5",
+      "committed_at": "2026-12-09T03:18:35Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Finite matrix tests, graded relations and spectra of Banach algebras."
+    },
+    "dales-zelazko-teardown": {
+      "head": "b960784de1697cbf4ebec21b9524abe8fa1b8a2c",
+      "committed_at": "2026-12-11T00:31:54Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Replay of another team's counterexample and a finiteness criterion."
+    },
+    "dimension-omega-singularity": {
+      "head": "d839bc1d18ca34d1fd2080999169f3a10b39e854",
+      "committed_at": "2026-11-28T04:06:15Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Interactive visualization and artificial-life workbench."
+    },
+    "erdos-142-atlas": {
+      "head": "58561c07aa30982ed1fe9545a3eb8e961358403e",
+      "committed_at": "2026-12-12T12:23:18Z",
+      "rollup": "PENDING",
+      "archived": false,
+      "group": "Erdős 142",
+      "description": "Main research register. Many findings are replications, corrections, questions or limitations."
+    },
+    "erdos-142-frontier-dossier": {
+      "head": "9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce",
+      "committed_at": "2026-12-12T12:23:22Z",
+      "rollup": "PENDING",
+      "archived": false,
+      "group": "Erdős 142",
+      "description": "Supporting study packages and finite certificates. Overlaps the Atlas."
+    },
+    "erdos-142-ten-frontiers": {
+      "head": "30528345af76f4597fff1fab317832fef6ad5cdd",
+      "committed_at": "2026-12-12T06:06:52Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Erdős 142",
+      "description": "Companion formalizations of other researchers’ results."
+    },
+    "forge-compiler": {
+      "head": "12969abc0df045ece1c83c81bfdd979d7e2c021c",
+      "committed_at": "2026-11-27T18:20:08Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Programming language tools."
+    },
+    "fuglede-spectral-tiling-frontier": {
+      "head": "36078ecb4c2707ea04b0736091eb09300eaf5b74",
+      "committed_at": "2026-12-07T08:49:17Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Spectral sets, finite tilings, and examples separating functional criteria."
+    },
+    "glidiebirdie": {
+      "head": "4845e9b36366dfe54d896c453d8f36293363a3a3",
+      "committed_at": "2026-11-28T04:02:27Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Game software with discrete model checks."
+    },
+    "glitchling-jam": {
+      "head": "7c6f540950a49fe0ab7c0b9219ddc2fada450237",
+      "committed_at": "2026-11-28T04:05:43Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Artificial-life simulation and model checks."
+    },
+    "global-map-app": {
+      "head": "4f24ff5ffe8fda23c7ebbd4014c5e00be81eef8c",
+      "committed_at": "2026-11-28T04:05:48Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Mapping application."
+    },
+    "god-formal-palomar": {
+      "head": "4dbca728590cef7427f5907deb0d049b303e4ddc",
+      "committed_at": "2026-12-07T08:20:57Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mixed studies",
+      "description": "Model inequalities and proof contracts for dynamical and algebraic systems."
+    },
+    "grimoire-algorithms-of-the-arcane": {
+      "head": "1c6b5cbab3a88b3ee6590d32409576c551b97857",
+      "committed_at": "2026-11-28T04:05:24Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Interactive algorithm index."
+    },
+    "hoggar-bound": {
+      "head": "4dd33138c3552e1f896f86c918605f793518decc",
+      "committed_at": "2026-11-24T09:33:37Z",
+      "rollup": "No rollup",
+      "archived": true,
+      "group": "Historical predecessor",
+      "description": "Archived prototype now consolidated into pauli-contextuality-lab."
+    },
+    "hoggar-bound-lab": {
+      "head": "3ef737d7f0725508dda60315673cddfb4c255053",
+      "committed_at": "2026-11-24T09:33:30Z",
+      "rollup": "No rollup",
+      "archived": true,
+      "group": "Historical predecessor",
+      "description": "Earlier spectral work consolidated into pauli-contextuality-lab."
+    },
+    "human-synapse-bouton-lab": {
+      "head": "579644d2a971763746582fb27c469ebf200d285d",
+      "committed_at": "2026-12-03T09:58:04Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mixed studies",
+      "description": "Mathematical checks of model response functions. Experimental validation is separate."
+    },
+    "kochen-specker-extremal-lab": {
+      "head": "adba78c4b1e95ff1a5f473897c15aee2236932d8",
+      "committed_at": "2026-12-03T10:15:52Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Kochen–Specker configurations and minimum sizes inside specified ray pools"
+    },
+    "lts-murakami-errata-frontier": {
+      "head": "94d0c9a5f003ab41bf2d428b680b88bfdcf13f47",
+      "committed_at": "2026-12-07T12:47:24Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Verification infrastructure",
+      "description": "Commit-specific errata study of the problem registry."
+    },
+    "monodromia": {
+      "head": "3e6613856feeb110a47be52310568c071db9fd58",
+      "committed_at": "2026-12-03T10:57:18Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Spectral knots and monodromy of non-Hermitian operators"
+    },
+    "multinomial-tv-conjecture": {
+      "head": "e5c248d038e58f49859d27f7ae01bd05d65c4070",
+      "committed_at": "2026-12-05T01:19:45Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Second-order constants for multinomial total variation"
+    },
+    "neuralese": {
+      "head": "2527d67355524c873be7acfa0b5560af0076f144",
+      "committed_at": "2026-11-04T10:48:40Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Language model interpretability experiments."
+    },
+    "neuralese-diffusion": {
+      "head": "13e3b0e22ea756da26c4e0a98c9eccf1bec92e98",
+      "committed_at": "2026-10-27T06:51:03Z",
+      "rollup": "No rollup",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Diffusion model interpretability experiments."
+    },
+    "noetic-organism-omega": {
+      "head": "dcf7704913c2918616612e03fd68eaf6502eed5f",
+      "committed_at": "2026-11-27T17:51:53Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Artificial-life simulation and ledger checks."
+    },
+    "nonlocal-magic-spectral-frontier": {
+      "head": "90941a104870f470fd8c8d850681605548191cd4",
+      "committed_at": "2026-12-03T20:26:57Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Upper bounds for nonlocal stabilizer entropy and two-qudit magic"
+    },
+    "octonionica": {
+      "head": "ca1c8d892a558f8e5d9386edf75f6e8098655285",
+      "committed_at": "2026-12-03T17:08:41Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Octonions, exceptional lattices and algebraic identities"
+    },
+    "omega-triscale-observatory": {
+      "head": "a8252abf136c4280ec202615bed76bdd9f476853",
+      "committed_at": "2026-11-27T19:11:08Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Integration of multiple artificial-life systems."
+    },
+    "oppen-agent": {
+      "head": "f0c5574ba011d5a388a268823d9c856cf4a77893",
+      "committed_at": "2026-11-27T18:20:59Z",
+      "rollup": "No rollup",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Software project outside this mathematical review."
+    },
+    "p-vs-np-frontier-lab": {
+      "head": "1c61485a1a486c49a0b3f0b88f50bbef226df232",
+      "committed_at": "2026-12-03T15:47:59Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Restricted circuit and proof-complexity models"
+    },
+    "pauli-contextuality-lab": {
+      "head": "5fb558b37419dae00513e2d1421b0faeb81f7837",
+      "committed_at": "2026-12-07T10:00:29Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Pauli contextuality, contextuality degree and finite configurations"
+    },
+    "pauli-doily-bridge": {
+      "head": "d8dfdcffa7b5145e8eab3e3228b2534735ba3c9f",
+      "committed_at": "2026-12-07T09:21:55Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Finite configurations and Pauli geometry associated with the doily."
+    },
+    "planaria": {
+      "head": "8a294282b8b2f26a214af1366838df6d912a2e38",
+      "committed_at": "2026-11-27T19:11:18Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mixed studies",
+      "description": "Finite-field decoding and discrete machine-model checks."
+    },
+    "professional-calculator": {
+      "head": "fddb7acfa4cd89f4d035aa21f139a1f1ea6b13e6",
+      "committed_at": "2026-11-28T04:05:29Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Calculation, graphing and simulation workbench."
+    },
+    "promislow-fracton-amoeba": {
+      "head": "17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde",
+      "committed_at": "2026-12-05T00:34:34Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Promislow-group units, fracton codes and amoebas"
+    },
+    "prompt-architect": {
+      "head": "88c5ca6c99a189ccd7196834fa87ab23a24e1d49",
+      "committed_at": "2026-11-28T04:05:34Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Prompt tooling."
+    },
+    "quadirectional-topological-conduit": {
+      "head": "fcc8698a9196d55757506fe2d15e74f3c9dfb086",
+      "committed_at": "2026-12-04T08:19:35Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mixed studies",
+      "description": "Packing geometry and conduit models. Device feasibility requires other evidence."
+    },
+    "quandle-orbit-conduit-frontier": {
+      "head": "60e2135fa0c9074486d839fd8d5c3f196309de3c",
+      "committed_at": "2026-12-04T08:08:02Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mixed studies",
+      "description": "Finite quandle orbit results alongside a proposed conduit design."
+    },
+    "quantum-latin-design-frontier": {
+      "head": "1a18d49c881894e3db5fa68ab3cf286294c3f089",
+      "committed_at": "2026-12-05T04:26:39Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Quantum Latin square spectra and group-construction obstructions"
+    },
+    "quantum-latin-spectrum-frontier": {
+      "head": "c8379972e0e1cda72f60d7c0d57fc2ce2a01609e",
+      "committed_at": "2026-12-04T07:03:49Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Exact quantum Latin square witnesses and multiplicative closure"
+    },
+    "quantum-phasespace-rigidity": {
+      "head": "c12d112bce9e049ae0ddebcb70cd364241a62f61",
+      "committed_at": "2026-12-03T20:27:02Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Finite phase-space geometry, resolvable squares and stabilizer bounds"
+    },
+    "right2solve": {
+      "head": "04ea34a14e272dde5ee2cb23639c188d315c9c21",
+      "committed_at": "2026-12-09T10:36:41Z",
+      "rollup": "FAILURE",
+      "archived": false,
+      "group": "Verification infrastructure",
+      "description": "Analysis of scoring rules and registry data."
+    },
+    "right2solve-adversarial-chain": {
+      "head": "9c588d6bc61403b83200d7306eb3985e5729c4d6",
+      "committed_at": "2026-12-08T02:46:50Z",
+      "rollup": "FAILURE",
+      "archived": false,
+      "group": "Verification infrastructure",
+      "description": "Tests of problem registry claims and counterexamples to scoring assumptions."
+    },
+    "schur-clifford-frontier": {
+      "head": "6f8e36014836e59b9215745f6368eeb8dea819f2",
+      "committed_at": "2026-12-06T11:39:45Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Schur-product criteria, finite-field codes and two-local gate constructions"
+    },
+    "secmesh-pqsi": {
+      "head": "c0f5c2ff185695963b9a3a72d1a36d05efc1b510",
+      "committed_at": "2026-12-03T10:57:25Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mixed studies",
+      "description": "Information theory and finite algebra inside an engineering project."
+    },
+    "self-distributive-equational-frontier": {
+      "head": "58c619184f2c7d9608c65f6dd5e2171ac0ffd712",
+      "committed_at": "2026-12-06T11:26:59Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Implications among finite shelf identities and limits of the tested universe."
+    },
+    "simplex-laver-frontier": {
+      "head": "1fd37317dbeaa53033acdec8bcc0d0efc5259405",
+      "committed_at": "2026-12-06T11:26:53Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Self-distributive laws, pentagon classification and quantum gate constructions."
+    },
+    "spectral-eclipse-frontier": {
+      "head": "e6f6cab6e35f1a70935e5eba49c0c39da763841c",
+      "committed_at": "2026-12-03T10:17:57Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Early state exclusion and perfect state transfer on spin chains"
+    },
+    "thingmaker": {
+      "head": "12cab575b26fe369c1a3d815f8b308b88a4118fa",
+      "committed_at": "2026-11-27T17:52:11Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Generative software."
+    },
+    "tsotchke-chaos": {
+      "head": "e49d0b480c2de5422ae0a3b03c76ff25602993bf",
+      "committed_at": "2026-11-28T04:06:20Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Browser experiments with diffusion."
+    },
+    "ultrametrica": {
+      "head": "d8ebe5eed90a44065829f2a8517d29f6776ae982",
+      "committed_at": "2026-11-28T04:07:12Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mixed studies",
+      "description": "Discrete ultrametric tree results in a broader physics model."
+    },
+    "unsolved-black-hole-problems": {
+      "head": "cfcfd8ebe3cc54c7a4609f1e37008fa174badfc8",
+      "committed_at": "2026-11-27T18:11:01Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Reference",
+      "description": "Black-hole theory reading list and problem dossiers."
+    },
+    "unsolved-mathematics": {
+      "head": "1f3669f35e1a3f1a99afff784d5196c59b3c6519",
+      "committed_at": "2026-12-09T07:47:24Z",
+      "rollup": "No rollup",
+      "archived": false,
+      "group": "Reference",
+      "description": "Curated mathematical dossiers and formal exercises. Collatz work moved to a dedicated repository."
+    },
+    "unsolved-problems-mega-atlas": {
+      "head": "cea169cd7018c753dbc31280a23c4531c3bc7786",
+      "committed_at": "2026-12-12T06:26:44Z",
+      "rollup": "No rollup",
+      "archived": false,
+      "group": "Reference",
+      "description": "Multidisciplinary problem index, software-model checks and research probes."
+    },
+    "weyl-magic-obstruction-frontier": {
+      "head": "0f1371599728eab1ced985fd5fba637231c2d9f2",
+      "committed_at": "2026-12-07T08:13:38Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Weyl–Heisenberg spectra and exact stabilizer-entropy obstructions"
+    },
+    "weyl-magic-stabilizer-frontier": {
+      "head": "043620e8efa60bd5ac7e6139604dc13daa75fb40",
+      "committed_at": "2026-12-03T11:02:38Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Qutrit SIC stabilizers, Clifford magic and Singer codes"
+    },
+    "xenophora": {
+      "head": "7b9532381dd66ace7c15b5e987c11797ec9fb8ea",
+      "committed_at": "2026-11-27T19:09:10Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Geometry and partial differential equation visualization."
+    },
+    "xiaomi-17t-pro-lab": {
+      "head": "01d5ead1bb7fc996c80dcff1c8c8cfca215fa127",
+      "committed_at": "2026-11-27T19:12:07Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mixed studies",
+      "description": "A hardware teaching model with discrete formula checks."
+    },
+    "yang-baxter-equational-frontier": {
+      "head": "0611c98528b61e662e995c44023ff13d69cf0a3a",
+      "committed_at": "2026-12-06T11:26:55Z",
+      "rollup": "FAILURE",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Yang–Baxter equations, matrix constructions and finite law implication tables."
+    },
+    "yarvpilled": {
+      "head": "a14d9275bbc6523d79ab27e0545dcd835bfb092b",
+      "committed_at": "2026-11-27T18:20:13Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Other public project",
+      "description": "Ruby-based artificial-life experiments."
+    },
+    "ybe-perfect-tensor-atlas": {
+      "head": "87d1ea51e985c7986c125a5fef44f0185af5f505",
+      "committed_at": "2026-12-06T11:26:48Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Perfect tensors, finite no-go certificates and cycle-set implications."
+    },
+    "ybe-shelf-cycloid-atlas": {
+      "head": "fbdfb0c1e6a0b8b9ce681871967fe1337e0b4849",
+      "committed_at": "2026-12-06T11:26:50Z",
+      "rollup": "FAILURE",
+      "archived": false,
+      "group": "Mathematical research",
+      "description": "Shelf, rack and cycloid implications, constructions and counterexamples."
+    },
+    "zero-error-torus-frontier": {
+      "head": "0474bb0f092f75f8da3b93a4406f42ffc393cb90",
+      "committed_at": "2026-12-03T15:34:52Z",
+      "rollup": "SUCCESS",
+      "archived": false,
+      "group": "Theory index",
+      "description": "Zero-error codes and graph powers on discrete tori"
+    }
+  },
+  "result_notes": {
+    "R1": "Finite samples independently recomputed. Analytic limit proof not replayed here.",
+    "R44": "Single-seed checks reproduced. For mixed copies and the general limit, see the current GeneralTheory.lean.",
+    "R45": "One representative per case. Whole-case transfer uses external work.",
+    "R100": "Independent enumeration reproduces 198 orbits. Correct survey DOI is 10.46298/cm.16958. Other claims in this entry were not rerun.",
+    "R114": "Several group and relaxation studies in one record. No asymptotic equivalent for the interval problem.",
+    "R126": "Cap-set relaxation lower bounds are not density bounds for intervals.",
+    "R127": "Historical tower calculation. Integer application conditional per the current Atlas. More recent proposals use a different model."
+  },
+  "topic_pairs": {
+    "riemann-hypothesis": [
+      "NT-001"
+    ],
+    "goldbach-conjecture": [
+      "NT-003"
+    ],
+    "grand-riemann-hypothesis": [
+      "NT-002"
+    ],
+    "class-number-problem-real-quadratic": [
+      "NT-052"
+    ],
+    "p-versus-np": [
+      "CS-001"
+    ],
+    "hodge-conjecture": [
+      "GEOM-001"
+    ],
+    "twin-prime-conjecture": [
+      "NT-004"
+    ],
+    "birch-swinnerton-dyer": [
+      "NT-006"
+    ],
+    "odd-perfect-numbers": [
+      "NT-080"
+    ],
+    "dirichlet-divisor-problem": [
+      "XNT-027"
+    ],
+    "mersenne-primes-infinitude": [
+      "NT-080"
+    ],
+    "continuum-hypothesis": [
+      "LOG-001"
+    ],
+    "hilbert-sixteenth-problem": [
+      "ANL-050"
+    ],
+    "yang-mills-mass-gap": [
+      "QM-002"
+    ],
+    "resolution-of-singularities-char-p": [
+      "GEOM-006"
+    ],
+    "navier-stokes-smoothness": [
+      "ANL-001"
+    ],
+    "bateman-horn-conjecture": [
+      "NT-021"
+    ],
+    "cramer-conjecture": [
+      "NT-019"
+    ],
+    "abc-conjecture": [
+      "NT-007"
+    ],
+    "tate-conjecture": [
+      "NT-045"
+    ],
+    "legendre-conjecture": [
+      "NT-018"
+    ],
+    "erdos-szemeredi-asymptotic-bounds": [
+      "COMB-039"
+    ],
+    "cohen-lenstra-heuristics": [
+      "NT-057"
+    ],
+    "polignac-conjecture": [
+      "NT-004"
+    ],
+    "vojta-conjecture": [
+      "NT-042"
+    ],
+    "inverse-galois-problem": [
+      "ALG-001"
+    ],
+    "hardy-littlewood-k-tuple": [
+      "NT-017"
+    ],
+    "collatz-conjecture": [
+      "NT-005"
+    ],
+    "kakeya-conjecture": [
+      "ANL-003"
+    ],
+    "erdos-turan-additive-bases": [
+      "NT-077"
+    ],
+    "jacobian-conjecture": [
+      "ALG-002"
+    ],
+    "restriction-conjecture": [
+      "ANL-024"
+    ],
+    "bombieri-lang-conjecture": [
+      "NT-043"
+    ],
+    "novikov-conjecture": [
+      "GEOM-048"
+    ],
+    "bunyakovsky-conjecture": [
+      "NT-020"
+    ],
+    "hadwiger-conjecture": [
+      "COMB-001"
+    ],
+    "littlewood-conjecture": [
+      "NT-073"
+    ],
+    "erdos-happy-ending-problem": [
+      "COMB-034"
+    ],
+    "schinzel-hypothesis-h": [
+      "NT-021"
+    ],
+    "invariant-subspace-problem": [
+      "ANL-038"
+    ],
+    "bochner-riesz-conjecture": [
+      "ANL-025"
+    ],
+    "beck-fiala-conjecture": [],
+    "schanuel-conjecture": [
+      "NT-068"
+    ],
+    "smooth-4d-poincare-conjecture": [
+      "GEOM-002"
+    ],
+    "fontaine-mazur-conjecture": [
+      "NT-046"
+    ],
+    "erdos-sidon-sets-problem-30": [
+      "XNT-036"
+    ],
+    "baum-connes-conjecture": [
+      "ALG-031"
+    ],
+    "zilber-pink-conjecture": [
+      "NT-047"
+    ],
+    "borel-conjecture": [
+      "GEOM-048"
+    ],
+    "section-conjecture": [
+      "NT-050"
+    ],
+    "unique-games-conjecture": [
+      "CS-016"
+    ],
+    "elliott-halberstam-conjecture": [
+      "NT-016"
+    ],
+    "mandelbrot-locally-connected": [
+      "ANL-036"
+    ],
+    "chowla-conjecture": [
+      "NT-023"
+    ],
+    "arnold-diffusion": [
+      "ANL-056"
+    ],
+    "dixmier-conjecture": [
+      "ALG-004"
+    ],
+    "montgomery-pair-correlation": [
+      "NT-011"
+    ],
+    "birkhoff-conjecture": [
+      "ANL-052"
+    ],
+    "cerny-conjecture": [],
+    "furstenberg-conjecture": [
+      "NT-085"
+    ],
+    "artin-primitive-root-conjecture": [
+      "NT-060"
+    ],
+    "self-avoiding-walk": [
+      "COMB-056",
+      "STAT-003"
+    ],
+    "whitehead-asphericity-conjecture": [
+      "ALG-025"
+    ],
+    "lehmer-mahler-measure-conjecture": [
+      "NT-074"
+    ],
+    "weinstein-conjecture": [
+      "GEOM-030"
+    ],
+    "kpz-universality": [
+      "STAT-059"
+    ],
+    "conway-99-graph-problem": [
+      "COMB-050"
+    ],
+    "hilbert-smith-conjecture": [
+      "GEOM-052"
+    ],
+    "zariski-cancellation-problem": [
+      "ALG-003"
+    ],
+    "palis-conjecture": [
+      "ANL-061"
+    ],
+    "inscribed-square-problem": [
+      "GEOM-056"
+    ],
+    "falconer-distance-conjecture": [
+      "ANL-028"
+    ],
+    "pillai-conjecture": [
+      "NT-063"
+    ],
+    "hadwiger-covering-conjecture": [
+      "GEOM-058"
+    ],
+    "vaught-conjecture": [
+      "LOG-013"
+    ],
+    "cherlin-zilber-conjecture": [
+      "LOG-019"
+    ],
+    "kothe-conjecture": [
+      "XALG-003"
+    ],
+    "sarnak-mobius-conjecture": [
+      "NT-024"
+    ],
+    "greenberg-conjecture": [
+      "NT-056"
+    ],
+    "sunflower-conjecture": [
+      "COMB-033"
+    ],
+    "four-exponentials-conjecture": [
+      "NT-069"
+    ],
+    "catalan-dickson-conjecture": [
+      "XNT-011"
+    ],
+    "unit-distance-problem": [
+      "GEOM-069"
+    ],
+    "volume-conjecture": [
+      "GEOM-040"
+    ],
+    "hadwiger-nelson-problem": [
+      "GEOM-070"
+    ],
+    "hadamard-matrix-conjecture": [
+      "COMB-040"
+    ],
+    "slice-ribbon-conjecture": [
+      "GEOM-038"
+    ],
+    "cycle-double-cover-conjecture": [
+      "COMB-009"
+    ],
+    "lehmer-tau-conjecture": [
+      "NT-028"
+    ],
+    "carmichael-totient-conjecture": [
+      "NT-082"
+    ],
+    "erdos-hajnal-conjecture": [
+      "COMB-003"
+    ],
+    "brocard-problem": [
+      "NT-066"
+    ],
+    "caccetta-haggkvist-conjecture": [
+      "COMB-017"
+    ],
+    "reconstruction-conjecture": [
+      "COMB-013"
+    ],
+    "ryser-conjecture": [
+      "COMB-028"
+    ],
+    "eilenberg-ganea-conjecture": [
+      "ALG-026"
+    ],
+    "kelvin-problem": [],
+    "andrews-curtis-conjecture": [
+      "GEOM-047",
+      "ALG-023"
+    ],
+    "zeeman-conjecture": [
+      "GEOM-050"
+    ],
+    "connes-embedding-aftermath": [],
+    "lonely-runner-conjecture": [
+      "COMB-046"
+    ],
+    "telescope-conjecture": [],
+    "riesel-problem": [
+      "XNT-037"
+    ],
+    "beal-conjecture": [
+      "NT-062"
+    ],
+    "giuga-conjecture": [
+      "XNT-007"
+    ],
+    "lehmer-totient-problem": [
+      "NT-082"
+    ],
+    "total-coloring-conjecture": [
+      "COMB-004"
+    ],
+    "hall-conjecture": [
+      "NT-051"
+    ],
+    "brennan-conjecture": [
+      "ANL-030"
+    ],
+    "union-closed-sets-conjecture": [
+      "COMB-032"
+    ],
+    "erdos-straus-conjecture": [
+      "NT-078"
+    ],
+    "graceful-tree-conjecture": [
+      "COMB-020"
+    ],
+    "grimm-conjecture": [
+      "XNT-041"
+    ],
+    "seymour-second-neighborhood-conjecture": [
+      "COMB-016"
+    ],
+    "one-third-two-thirds-conjecture": [
+      "COMB-045"
+    ],
+    "singmaster-conjecture": [
+      "COMB-062"
+    ],
+    "gilbreath-conjecture": [
+      "XNT-017"
+    ],
+    "sendov-conjecture": [
+      "ANL-031"
+    ],
+    "moving-sofa-problem": [],
+    "crouzeix-conjecture": [
+      "XANL-006"
+    ]
+  },
+  "scope_notes": {
+    "grand-riemann-hypothesis": "Mega groups GRH and the Grand Riemann hypothesis.",
+    "twin-prime-conjecture": "The twin-prime case is bundled with Polignac.",
+    "odd-perfect-numbers": "Odd perfect numbers and Mersenne primes share one Mega record.",
+    "mersenne-primes-infinitude": "Odd perfect numbers and Mersenne primes share one Mega record.",
+    "continuum-hypothesis": "Mega asks about foundations beyond independence in ZFC.",
+    "bateman-horn-conjecture": "The two related prime-production questions share one Mega record.",
+    "erdos-szemeredi-asymptotic-bounds": "Mega emphasizes fixed lengths from four onward. The mathematics dossier also addresses triples.",
+    "polignac-conjecture": "Polignac and its twin-prime case share one Mega record.",
+    "jacobian-conjecture": "Mega restricts to dimension two.",
+    "novikov-conjecture": "Mega combines Novikov and Borel.",
+    "schinzel-hypothesis-h": "The two related prime-production questions share one Mega record.",
+    "borel-conjecture": "Mega combines Novikov and Borel.",
+    "self-avoiding-walk": "Two topics overlap on the planar scaling limit.",
+    "kpz-universality": "Compare one spatial dimension. STAT-004 treats higher dimensions.",
+    "unit-distance-problem": "Mega adds a distinct-distance problem in higher dimensions.",
+    "carmichael-totient-conjecture": "Mega bundles two totient questions.",
+    "andrews-curtis-conjecture": "The two Mega formulations use different endpoints. Check the allowed moves.",
+    "riesel-problem": "Mega combines Riesel and Sierpiński.",
+    "lehmer-totient-problem": "Mega bundles two totient questions."
+  }
+}

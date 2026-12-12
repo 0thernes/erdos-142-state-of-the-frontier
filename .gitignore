@@ -22,5 +22,5 @@ Thumbs.db
 .ruff_cache/
 _site/
 build/
-*.obj
 *.profraw
+!.env.example

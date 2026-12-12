@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Erdos 142/erd_s_142_interactive_verification_lab_v0_24_3_synced.html",
+    "sha256": "b6598c4b166705c57dbb68fd416f77713ab4c3a0b6df0fcc2518cd4d5e8904c1",
+    "units": 910,
+    "characters": 52489,
+    "unit": "lines",
+    "id": "I01",
+    "application": "Browser verification exercises, exact arithmetic, self-test and export"
+  },
+  {
+    "name": "Erdos 142/erd_s_142_v0_24_3_math_only_forensic_audit.md",
+    "sha256": "4953d6904b0939ee30b2176e9cb1a1410749072be7f987774bc24e9f507b0e42",
+    "units": 46,
+    "characters": 7273,
+    "unit": "lines",
+    "id": "I02",
+    "application": "All 23 historical assertions adjudicated in Corrections.md"
+  },
+  {
+    "name": "Erdos 142/Erdős #142 — The Joint Fixed Point.pdf",
+    "sha256": "da38643276e453d31a9e4286f047d80cb3f908cddfb80c57d409847887295fb0",
+    "units": 112,
+    "characters": 328020,
+    "unit": "pages",
+    "id": "I03",
+    "application": "Page-specific comparisons, fixed-length scope and finite record"
+  },
+  {
+    "name": "Erdos 142/Erdős #142 — The Senior's Complete Lesson Plan, Field Guide & Verification Bible.pdf",
+    "sha256": "f9935678640f6f7b707e4da3764bdaf082f6cd60f1a3d4f9fd71c10e44badcad",
+    "units": 17,
+    "characters": 39341,
+    "unit": "pages",
+    "id": "I04",
+    "application": "Introductory field guide, exercises and worked examples"
+  },
+  {
+    "name": "White Papers/DEFENSIBLE_INDEPENDENT_AI_RESEARCH_PLAYBOOK.md",
+    "sha256": "3249b8873f17c4ee06be09040ace6f17e029ec074438945ed954c0f6a9b00254",
+    "units": 671,
+    "characters": 83935,
+    "unit": "lines",
+    "id": "I05",
+    "application": "43 release questions and 10 review perspectives"
+  },
+  {
+    "name": "White Papers/Gemini Verification Playbook/GEMINI_INDEPENDENT_SCIENTIST_VERIFICATION_PLAYBOOK.txt",
+    "sha256": "71566e6b2a8a529cb927671b8b085f326eefbe0732cf06922d0e903011d13dac",
+    "units": 530,
+    "characters": 54563,
+    "unit": "lines",
+    "id": "I06",
+    "application": "Independent reproduction, disclosure and the limits of attestations"
+  },
+  {
+    "name": "Repo Checklist/build-standard/build-standard.md",
+    "sha256": "0596a0cdb31f9c33f84604ab48828a2a22d881188cdbfc6de36965747940f6df",
+    "units": 1742,
+    "characters": 109133,
+    "unit": "lines",
+    "id": "I07",
+    "application": "90 repository controls with applicability and evidence"
+  },
+  {
+    "name": "Repo Checklist/build-standard/build-standard.schema.json",
+    "sha256": "87b64968148639c0776dbaae8fd4fbae113c931b8fb02c6a066a80e3dacf211e",
+    "units": 295,
+    "characters": 6502,
+    "unit": "lines",
+    "id": "I08",
+    "application": "Validate the source Build Standard JSON"
+  },
+  {
+    "name": "Repo Checklist/build-standard/build-standard-prompt.md",
+    "sha256": "751b5db7da9570f56d0159466b92e7fa09f1a69c8e86093748188266eb79745a",
+    "units": 151,
+    "characters": 13535,
+    "unit": "lines",
+    "id": "I09",
+    "application": "Evaluate applicability and preserve evidence by item"
+  },
+  {
+    "name": "Repo Checklist/build-standard/repo.example.yaml",
+    "sha256": "4e9866039c30f2e240373fe40789732ce3ed7ac1ad3e0d1f6517cf5fcad0fc14",
+    "units": 118,
+    "characters": 7337,
+    "unit": "lines",
+    "id": "I10",
+    "application": "Project manifest structure and flags"
+  },
+  {
+    "name": "Repo Checklist/build-standard/repo-standard.schema.json",
+    "sha256": "03b542baa614f719b2aad5e024f6d456baacfd61963e53e7489fe60d6feef525",
+    "units": 245,
+    "characters": 5417,
+    "unit": "lines",
+    "id": "I11",
+    "application": "Validate repo.yaml"
+  },
+  {
+    "name": "Repo Checklist/build-standard/template/AGENTS.md",
+    "sha256": "2edb2c0988a80008280d465bf3c586b26625498f02e6217254c182c8c9e54596",
+    "units": 188,
+    "characters": 10369,
+    "unit": "lines",
+    "id": "I12",
+    "application": "Repository-specific maintenance entry points"
+  },
+  {
+    "name": "Repo Checklist/build-standard/template/llms-full.txt",
+    "sha256": "7cb62b66c2e0d8c2eeef0552348553162481d025779703b641dd287f92434a7e",
+    "units": 1934,
+    "characters": 119584,
+    "unit": "lines",
+    "id": "I13",
+    "application": "Single, generated plain-text reference"
+  },
+  {
+    "name": "Repo Checklist/build-standard/template/docs/build-standard.md",
+    "sha256": "0596a0cdb31f9c33f84604ab48828a2a22d881188cdbfc6de36965747940f6df",
+    "units": 1742,
+    "characters": 109133,
+    "unit": "lines",
+    "id": "I14",
+    "application": "Same content as the main standard, counted once"
+  }
+]

@@ -1,16 +1,22 @@
 # The state of Erdős 142
 
-**12 December 2026 · Comparative research audit · Edition 1.0.0**
+**12 December 2026 · Comparative research audit · Edition 1.1.0**
 
 Research program directed by [Alexander Stephen Donahue](https://orcid.org/0009-0006-8168-9648), Independent Researcher, Spokane, Washington, with the 0thernes collaboration. This comparative edition was prepared with OpenAI Codex. Source papers retain their own authorship and credit. It is an unrefereed assessment of existing work.
+
+## Abstract
+
+For fixed k ≥ 3, what is the largest subset of N consecutive integers without a k-term arithmetic progression? The goal is an explicit formula with vanishing relative error. This review compares construction coefficients in common units, separates finite and asymptotic statements, and traces the results to pinned evidence. The strongest finite comparison would close the line-free maximum in affine three-space over five elements at 70. The interval results quantify uniform growth but leave the power in the three-term deficit unresolved.
+
+The second edition checks both directions for **all 226 bounded-step entries**, including 47 previously missing upper checks. Its separate Lean replay covers the geometric witness, the right-progression change of coordinates and the arithmetic reduction. The exclusion still depends on executable search. The critical reading chapter tests 23 allegations against the historical paper. These evidence upgrades do not add 47 new mathematical discoveries.
 
 ## The shortest defensible verdict
 
 **The strongest case for a lead is an exact finite maximum of 70. The strongest evidence of progress on the actual interval sequence is the combination of uniform growth and a persistent adjacent gap. The largest remaining distance is the one Erdős asked about.** Neither side of the asymptotic estimate meets the other, even at the level of the known powers for triples.
 
-A 70-point example was already known for the affine three-space over five elements. Earlier work bounded the maximum by 73, then a recent manuscript reported 72. The project's exclusion of 71 would settle this particular problem. We reran the primary exclusion and checked the planar inequality separately. This is a substantive improvement over the comparison sources, subject to the mathematical reduction and outside review. It answers a finite incidence question. The same number in a Heisenberg group follows by an explicit change of coordinates, so it earns one entry in this assessment.
+A 70-point example was already known for the affine three-space over five elements. Earlier work bounded the maximum by 73, then a recent manuscript reported 72. The project's exclusion of 71 would settle this particular problem. Both overlapping searches finished without a candidate. A separate planar enumeration recovers the weight minima and a fixed-point count checks the numbers of pair orbits. This is a substantive improvement over the comparison sources, subject to the mathematical reduction and outside review. It answers a finite incidence question. The same number in a Heisenberg group follows by an explicit change of coordinates, so it earns one entry in this assessment.
 
-The 21 research tasks in the December 8 plan all produced evidence. My assessment finds **three milestones met, one proposed value refuted, nine partial results, two conditional comparisons, two draft arguments and four open targets**. This counts the original objectives once each. It gives no extra votes to multiple implementations of the same theorem. Several important results fall outside those 21 boxes.
+The 21 research tasks in the December 8 plan all produced evidence. This assessment finds **three milestones met, one proposed value refuted, nine partial results, two conditional comparisons, two draft arguments and four open targets**. This counts the original objectives once each. It gives no extra votes to multiple implementations of the same theorem. Several important results fall outside those 21 boxes.
 
 ## Which claims would I put in front of a referee?
 
@@ -57,7 +63,3 @@ The three pins capture **6,499 tracked file paths**, including 1,435 Lean paths 
 | [Ten Frontiers · 3052834](https://github.com/0thernes/erdos-142-ten-frontiers/blob/30528345af76f4597fff1fab317832fef6ad5cdd/README.md) | 44 | 26 | 1 | 0 |
 
 The project has a second, historical layer. The [Opus dossier](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md) indexes 57 subproblems. Its ledgers have 1,722 claims, 1,767 gaps and 570 conflicts. This edition exposes them separately from the 873 findings and 321 bounds in the current Atlas. Entries include literature, disagreements, corrections and withdrawn material. Adding them would double-count both research and uncertainty.
-
-## Reading guide
-
-Read the interval comparison for the best available scales, then the case studies for the proof boundaries. The finite audit includes independent computations and a comparison to published tables. The portfolio chapter distinguishes the 127-entry research ledger from two problem catalogues. The technical audit reports failures as well as successes. The final dossier records the original tests, verdicts and direct paths to evidence. The companion browser atlas supports exact ID lookup, filters, cutoff witnesses and side-by-side comparisons without a server.

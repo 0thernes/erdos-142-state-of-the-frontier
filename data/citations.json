@@ -8,6 +8,14 @@
   "result": "200"
  },
  {
+  "url": "https://arxiv.org/abs/0801.4310",
+  "result": "200"
+ },
+ {
+  "url": "https://arxiv.org/abs/0810.0732",
+  "result": "200"
+ },
+ {
   "url": "https://arxiv.org/abs/0811.3057v3",
   "result": "200"
  },
@@ -24,6 +32,10 @@
   "result": "200"
  },
  {
+  "url": "https://arxiv.org/abs/2007.03528",
+  "result": "200"
+ },
+ {
   "url": "https://arxiv.org/abs/2302.05537v6",
   "result": "200"
  },
@@ -32,11 +44,19 @@
   "result": "200"
  },
  {
+  "url": "https://arxiv.org/abs/2312.10776v2",
+  "result": "200"
+ },
+ {
   "url": "https://arxiv.org/abs/2402.17995v2",
   "result": "200"
  },
  {
   "url": "https://arxiv.org/abs/2406.12290",
+  "result": "200"
+ },
+ {
+  "url": "https://arxiv.org/abs/2601.16917",
   "result": "200"
  },
  {
@@ -64,6 +84,10 @@
   "result": "200"
  },
  {
+  "url": "https://arxiv.org/abs/2611.39808v1",
+  "result": "200"
+ },
+ {
   "url": "https://arxiv.org/abs/2611.40206",
   "result": "200"
  },
@@ -72,11 +96,31 @@
   "result": "200"
  },
  {
+  "url": "https://arxiv.org/pdf/1408.2568#page=12",
+  "result": "200"
+ },
+ {
+  "url": "https://arxiv.org/pdf/1711.04183#page=4",
+  "result": "200"
+ },
+ {
+  "url": "https://arxiv.org/pdf/2309.02353#page=1",
+  "result": "200"
+ },
+ {
   "url": "https://arxiv.org/pdf/2310.03382v2#page=15",
   "result": "200"
  },
  {
+  "url": "https://arxiv.org/pdf/2401.16106v3#page=1",
+  "result": "200"
+ },
+ {
   "url": "https://arxiv.org/pdf/2401.16106v3#page=11",
+  "result": "200"
+ },
+ {
+  "url": "https://arxiv.org/pdf/2603.27045v3#page=19",
   "result": "200"
  },
  {
@@ -101,6 +145,10 @@
  },
  {
   "url": "https://arxiv.org/pdf/2611.40206v1#page=26",
+  "result": "200"
+ },
+ {
+  "url": "https://cm.episciences.org/13549/pdf#page=1",
   "result": "200"
  },
  {
@@ -136,20 +184,8 @@
   "result": "200"
  },
  {
-  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1078964/",
-  "result": "200",
-  "previous_url": "https://doi.org/10.1073/pnas.32.12.331",
-  "previous_result": "HTTP Error 403: Forbidden"
- },
- {
   "url": "https://doi.org/10.4134/BKMS.b200718",
   "result": "200"
- },
- {
-  "url": "https://cm.episciences.org/13549/pdf#page=1",
-  "result": "200",
-  "previous_url": "https://doi.org/10.46298/cm.16958",
-  "previous_result": "HTTP Error 404: Not Found"
  },
  {
   "url": "https://doi.org/10.5281/zenodo.25081227",
@@ -256,50 +292,6 @@
   "result": "200"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/BOUND_ZOO.csv",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/FRONTIER.md",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/behrend_4c/README.md",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/p11_staircase/controls.py",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/p11_staircase/paper.tex",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/p11_staircase/windows.py",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/scale_stability/Bound.lean",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/scale_stability/FiveTerms.tex",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/scale_stability/check_five.py",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/tower_envelope/Certificate.lean",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/blob/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/tower_envelope/Envelope.tex",
-  "result": "200"
- },
- {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/1a2aa3e7d4b928eff0d1d847d4de7de9c08740e2/lab/behrend_issue6_exact/SHIFT.md",
   "result": "200"
  },
@@ -312,6 +304,14 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/FINDINGS.tsv",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/FRONTIER.md",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/NOTICE",
   "result": "Pinned path"
  },
@@ -321,6 +321,10 @@
  },
  {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/SOURCES.md",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/docs/ERRATA.md#L43",
   "result": "Pinned path"
  },
  {
@@ -352,6 +356,10 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/atlas_review_20261130/SA_BLOCKS.md",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/attack18/README.md",
   "result": "Pinned path"
  },
@@ -360,11 +368,19 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_4c/README.md",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_depth5/COMPARISON.md",
   "result": "Pinned path"
  },
  {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_depth5/README.md",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_depth_limit/README.md",
   "result": "Pinned path"
  },
  {
@@ -440,7 +456,15 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/five_thirds/README.md",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/interval_growth/README.md",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/interval_l2_13/README.md",
   "result": "Pinned path"
  },
  {
@@ -465,6 +489,30 @@
  },
  {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/README.md",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/bounds.csv",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/controls.py",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/finite.csv",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/optimal.py",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/paper.tex",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase/windows.py",
   "result": "Pinned path"
  },
  {
@@ -532,6 +580,10 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/sa3-angle14/README.md",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/saturation_powers/README.md",
   "result": "Pinned path"
  },
@@ -548,7 +600,15 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/FiveTerms.tex",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/README.md",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/scale_stability/check_five.py",
   "result": "Pinned path"
  },
  {
@@ -576,6 +636,14 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/Certificate.lean",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/Envelope.tex",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope/README.md",
   "result": "Pinned path"
  },
@@ -588,11 +656,31 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/uniform_prefix/README.md",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lean/BEHREND_TRANSFER_STATEMENT_FIDELITY.md",
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lean/Lasserre2LinearBarrier10.lean",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lean/LasserreCriticalDiagonalAllR.lean",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lean/SA2FullCerts.lean",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lean/SA2PrimeResonanceClosure.lean",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lean/SharpIntervalSaturation.lean",
   "result": "Pinned path"
  },
  {
@@ -601,6 +689,10 @@
  },
  {
   "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/research_notes/Erd%C5%91s%20142%20Opus%20research%20dossier/91_subproblems_attack_plans.md",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/seats/astra-diagonal-limits.md",
   "result": "Pinned path"
  },
  {
@@ -660,43 +752,35 @@
   "result": "200"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-atlas/tree/040233e8226314ef4a6c9590ff99333e1ed53d73",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/tree/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/adjacent_coefficients",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/tree/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/adjacent_windows",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/tree/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/behrend_4c",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/tree/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/five_blocks",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/tree/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/interval_shape",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/tree/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/p11_staircase",
-  "result": "200"
- },
- {
-  "url": "https://github.com/0thernes/erdos-142-atlas/tree/040233e8226314ef4a6c9590ff99333e1ed53d73/lab/tower_envelope",
-  "result": "200"
- },
- {
   "url": "https://github.com/0thernes/erdos-142-atlas/tree/24afb98f3206b024753fc018ef7c3d942b089547/lab/two_sided_tower",
   "result": "200"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/adjacent_coefficients",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/adjacent_windows",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/behrend_4c",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/cutoff22-future",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/cutoff23-26",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/cutoff27-34",
   "result": "Pinned path"
  },
  {
@@ -712,6 +796,10 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/five_blocks",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five",
   "result": "Pinned path"
  },
@@ -720,7 +808,19 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/interval_shape",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/maker_breaker",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/mb5_boundary",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/p11_staircase",
   "result": "Pinned path"
  },
  {
@@ -736,11 +836,19 @@
   "result": "Pinned path"
  },
  {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/tower_envelope",
+  "result": "Pinned path"
+ },
+ {
   "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/v023_frontier_chain",
   "result": "Pinned path"
  },
  {
   "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/witness211",
+  "result": "Pinned path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/neon4-dossier/tsotchke-bridge/results",
   "result": "Pinned path"
  },
  {
@@ -1012,6 +1120,14 @@
   "result": "200"
  },
  {
+  "url": "https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/SeparationCalculus.lean#L961-L1013",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/WorldRecords.lean#L310-L458",
+  "result": "200"
+ },
+ {
   "url": "https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/WorldRecords.lean#L474-L480",
   "result": "200"
  },
@@ -1053,6 +1169,14 @@
  },
  {
   "url": "https://github.com/mvanhorn/beat-alphaevolve/blob/dbb6979f2f8b2b7424c89ee51ee9296e32f93aa3/c4c_behrend_optimal/BehrendOptimal.lean#L1824",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Model.lean#L31-L42",
+  "result": "200"
+ },
+ {
+  "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L24-L39",
   "result": "200"
  },
  {
@@ -1109,6 +1233,10 @@
  },
  {
   "url": "https://pcbarina.fit.vutbr.cz/",
+  "result": "200"
+ },
+ {
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1078964/",
   "result": "200"
  },
  {

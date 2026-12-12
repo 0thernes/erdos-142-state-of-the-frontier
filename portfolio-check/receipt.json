@@ -11,6 +11,7 @@
       "210": 23
     },
     "labeled": 1115,
+    "labeled_sha256": "9699e5670630a1a149fec6ea2a7c9f775b4fffdc1d880f719ff1ab3b173f41d2",
     "map_space": 387420489,
     "orbit_sizes": {
       "1": 2,
@@ -18,8 +19,12 @@
       "6": 175
     },
     "orbits": 198,
+    "order_three_search_visits": 37477,
+    "order_two_labeled": 24,
+    "order_two_search_visits": 153,
     "pairs_after_filter": 2224179
   },
+  "R1_direct_words": 9840,
   "R1_finite_only": [
     {
       "difference": "0.003811818228",
@@ -136,10 +141,84 @@
       }
     }
   },
+  "R5_C25": {
+    "C4b": {
+      "cross": 0,
+      "weights": {
+        "final": 14813065050384557311164252316491254676543449433084067198870027172000615645231648175313552615423769610239687909868837659144169549563230248168110847473144531250
+      },
+      "within": 1596
+    },
+    "T3c": {
+      "cross": 489,
+      "weights": {
+        "A": 974365234375,
+        "B": 11444091796875,
+        "D": 897216796875,
+        "H": 922851562500,
+        "N": 10495361328125,
+        "O": 0,
+        "V": 948486328125
+      },
+      "within": 214
+    },
+    "T3e": {
+      "cross": 688,
+      "weights": {
+        "A": 343791798789505264721810817718505859375,
+        "B": 1594009899344091536477208137512207031250,
+        "D": 308810324221121845766901969909667968750,
+        "H": 317408237342024222016334533691406250000,
+        "N": 1239317665561276953667402267456054687500,
+        "O": 0,
+        "V": 335146765842073364183306694030761718750
+      },
+      "within": 213
+    },
+    "additional_pairs": [
+      "DO"
+    ],
+    "base_weights": {
+      "A": 625,
+      "B": 22500,
+      "D": 625,
+      "H": 625,
+      "N": 21875,
+      "O": 625,
+      "V": 625
+    },
+    "capacity_lower_bound": "12.344196091426841",
+    "directed_neighbors_checked": 3750000,
+    "distinct_base_vertices": 46875,
+    "power": 144,
+    "required_pairs": [
+      "BO",
+      "BH",
+      "BV",
+      "NA",
+      "ND",
+      "NO",
+      "NH",
+      "NV",
+      "AD",
+      "AH",
+      "DV"
+    ]
+  },
   "R5_C29": {
     "capacity_lower_bound": "14.319949949077991",
     "directed_neighbors_checked": 3364000,
     "gain_over_CGR_2003": 33,
+    "quotient_minimum": 4,
+    "quotient_pair_checks": 1225,
     "size": 42050
-  }
+  },
+  "controls_rejected": [
+    "cardinality",
+    "adjacent words",
+    "base internal conflict",
+    "product conflict",
+    "nonidentity line",
+    "non-real sign"
+  ]
 }

@@ -1,91 +1,91 @@
-id,title,tier
-A01,README with a one-line purpose,core
-A02,Badge ribbon,recommended
-A03,Quickstart that works from a clean clone,core
-A04,Usage examples,core
-A05,Demo media,recommended
-A06,LICENSE,core
-A07,CHANGELOG,core
-A08,"Semantic version, tags and a single version source",core
-A09,Automated tests that pass,core
-A10,Informational CI,core
-A11,Releases,recommended
-A12,.gitignore,core
-A13,.gitattributes and .editorconfig,recommended
-A14,CONTRIBUTING guide,recommended
-A15,CODE_OF_CONDUCT,recommended
-A16,SECURITY.md,core
-A17,SUPPORT.md,recommended
-A18,Issue templates,recommended
-A19,About description and topics,core
-A20,docs/ folder,recommended
-A21,Architecture Decision Records,recommended
-A22,CITATION.cff,advanced
-A23,Clean history and correct identity,core
-A24,"No secrets, build output or huge files committed",core
-A25,Cross-platform CI,recommended
-A26,Social preview image,recommended
-A27,Pages demo or docs site,advanced
-A28,Package manifest,recommended
-A29,ROADMAP.md,recommended
-A30,Labels for the finding classes,recommended
-A31,Task runner with one-word commands,core
-A32,"Agent entry points: AGENTS.md canonical, plus CLAUDE.md, GEMINI.md, Cursor rules, llms.txt",core
-A33,Environment and configuration documented,core
-A34,"Observability basics: logs, errors, health",recommended
-A35,"Data, migrations, backups and an offsite repo mirror",recommended
-A36,One-command deploy and rollback,recommended
-A37,Performance budgets,advanced
-A38,Accessibility and internationalization,core
-A39,Third-party licensing and attribution,recommended
-A40,"AI components pinned, evaluated and budgeted",core
-A41,Deprecation and upgrade path,advanced
-A42,Maintenance status,recommended
-A43,examples/ directory,recommended
-A44,FAQ and glossary,recommended
-A45,Privacy and personal-data handling,core
-B01,Reproducible build from a clean clone,core
-B02,Pinned toolchains and lockfiles,core
-B03,Determinism checks,core
-B04,CLAIMS.md ledger,core
-B05,Falsifiable tests per claim,core
-B06,Negative tests,core
-B07,Regression test per fixed bug,core
-B08,Golden and snapshot tests,recommended
-B09,Contract and API tests,recommended
-B10,Property-based tests,core
-B11,Differential testing,recommended
-B12,Reference implementation as test oracle,recommended
-B13,Mutation testing,recommended
-B14,Metamorphic testing,advanced
-B15,Fuzzing,recommended
-B16,Sanitizers and runtime checkers,core
-B17,"Static analysis and linters, report-only",recommended
-B18,Strict type checking,recommended
-B19,Concurrency and race testing,advanced
-B20,Numeric and floating-point stability,advanced
-B21,Failure injection,advanced
-B22,Formal specification and proof,advanced
-B23,Design model checking,advanced
-B24,Verified implementation language,advanced
-B25,Bounded model checking of real code,advanced
-B26,Honest benchmarks,core
-B27,"Performance tracking over time, report-only",advanced
-B28,Controls and multiple seeds,core
-B29,Significance testing,core
-B30,Effect sizes and confidence intervals,core
-B31,Multiple-comparison correction,recommended
-B32,Pre-registration of hypotheses,advanced
-B33,ML evaluation on held-out data,core
-B34,AI hallucination and regression evals,core
-B35,"Security scanning, report-only, with optional SBOM",recommended
-B36,Threat model,recommended
-B37,Release hashes and checksums,core
-B38,Build provenance and attestations,recommended
-B39,Data checksums and dataset versioning,recommended
-B40,Audit trail,recommended
-B41,Limitations and real-vs-metaphor,core
-B42,What would prove us wrong,core
-B43,Replication protocol,core
-B44,Independent replication,advanced
-B45,Peer and red-team review,recommended
+id,title,tier,applies,check
+A01,README with a one-line purpose,core,always,"README.md exists at the repo root; its first non-heading sentence states what the project does; it links to quickstart, usage, license and limitations; every command in it runs as written from a clean clone."
+A02,Badge ribbon,recommended,public repos,Every badge URL resolves (HTTP 200) and shows a true value; no badge points at a service the repo does not use.
+A03,Quickstart that works from a clean clone,core,always,Running the quickstart commands verbatim in a clean environment produces the documented expected output with zero undocumented steps.
+A04,Usage examples,core,always,Each documented example runs and its shown output matches actual output; at least one error case is documented.
+A05,Demo media,recommended,"projects with visible output (UI, CLI, visualization)",At least one image or GIF in the README is produced by a documented command from the current code and is under the size budget.
+A06,LICENSE,core,always,"LICENSE exists, contains a recognized license text with the correct holder, and the SPDX id in every manifest matches it."
+A07,CHANGELOG,core,always,CHANGELOG.md exists; its newest version heading equals the current version and the latest tag; Unreleased is present.
+A08,"Semantic version, tags and a single version source",core,always,"A test or script confirms the manifest version, VERSION file, CHANGELOG heading, CITATION version and latest git tag are identical."
+A09,Automated tests that pass,core,always,The single test command exits 0 on a clean clone; the test count is greater than zero and reported.
+A10,Informational CI,core,always,A workflow runs on push to main and is green on the latest commit; the repo has no branch protection and no required checks.
+A11,Releases,recommended,anything users download or depend on,The latest tag has a published release whose notes match its CHANGELOG section and whose attached artifacts have checksums.
+A12,.gitignore,core,always,"After a full build and test run, git status shows no untracked generated files."
+A13,.gitattributes and .editorconfig,recommended,always,Both files exist; git ls-files --eol shows no mixed line endings in text files.
+A14,CONTRIBUTING guide,recommended,public repos,"CONTRIBUTING.md exists, every command in it works, and it states the direct-to-main, no-gates workflow."
+A15,CODE_OF_CONDUCT,recommended,public repos with any outside interaction,CODE_OF_CONDUCT.md exists with a real contact method filled in.
+A16,SECURITY.md,core,public repos,SECURITY.md exists with supported versions and a working private channel.
+A17,SUPPORT.md,recommended,public repos,SUPPORT.md exists and every link in it resolves.
+A18,Issue templates,recommended,public repos,Issue forms render on the new-issue page and include the finding-class dropdown with all ten classes; no pull_request_template exists.
+A19,About description and topics,core,public repos,"gh repo view --json description,homepageUrl,repositoryTopics shows a non-empty description matching the README and at least 5 topics."
+A20,docs/ folder,recommended,anything beyond a single small script,"docs/architecture.md exists, includes a diagram, and every docs link from the README resolves."
+A21,Architecture Decision Records,recommended,projects with non-obvious design choices,docs/adr/ has an index and at least one ADR per major design choice named in the architecture doc.
+A22,CITATION.cff,advanced,"research, data, benchmarks, or anything people may cite",cffconvert --validate passes and its version equals the current version.
+A23,Clean history and correct identity,core,always,git log shows only the owner's real identity (or clearly attributed co-authors) and no placeholder emails; all work is on main.
+A24,"No secrets, build output or huge files committed",core,always,"A secret scan of full history reports zero findings, no tracked file exceeds the size budget (default 5 MB), and no generated output is tracked."
+A25,Cross-platform CI,recommended,software meant to run on more than one OS,CI shows a run per OS in the support statement; README lists which OSes are tested versus untested.
+A26,Social preview image,recommended,public repos,Sharing the repo URL shows the custom image; the source file is in the repo.
+A27,Pages demo or docs site,advanced,"projects with a browsable demo, docs, or results",The homepage URL returns 200 and shows content generated from the current main.
+A28,Package manifest,recommended,libraries or tools others install,"The package builds locally with the standard command (python -m build, npm pack, cargo package, gem build, etc.) and its metadata matches README and LICENSE."
+A29,ROADMAP.md,recommended,projects expected to keep evolving,"ROADMAP.md exists with Now, Next, Later and Not planned sections and was updated within the last release cycle."
+A30,Labels for the finding classes,recommended,repos that use an issue tracker,gh label list shows all ten finding-class labels with their definitions.
+A31,Task runner with one-word commands,core,always,"Running the runner with no arguments lists recipes; setup, test and reproduce recipes exist and succeed."
+A32,"Agent entry points: AGENTS.md canonical, plus CLAUDE.md, GEMINI.md, Cursor rules, llms.txt",core,always,"AGENTS.md exists, is under 32 KiB, has commands that run, the hard rules and the finding classes; CLAUDE.md, GEMINI.md and the .mdc rule each reference AGENTS.md and add no conflicting rules; llms.txt links resolve; llms-full.txt is regenerated from sources and matches them; no copilot-instructions.md exists."
+A33,Environment and configuration documented,core,"anything configurable by env vars, flags or files",Every variable read by the code appears in .env.example and the config doc; starting with a required variable missing exits with a clear error.
+A34,"Observability basics: logs, errors, health",recommended,"services, long-running jobs, or deployed apps",Logs are structured with levels; an induced error produces a logged stack trace; the health check returns OK on a running instance.
+A35,"Data, migrations, backups and an offsite repo mirror",recommended,always for the repo mirror; migrations and restore tests only when the project stores persistent data,"An offsite mirror or bundle of the repo exists and is no older than the last release; if the project stores data, migrations apply cleanly to an empty database and a documented backup has been restored once with the log saved."
+A36,One-command deploy and rollback,recommended,anything deployed,Deploy and rollback each run as a single command and have been exercised once with the log saved.
+A37,Performance budgets,advanced,"performance-sensitive code, UIs, or anything with speed claims",docs/ lists each budget with its current measured value and the command to measure it; CI publishes the numbers.
+A38,Accessibility and internationalization,core,accessibility: only projects with a user interface; i18n note: any project with user-facing text,"If there is a UI, an automated scan reports zero serious or critical violations and a keyboard-only pass completes the main flow; user-facing strings are not hard-coded in logic and the README states the supported locales."
+A39,Third-party licensing and attribution,recommended,"projects with dependencies, copied code, fonts, data or media","A license report exists for all shipped dependencies, bundled assets are listed with source and license, and no incompatibility is unexplained."
+A40,"AI components pinned, evaluated and budgeted",core,only projects that call or ship an AI model,"Model ids and params are pinned in config; prompts live in versioned files; an eval command writes a score file; per-call, per-run and monthly token or cost budgets are documented and enforced in code; a usage log shows tokens and cost per call."
+A41,Deprecation and upgrade path,advanced,"libraries, APIs, file formats or CLIs others depend on",Every removed or changed public API in a MAJOR release has a prior deprecation and an upgrade entry with an example.
+A42,Maintenance status,recommended,public repos,README declares one status from the fixed vocabulary and it matches recent activity.
+A43,examples/ directory,recommended,"libraries, APIs, frameworks, CLIs",Each file in examples/ runs successfully in CI with exit code 0.
+A44,FAQ and glossary,recommended,projects with users beyond the author or with domain-specific terms,"docs/faq.md exists with at least 5 real questions answered with links to evidence or docs, and every project-specific term used in the README is defined in docs/glossary.md."
+A45,Privacy and personal-data handling,core,"only projects that collect, store, process or log personal data (including analytics, telemetry and AI prompts with user content)","docs/privacy.md lists every personal-data field with purpose, storage, retention and recipients; a test shows logs redact personal data; deletion or export is documented and works."
+B01,Reproducible build from a clean clone,core,always,"In a fresh environment, the reproduce command exits 0 and regenerates the headline results with matching checksums or values."
+B02,Pinned toolchains and lockfiles,core,always,Lockfile and toolchain pin are committed; no dependency or CI image is specified as 'latest' or an unbounded range in a way that changes output.
+B03,Determinism checks,core,"anything with randomness, concurrency, or time-dependent output",A test runs the core computation twice with the same seed and asserts identical output hashes; it passes.
+B04,CLAIMS.md ledger,core,always,Every quantitative or behavioral claim in README and docs has a CLAIMS.md row with a runnable command and a test; no row is missing a status.
+B05,Falsifiable tests per claim,core,always,Each CLAIMS.md row links to a test that passes now and was shown to fail when the claim was deliberately broken.
+B06,Negative tests,core,always,Every public input boundary has at least one test asserting a specific rejection.
+B07,Regression test per fixed bug,core,always,Every entry under Fixed in the CHANGELOG maps to a named regression test that passes.
+B08,Golden and snapshot tests,recommended,"deterministic outputs: renderers, compilers, reports, CLIs, serializers",Golden tests pass; goldens are only changed in commits whose message explains the behavior change.
+B09,Contract and API tests,recommended,"anything exposing or consuming an API, file format, or protocol",Every public endpoint or format has a machine-readable contract and a test validating real output against it.
+B10,Property-based tests,core,any non-trivial logic,"At least one property test per core module runs at least 1,000 cases and passes; shrunk counterexamples found earlier are kept as fixed tests."
+B11,Differential testing,recommended,"code with a second implementation, a previous version, or an equivalent library","A differential test runs at least 1,000 random inputs through each implementation pair with zero mismatches."
+B12,Reference implementation as test oracle,recommended,"optimized, native, concurrent or complex code","A reference implementation exists, is documented as the oracle, and is exercised by at least one differential or property test."
+B13,Mutation testing,recommended,code whose tests you want to trust,"A mutation report exists for core modules, its score is recorded in docs, and every surviving mutant is either killed by a new test or explained."
+B14,Metamorphic testing,advanced,"code with no easy oracle: simulations, ML, search, numerics, compilers",At least two metamorphic relations are tested on generated inputs and pass.
+B15,Fuzzing,recommended,"parsers, decoders, native code, network or file input, anything taking untrusted input","Each input boundary has a harness; a documented run of at least 10 minutes per harness found no new crashes, or every crash found is fixed with a regression test."
+B16,Sanitizers and runtime checkers,core,"only native or unsafe code (C, C++, asm, unsafe Rust, extensions, FFI)",The full test suite passes under ASan and UBSan (and TSan if concurrent) with zero reports.
+B17,"Static analysis and linters, report-only",recommended,always,"A lint command exists in the task runner, runs in CI as information, and its finding count is reported; no hook or required check exists."
+B18,Strict type checking,recommended,typed or gradually typed languages,"The type checker in strict mode reports zero errors, or the remaining count is recorded and decreasing."
+B19,Concurrency and race testing,advanced,"only concurrent, parallel or async code",Race detector runs report zero races and stress tests pass at least 100 repeated iterations.
+B20,Numeric and floating-point stability,advanced,"only numeric, scientific, financial, ML or simulation code","Edge-value tests pass, tolerances are documented, and results agree across at least two platforms or optimization levels within tolerance."
+B21,Failure injection,advanced,"services, I/O-heavy code, or anything with external dependencies","Each external dependency has at least one test simulating its failure, and each asserts a clean, specific error and intact data."
+B22,Formal specification and proof,advanced,core logic where a bug would be catastrophic or the claim is mathematical,"The proof project builds with no unproven placeholders (no sorry, admit or oops); docs state which properties are proven and how the model is linked to the code."
+B23,Design model checking,advanced,"distributed, concurrent, protocol, or state-machine designs",The model checks with zero invariant violations at documented bounds; the model file and check command are in the repo.
+B24,Verified implementation language,advanced,small critical components where you can write the code in a verification-aware language,"The verifier reports success with no assumed or skipped obligations, and the verified component is the one shipped."
+B25,Bounded model checking of real code,advanced,"only native or systems code (Rust, C, C++)",Every harness verifies successfully at the stated bound; unwinding assertions pass so the bound is honest.
+B26,Honest benchmarks,core,"only when making any speed, memory or efficiency claim","The benchmark doc shows median and spread over at least 5 runs, hardware and toolchain, a correctness check per run, the exact command, and raw data files."
+B27,"Performance tracking over time, report-only",advanced,performance-sensitive projects,"A history file or dashboard shows benchmark results for at least the last several commits or releases, keyed by commit hash."
+B28,Controls and multiple seeds,core,"only experimental, stochastic, simulation, ML or A/B claims","Results include a control arm and at least 5 seeds per arm, with per-seed raw data committed."
+B29,Significance testing,core,only experimental or comparative claims,"Each comparative claim states the test used, the sample sizes and the p-value, and the analysis script reproduces them."
+B30,Effect sizes and confidence intervals,core,only experimental or comparative claims,"Every comparative claim reports an effect size with a 95% CI, and the CI computation is in the analysis script with a fixed seed."
+B31,Multiple-comparison correction,recommended,"only when testing more than one metric, arm or hypothesis","When more than one test is reported, adjusted p-values and the correction method are shown."
+B32,Pre-registration of hypotheses,advanced,only experimental claims,"A preregistration file exists with a commit earlier than the results commit, and results list any deviations from it."
+B33,ML evaluation on held-out data,core,"only projects that train, fine-tune or select ML models","Test-set hash is recorded, a leakage check script passes, and reported metrics include a baseline and confidence intervals."
+B34,AI hallucination and regression evals,core,only projects that call or ship generative AI,An eval command produces a score file; scores for the current model and prompt version are recorded and compared to the previous version; every past AI failure is an eval case.
+B35,"Security scanning, report-only, with optional SBOM",recommended,always; SBOM only for distributed binaries or when a downstream user asks,"A scan report exists for the latest release with each finding triaged as fixed, accepted with reason, or not applicable; if an SBOM is produced it is attached to the release and validates against its schema."
+B36,Threat model,recommended,"anything that handles untrusted input, secrets, money, personal data, network traffic or AI tool use","docs/threat-model.md lists assets, entry points and threats with a mitigation and a linked test or check for each, and is dated within the last major release."
+B37,Release hashes and checksums,core,anything released or downloaded,"Every release artifact has a SHA-256 entry, and the documented verify command succeeds on downloaded artifacts."
+B38,Build provenance and attestations,recommended,released artifacts and published results,gh attestation verify (or equivalent) succeeds for the latest release artifact against the repo.
+B39,Data checksums and dataset versioning,recommended,"projects that use or publish datasets, benchmark data or experiment results","A data manifest lists every input and result file with its hash, and the verify command passes."
+B40,Audit trail,recommended,always,"Every published result maps to a run-log entry with commit hash, command and environment."
+B41,Limitations and real-vs-metaphor,core,always,"README has a Limitations section listing at least the untested platforms, sample-size caveats and any metaphorical language; past corrections are recorded in the CHANGELOG."
+B42,What would prove us wrong,core,always,Every headline claim has a written refutation condition and a way for a third party to test it.
+B43,Replication protocol,core,always,Following REPLICATION.md on a second machine reproduces the headline results within the stated tolerances.
+B44,Independent replication,advanced,"projects making public performance, scientific or AI claims",At least one replication report from a different machine and operator is linked from the README with its outcome.
+B45,Peer and red-team review,recommended,"always; deeper for security, AI and public claims","At least one review record exists for the latest major release, every finding is classified with exactly one finding class, and each has a resolution."

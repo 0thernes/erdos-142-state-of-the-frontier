@@ -1,0 +1,13 @@
+# Erdős 142 · State of the frontier
+
+> Dated, unrefereed comparison of progression-free sets, finite computations and related mathematics. Erdős #142 remains open.
+
+## Reading routes
+
+- [Overview](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/main/README.md)
+- [Claim tests](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/main/CLAIMS.md)
+- [Dossier](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/main/Dossier.md)
+- [Limitations](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/main/LIMITATIONS.md)
+- [Replication](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/main/REPLICATION.md)
+- [Contributing to the edition](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/main/AGENTS.md)
+- [Consolidated text](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/main/llms-full.txt)

@@ -2,15 +2,23 @@
 
 The edition has three levels of verification. Each answers a different question. Use Python 3.12 with UTF-8 enabled and run the commands from the package root. On Windows, `py -3.12` can replace `python`. Leave optimization disabled. The source collection tools use assertions.
 
+## What changed for 1.1.0
+
+The [seven-page paper](WhitePaper.pdf) has an [editable TeX project](paper/README.md). The [lab](Lab.html) adds six interactive investigations and 12 questions. For desktop and mobile browser tests including the period-27 regression, the D = 12 boundary, answer key and both export buttons use `python -B tests/browser.py`. Use [the dossier](Dossier.md) for hypotheses and [corrections](Corrections.md) for the historical record.
+
+The new upper-bound supplement verifies 46 cells against checkpoints and one by a separate state search. See [the exact commands and resource requirements](finite-check/README.md) before starting the long native run. Use [the portfolio instructions](portfolio-check/README.md) to reconstruct 202 pinned inputs. To repeat the three formal checks, run `python -B formal/replay.py` with Lean 4.35.0. These checks are separate from the 21 earlier transcripts.
+
+After installing the renderer dependencies, use `python -B tasks.py build` in a disposable copy with the original manifest set aside. This includes a Tectonic build of the short paper. For a cached TeX bundle use `python -B paper/build.py --cached`. For a publication update, build documents first, then run `python -B citations.py --all --write` on a trusted network to refresh the HTTP observations, inspect exceptions and rebuild the workbook. Historical snapshots should keep their original observations.
+
 ## 1 · Check the distributed edition
 
-Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.0.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-2026-12-12.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-2026-12-12.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
+Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.1.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-v1.1.0.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-v1.1.0.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
 
 ```sh
 python -B verify.py
 ```
 
-This uses only the standard library. It checks all entries in SHA256SUMS when present, the two registers against original bytes, the ID and decision counts, all 226 periodic witnesses, 21 receipt hashes and exit codes, the finite evidence kit, the 29-cycle code and other portfolio examples. It checks stored proof references and catalogue relationships. The reference links in the report are compared with [the frozen citation inventory](data/citations.json). Of 296 distinct destinations, 117 paths were checked against the three public revisions, 177 returned HTTP 200, and two intentionally point to the withdrawn record and its API response (HTTP 410). These are observations, with no assurance about future availability, peer review or the correctness of a source.
+This uses only the standard library. It checks all entries in SHA256SUMS when present, the two registers against original bytes, the ID and decision counts, all 226 periodic witnesses, 21 receipt hashes and exit codes, the finite evidence kit, the 25- and 29-cycle constructions and other portfolio examples. It checks stored proof references and catalogue relationships. The reference links in the report are compared with [the frozen citation inventory](data/citations.json). Of 329 distinct destinations, 154 paths were checked against the three public revisions, 173 returned HTTP 200, and two intentionally point to the withdrawn record and its API response (HTTP 410). These are observations, with no assurance about future availability, peer review or the correctness of a source.
 
 In a Git checkout, run `python -B release.py --check` too. This verifies that the manifest covers exactly the tracked files except itself and checks for unstaged changes. A fresh ZIP has no Git metadata, so the default verifier is the portable option. GitHub Actions runs both tests on Linux and Windows. A green check covers this level only.
 
@@ -24,7 +32,7 @@ python -m playwright install chromium
 python -B verify.py --full
 ```
 
-Skip the browser download when setting the environment variable `CHROME` to an existing compatible executable. The builder also looks for standard Windows installations of Chrome and Edge. The full test compares the embedded atlas payload to the underlying data, exercises filtering, paging, expansion, comparison, geometry, each cutoff length, the 58/89 example and the no-results path. At widths 1440 and 390 it checks overflow and records page errors and remote requests. It extracts both PDF texts, checks all 28 decision headings and external link coverage, then compares workbook records cell by cell, including data types and the no-formula condition on record sheets. It checks the checklist row count. Manual review is still needed for typography, mathematical meaning and assistive technology.
+Skip the browser download when setting the environment variable `CHROME` to an existing compatible executable. The builder also looks for standard Windows installations of Chrome and Edge. The full test compares the embedded atlas payload to the underlying data, exercises filtering, paging, expansion, comparison, geometry, each cutoff length, the 58/89 example and the no-results path. At widths 1440 and 390 it checks overflow and records page errors and remote requests. It extracts both PDF texts, checks all 28 decision headings and external link coverage, then compares workbook records cell by cell, including data types and the no-formula condition on record sheets. It compares the 90 controls, the 43 publication checks and the URL observations, then tests the short PDF and lab. Manual review is still needed for typography, mathematical meaning and assistive technology.
 
 To regenerate the outputs, **work in a disposable copy**. Keep the original release intact. Rename SHA256SUMS in the copy to SHA256SUMS.original so the verifier will test regenerated content independently of the release hashes. Rebuild with the same dependencies and browser.
 
@@ -34,7 +42,7 @@ python -B build.py
 python -B verify.py --full
 ```
 
-The inputs are the six review chapters, [roadmap.txt](roadmap.txt), [atlas template](atlas-template.html), CSS, source and catalogue extracts, finite kit and saved receipts. The preparation step derives the dossier, replay index and expanded cutoffs. The builder emits the combined report and renders the atlas, preview, PDFs, HTML and workbook. Font availability, PDF metadata, ZIP metadata, line endings and browser versions can alter bytes or pagination. For verification of the distributed bytes, use the original package. Never regenerate a manifest to make an unexpected mismatch disappear.
+The inputs are the seven review chapters, [roadmap.txt](roadmap.txt), [atlas template](atlas-template.html), CSS, source and catalogue extracts, finite kit and saved receipts. The preparation step derives the dossier, replay index and expanded cutoffs. The builder emits the combined report and renders the atlas, preview, PDFs, HTML and workbook. Font availability, PDF metadata, ZIP metadata, line endings and browser versions can alter bytes or pagination. For verification of the distributed bytes, use the original package. Never regenerate a manifest to make an unexpected mismatch disappear.
 
 ## 3 · Recompute from the research sources
 
@@ -92,4 +100,4 @@ Only the last command fetches public sources. It compares the selected ledger fi
 
 ## Preparing a new distribution
 
-In a dedicated Git repository, review the files to include, update the edition text, dates, version and archive name for a new edition, then stage the intended files. Run `python -B release.py --manifest`, stage SHA256SUMS, run `python -B release.py --check` and the full verifier, then commit. On a clean commit, `python -B release.py --zip` writes a ZIP and sidecar in the parent directory and compares every archived file with its original. It refuses to overwrite an existing ZIP. Never include temporary source checkouts, local working notes, browser profiles, credentials or privately shared materials.
+In a dedicated Git repository, review the files to include, update the edition text, dates, version for a new edition, then stage the intended files. Fetch the baseline tag v1.0.0 if needed. Run `python -B edition.py --write` and stage llms-full.txt and data/edition-audit.csv as [described here](data/README.md). Run `python -B release.py --manifest`, stage SHA256SUMS, run `python -B release.py --check` and the full verifier, then commit. On a clean commit, `python -B release.py --zip` writes a ZIP and sidecar in the parent directory and compares every archived file with its original. It refuses to overwrite an existing ZIP. Never include temporary source checkouts, local working notes, browser profiles, credentials or privately shared materials.

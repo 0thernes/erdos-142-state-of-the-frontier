@@ -1,23 +1,27 @@
 # Erdős 142 · State of the frontier
 
 [![Offline checks](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml/badge.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml)
-[![Edition 1.0.0](https://img.shields.io/badge/edition-1.0.0-146358)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.0.0)
+[![Edition 1.1.0](https://img.shields.io/badge/edition-1.1.0-146358)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.1.0)
+[![Apache 2.0](https://img.shields.io/badge/original_material-Apache_2.0-244268)](LICENSE)
 
-**12 December 2026** · A comparison of the 0thernes research program with the literature on progression-free sets, including a new 28-part assessment, numerical rechecks and a searchable offline atlas.
+This atlas compares the 0thernes collaboration’s work on arithmetic progressions with the closest bounds we could document, and gives readers the examples, tests and sources needed to challenge the comparison.
 
-**Erdős #142 remains open.** The clearest candidate for an advance is an exact maximum of 70 in a finite space. For the actual interval problem, the project proves uniform gains when an interval doubles. The powers in the upper and lower estimates for three terms are still far apart.
+**Active** · Research edition **1.1.0** · 12 December 2026 · Unrefereed
 
-[**Download the complete offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.0.0/Erdos142-Frontier-2026-12-12.zip) · [**Read the report**](Report.md) · [**Read the dossier**](Dossier.md) · [**Check the evidence**](REPLICATION.md)
+**Erdős #142 remains open.** The clearest candidate for a strict advance is a maximum of 70 in a finite space of 125 points. In intervals, the project proves that doubling the available length increases the maximum size by a definite factor. A formula asymptotic to that size still eludes us.
 
-| Start here | Contents |
+[**Explore the atlas**](https://0thernes.github.io/erdos-142-state-of-the-frontier/) · [**Try the lab**](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) · [**Download the offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.1.0/Erdos142-Frontier-v1.1.0.zip) · [**Quickstart**](#quickstart) · [**Limitations**](#limitations)
+
+| Start with a question | Read or use |
 |---|---|
-| [Report PDF](Report.pdf) · [Markdown](Report.md) | 46 pages, including the dossier, with comparisons, counterexamples, methods and limitations. |
-| [Dossier PDF](Dossier.pdf) · [Markdown](Dossier.md) | 14 pages for reviewers. Seven questions about verification and dissemination, then all 21 research targets. |
-| [Interactive atlas](Atlas.html) | 19 collections, eight comparisons, a line inspector for two finite witnesses, and every periodic word in the 226-cell study. Open the extracted file locally. |
-| [Evidence workbook](Evidence.xlsx) | 21 sheets with filters, source links, registers, research and catalogue records, and a 90-item review checklist. |
-| [Replication guide](REPLICATION.md) | Manifest, recorded replays, independent checks and optional upstream recomputations. |
+| Can a 71st point be excluded? | [Seven-page white paper](WhitePaper.pdf) · [TeX source](paper) · [proofs](formal) · [finite audit](Finite.md) |
+| Where are we ahead, level or behind? | [58-page comparative report](Report.pdf) · [Markdown](Report.md) · [literature](Literature.md) · [portfolio](Portfolio.md) |
+| Which goals changed? | [14-page dossier](Dossier.pdf) · [Markdown](Dossier.md). Seven review questions and 21 research targets, also included in the report. |
+| Can I inspect a specific claim? | [Atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) with 22 collections, eight comparisons, two finite witnesses and all 226 periodic words. [Lab](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) with six investigations and 12 questions. |
+| Can I work with the data? | [26-sheet workbook](Evidence.xlsx) · [registers](data) · [42 exact ratios](data/ratios.csv) · [file-by-file comparison](data/edition-audit.csv) |
+| What could overturn the conclusions? | [Claims and tests](CLAIMS.md) · [prior corrections](Corrections.md) · [review record](docs/PAPER_REVIEW.md) · [replication](REPLICATION.md) |
 
-## What changed
+## The closest comparisons
 
 | Question | Closest comparison used here | Result and evidence boundary |
 |---|---|---|
@@ -29,15 +33,31 @@
 
 The [21 research decisions](Dossier.md) include three met milestones, one refuted proposal, nine partial results, two conditional comparisons, two draft arguments and four open targets. A refuted guess can be valuable. For example, the new interval lower bound 952/2475 exceeds 8/21.
 
-## Explore the evidence
 
-Extract the complete ZIP and open **Atlas.html** in a current browser with JavaScript enabled. GitHub’s file view shows the HTML source. No server or account is needed. The reports and charts work offline. Links to the original research need an internet connection.
+For bounded steps, the 226 cells cover about 4.35 times the 52 entries in the matched printed table. Edition 1.0 checked 179 upper bounds. The [additional computations](finite-check/README.md) cover all 47 missing cases, with a periodic lower example for every cell. The coverage ratio counts table entries. It says nothing about priority or the size of an asymptotic gain.
 
-![The atlas with the 70-point witness, line inspector, benchmark comparison and step cutoff explorer](Preview.png)
+## Quickstart
 
-- Select **28 decisions** and enter `=21` to inspect the finite result. Switch witnesses and highlight a line through the grid.
-- In **Restricted differences**, choose length 6 and cutoff 11 to inspect the density 58/89 and its period-89 witness. The colors distinguish 179 cells checked on both sides from 47 with a newly checked lower witness only.
-- Use **Clear**, select **Research ledger**, and enter `=R5` for the 29-cycle evidence. The **Bound register** filter for retracted entries explains why B002 stays out of the active comparison.
+Open the [hosted atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) or extract the [complete ZIP](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.1.0/Erdos142-Frontier-v1.1.0.zip) and open **Atlas.html** in a browser with JavaScript enabled. Both the atlas and **Lab.html** run locally without a server or account. External references require an internet connection. GitHub’s file view displays source code.
+
+![Interactive finite witness, line inspector, benchmark and step cutoff explorer](Preview.png)
+
+### Usage
+
+1. Select **28 decisions**, search for `=21` and inspect the five planes. Switch witnesses and follow a line through the grid.
+2. In **Restricted differences**, choose length 6 and cutoff 11 to see the density 58/89 and a period-89 example. Filter the register and export the selected rows.
+3. In the [lab](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html), start with the period-27 word of density 8/27. Try the deliberately damaged example and look for the failure at step 1. Restore the word. Borrow the D = 12 triple witness, increase the cutoff to 13 and check why it fails.
+4. Use **Clear**, select **Research ledger**, and enter `=R5` for the 29-cycle evidence. The retracted row B002 in the bound register records a change of evidence.
+
+### Verify a download
+
+From the extracted folder with Python 3.12, run the following offline check. It needs only the standard library.
+
+~~~sh
+python -B verify.py
+~~~
+
+Expect exit status zero and PASS messages for the registers, witnesses, recorded dependencies, finite calculations and portfolio checks. A changed byte should fail the manifest check. Preserve a failed download for comparison. [Replication](REPLICATION.md) describes optional browser, workbook, proof and search runs. [Architecture](docs/ARCHITECTURE.md) shows which inputs produce each artifact. [Examples](examples) include exact rational calculations.
 
 ### What do the counts mean?
 
@@ -47,12 +67,32 @@ The [three public source snapshots](data/corpus.json) contain 6,499 paths repres
 
 Here rₖ(N) means the largest subset of N consecutive integers containing no arithmetic progression of length k with positive step. The [interval question](Literature.md) asks for an explicit function asymptotic to that maximum as N grows. A line problem in a finite field, a cutoff on allowed steps and a single exact interval value each have different quantifiers. The [case studies](Case-studies.md) explain the available implications.
 
-### What was verified?
 
-Run `python -B verify.py` with Python 3.12 from the extracted directory. It checks the release files and performs offline mathematical tests. [Replication](REPLICATION.md) explains the separate full browser and workbook tests, the 21 recorded source commands and the much larger searches. The [forensic record](Audit.md) identifies four unresolved DOI records, source version differences, withdrawn material and specific ways to challenge the conclusions.
+## Scope of the formal result
+
+The following six lines are the complete saved axiom reports for the three [included Lean files](formal/README.md), in the order Witness70, Chart5 and Pencil54. The files cover the example, coordinate change and specified implications about plane counts. The reduction and final exhaustive exclusion still require human and computational review.
+
+~~~text
+'FivePointWitness.lower_bound' depends on axioms: [propext, Quot.sound]
+'FivePointChart.right_iff_line' depends on axioms: [propext, Quot.sound]
+'Pencil54.excludeEight' depends on axioms: [propext, Quot.sound]
+'Pencil54.largePlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil54.fromFlags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil54.fourCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+~~~
+
+## Limitations
+
+This is a dated sample of public research. It does not measure a world ranking, a percentage solved or a time lead. The 21 selected replays do not verify every theorem in the archive. Both upper searches share a geometric reduction. The browser checks use Chromium at two widths. Native mobile browsers, Safari, Firefox and a full macOS build remain untested in this edition. [Limitations](LIMITATIONS.md), [errata](ERRATA.md) and the [scholarly review](docs/SCHOLARLY_REVIEW.md) describe the evidence still needed.
+
+## Working with the project
+
+[Changes](CHANGELOG.md) · [Versions](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases) · [Activity](https://github.com/0thernes/erdos-142-state-of-the-frontier/activity) · [Review issues](https://github.com/0thernes/erdos-142-state-of-the-frontier/milestone/2) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Privacy](docs/privacy.md)
+
+The [14 supplemental inputs](data/inputs.json) informed the lab, historical corrections and review process. The [90 repository checks](data/checklist.csv) and [43 research questions](data/release-review.json) record what was demonstrated and what remains pending. A check on a file is distinct from an expert endorsement.
 
 ## Credit, corrections and preservation
 
 Research program directed by [Alexander Stephen Donahue](https://orcid.org/0009-0006-8168-9648) with the 0thernes collaboration. OpenAI Codex assisted the comparison, writing, programming and verification. This is an **unrefereed, dated research review**. The individual papers and [attribution notes](THIRD_PARTY_NOTICES.md) identify the prior authors and contributors. No claim of worldwide priority is made.
 
-Use [CITATION.cff](CITATION.cff) for the edition and cite the original work for mathematical results. To suggest a correction, [open an issue](https://github.com/0thernes/erdos-142-state-of-the-frontier/issues) with the edition, item ID, exact claim, counterexample or earlier source and the effect on the conclusion. Keep private material out of public issues. The tagged edition is a frozen observation. Corrections should have a new version and [change record](CHANGELOG.md). See [terms](LICENSE.md) and [reporting guidance](SECURITY.md).
+Use [CITATION.cff](CITATION.cff) for the edition and cite the original work for mathematical results. To suggest a correction, [open an issue](https://github.com/0thernes/erdos-142-state-of-the-frontier/issues) with the edition, item ID, exact claim, counterexample or earlier source and the effect on the conclusion. Keep private material out of public issues. The tagged edition is a frozen observation. Corrections should have a new version and [change record](CHANGELOG.md). Original work is licensed under [Apache-2.0](LICENSE). See [NOTICE](NOTICE), [third-party terms](THIRD_PARTY_NOTICES.md) and [reporting guidance](SECURITY.md).

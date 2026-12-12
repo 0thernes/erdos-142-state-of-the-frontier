@@ -1,0 +1,810 @@
+{
+  "https://github.com/0thernes/0thernes-research-archive/blob/9e5f9c3f462814bde6e85daf834aeb9eb44a2563/registry/RESULTS_LEDGER.json": [
+    356006,
+    "0fcba138938fd6dee63cd2e2cf4a8ce8f523751095292c42a981d141b8c83dc2"
+  ],
+  "https://github.com/0thernes/0thernes-research-archive/blob/9e5f9c3f462814bde6e85daf834aeb9eb44a2563/registry/SOLVED_AND_ATLAS_BRIDGE.json": [
+    64283,
+    "352bdf415383c38cc426be27cd9db6fad3f371cce5b8d94e45fd52a0bf932a0b"
+  ],
+  "https://github.com/0thernes/0thernes-research-archive/blob/9e5f9c3f462814bde6e85daf834aeb9eb44a2563/registry/LIVE_ECOSYSTEM_MIRROR.json": [
+    63598,
+    "544d5cb234284b8fd56a5d299a7d33105229b9d343a3c8409557cad1e5b56582"
+  ],
+  "https://github.com/0thernes/0thernes-research-archive/blob/9e5f9c3f462814bde6e85daf834aeb9eb44a2563/THEORY.md": [
+    11155,
+    "edecf64520ce8f49bd3bda49019b95b0abff5fa2d7f38b25094e639943a7528d"
+  ],
+  "https://github.com/0thernes/unsolved-mathematics/blob/1f3669f35e1a3f1a99afff784d5196c59b3c6519/data/problems.json": [
+    97096,
+    "4674fa160ea8b7ba16abf43182c9864d7cf9381901a89f646efeda7f67a40588"
+  ],
+  "https://github.com/0thernes/unsolved-mathematics/blob/1f3669f35e1a3f1a99afff784d5196c59b3c6519/data/dossier-status.json": [
+    44746,
+    "7bc2054e156a72844f2baacda2ddb64d24bd2e1592fd6cef4a3a787f10fab005"
+  ],
+  "https://github.com/0thernes/unsolved-mathematics/blob/1f3669f35e1a3f1a99afff784d5196c59b3c6519/data/external/lefttosolve/crosswalk.json": [
+    90530,
+    "0cb470a57023b8444baede353a338f6aba1663509f58fe8a63e0e7ad8be84190"
+  ],
+  "https://github.com/0thernes/unsolved-mathematics/blob/1f3669f35e1a3f1a99afff784d5196c59b3c6519/data/citation-verification-log.json": [
+    460532,
+    "2d645dd6460a28e7ea955de82f842c539f49af5b54e12f159474ffacc0792886"
+  ],
+  "https://github.com/0thernes/unsolved-mathematics/blob/1f3669f35e1a3f1a99afff784d5196c59b3c6519/data/external/lefttosolve/snapshot.json": [
+    5101076,
+    "f9025677dc6fe83ccef18374830ee49d89f870baa4278cf73e816d8661e06369"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/cea169cd7018c753dbc31280a23c4531c3bc7786/outputs/MegaAtlas_Unsolved_Problems_V2.csv": [
+    3928143,
+    "08e6a2a39061a6b30b55394dd0f3a9e555cc4cf1c356e1b754393815808de542"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/cea169cd7018c753dbc31280a23c4531c3bc7786/outputs/MegaAtlas_Unsolved_Problems_V2.md": [
+    3761406,
+    "95b73c96d17fd646ff96a8f3c75310e26a57f8e84068121c8c286c07c7130f62"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/cea169cd7018c753dbc31280a23c4531c3bc7786/data/external/lefttosolve/atlas_crosswalk.json": [
+    229433,
+    "455c7aceecc6e8e9f4a729b2489a74ec75fea132eff92859307609f58c22703b"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/cea169cd7018c753dbc31280a23c4531c3bc7786/data/external/lefttosolve/snapshot.json": [
+    26450,
+    "6c29197a945b23786dd2b0eb19ff6a42b82cb904d48567ae2bb724fd7ae65bf4"
+  ],
+  "https://github.com/0thernes/multinomial-tv-conjecture/blob/e5c248d038e58f49859d27f7ae01bd05d65c4070/lean/Solution.lean": [
+    9586,
+    "99dd855384b32c3ef7aa86c63f0bbac0f6f5f5bc5a2e93c64128af2f45c478b3"
+  ],
+  "https://github.com/0thernes/multinomial-tv-conjecture/blob/e5c248d038e58f49859d27f7ae01bd05d65c4070/lean/MultinomialTVConjecture/Main.lean": [
+    45548,
+    "f0be86cee9f84a68fa665894c1d811715c1845cede2350d6e893b5a8f74967d3"
+  ],
+  "https://github.com/0thernes/multinomial-tv-conjecture/blob/e5c248d038e58f49859d27f7ae01bd05d65c4070/lean/MultinomialTVConjecture/LTSArxiv261017046Bridge.lean": [
+    6472,
+    "f268ac235f78e3c80145c3f2ed702faecad9e294a0f4edc25e50175c55d560e6"
+  ],
+  "https://github.com/0thernes/catalytic-register-frontiers/blob/4bfeabb05a960450114f975f477259ccf189cdf1/lean/Solution.lean": [
+    5504,
+    "22dbb5d3105d3b3b96da04d094bf11a7b0e2a4f490b4cfda6ea57a2ce24a8974"
+  ],
+  "https://github.com/0thernes/catalytic-register-frontiers/blob/4bfeabb05a960450114f975f477259ccf189cdf1/lean/Challenge.lean": [
+    13621,
+    "1c9b44c8f2b591ba6403406fd5e536010645335c0c2ed3fa92ec194e0a3c7015"
+  ],
+  "https://github.com/0thernes/catalytic-register-frontiers/blob/4bfeabb05a960450114f975f477259ccf189cdf1/lean/Catalytic/DigitSumDichotomy.lean": [
+    48099,
+    "b0394643a2911f65d7949eefd58dd856113bdcbecd3c424930ce1941278347d4"
+  ],
+  "https://github.com/0thernes/catalytic-register-frontiers/blob/4bfeabb05a960450114f975f477259ccf189cdf1/lean/Catalytic/BilinearFrobenius.lean": [
+    34095,
+    "5a326de1185d78c20514e5a1d56498840cbcde87c04105558fda638eb774d8a6"
+  ],
+  "https://github.com/0thernes/catalytic-register-frontiers/blob/4bfeabb05a960450114f975f477259ccf189cdf1/lean/Catalytic/FourRegisterPowering.lean": [
+    66650,
+    "6e233357e8b286dee8c5a04660f1ef8856d0f3b60a40bba10ff3077384f70ac8"
+  ],
+  "https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/WorldRecords.lean": [
+    115818,
+    "be058a7eae5e9fe64048398e7d4081ece2a6996481a484b966832d7ec90003f6"
+  ],
+  "https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/CosetQuotient.lean": [
+    122723,
+    "2927c53c0304a00fd1bc2222da7fecb029310bae4fddbfa419e2d54a8467e94b"
+  ],
+  "https://github.com/0thernes/kochen-specker-extremal-lab/blob/d2ebab5ec0161504eccac1fbacca9e561ae0bc66/lean/KS/Box3H2.lean": [
+    16321,
+    "de550e1e955fdf2b5a94d7f232dd95b902ef1812843eddc892b943615b861216"
+  ],
+  "https://github.com/0thernes/kochen-specker-extremal-lab/blob/d2ebab5ec0161504eccac1fbacca9e561ae0bc66/lean/Solution.lean": [
+    4321,
+    "4e589b722301b260fbedd130b3f6c5e40b9c61868cf5ce75bca8da30cdd119dc"
+  ],
+  "https://github.com/0thernes/catalytic-register-frontiers/blob/4bfeabb05a960450114f975f477259ccf189cdf1/lean/Catalytic/ExtensionFieldSeparation.lean": [
+    33768,
+    "66ab6c8b8c818cd16a8c41df6ff84cc78992be161f021a94c3cd604666b2a932"
+  ],
+  "https://github.com/0thernes/catalytic-register-frontiers/blob/4bfeabb05a960450114f975f477259ccf189cdf1/lean/Catalytic/ThreeRegisterBreakthrough.lean": [
+    34694,
+    "19d98c929a9266c822c544a67a317fde2e6c0b908f8b8ece61f800801e3f373b"
+  ],
+  "https://github.com/0thernes/monodromia/blob/153792bdaee2b01f9a56afbcb60af7d2957d5669/lean/PalomarSolution.lean": [
+    1749,
+    "a3a3c0ba4588c9782a6c7f29e89bad92c7739ceef33f5ba5dc7e1ea8d9557e3a"
+  ],
+  "https://github.com/0thernes/monodromia/blob/153792bdaee2b01f9a56afbcb60af7d2957d5669/lean/MonodromiaProofs/DipoleScars.lean": [
+    7880,
+    "b9f03a88de85269060b940b88d72108e60ce91ef179b0e47605395b5f3ec0856"
+  ],
+  "https://github.com/0thernes/kochen-specker-extremal-lab/blob/d2ebab5ec0161504eccac1fbacca9e561ae0bc66/lean/KS/Box4H1.lean": [
+    23944,
+    "f643825e89bbd1ab018f8ec7fb32a8a8691b3d8a5b1bddb59952ca8c47a3fcd3"
+  ],
+  "https://github.com/0thernes/human-synapse-bouton-lab/blob/06e0dcdd5fc4cb406e9fe21d260ff94b68a414d4/lean/Solution.lean": [
+    21260,
+    "27978d252de01d80f7da4d300e367546436e4a0368a8fcb31eb485dfdd9c3097"
+  ],
+  "https://github.com/0thernes/catalytic-register-frontiers/blob/4bfeabb05a960450114f975f477259ccf189cdf1/lean/Catalytic/BalancedProduct.lean": [
+    15881,
+    "4638cf4891ddeca4a2dc08fa2ccda7054d30df968eaa2662ac740a3add0814cb"
+  ],
+  "https://github.com/0thernes/secmesh-pqsi/blob/6c7f6421465c0018f2cfa385ede6f1041a62e543/lean/Solution.lean": [
+    6139,
+    "6a8f66cad1790f19370ba348963beb2d23a177356dcd422868face5dac596d60"
+  ],
+  "https://github.com/0thernes/coded-pir-mlwe-complexity-lab/blob/84d2f721653d201a2573d4d0c43324f23c0d42da/lean/TriadFrontier/PIRKoszul.lean": [
+    61415,
+    "3871658baf4e583a245f453a399fb7e4f74835137da8d94643355fdc9532b02a"
+  ],
+  "https://github.com/0thernes/coded-pir-mlwe-complexity-lab/blob/84d2f721653d201a2573d4d0c43324f23c0d42da/lean/Solution.lean": [
+    8368,
+    "9fa0b83c26f667222597da196836dff3ec2277832deb0fdd15f5888a98e0aa12"
+  ],
+  "https://github.com/0thernes/coded-pir-mlwe-complexity-lab/blob/84d2f721653d201a2573d4d0c43324f23c0d42da/lean/TriadFrontier/MLWETightness.lean": [
+    83674,
+    "fcb1813b93569a5e4692057bddbf779fe428d9c7d53895b8873d82245bd55610"
+  ],
+  "https://github.com/0thernes/coded-pir-mlwe-complexity-lab/blob/84d2f721653d201a2573d4d0c43324f23c0d42da/lean/TriadFrontier/StrassenWinograd.lean": [
+    90275,
+    "d88292b79e36c7ccb8d02ba827eb9ed7e5bf59921d45fa98d03793abc4996542"
+  ],
+  "https://github.com/0thernes/coded-pir-mlwe-complexity-lab/blob/84d2f721653d201a2573d4d0c43324f23c0d42da/lean/TriadFrontier/BrockettDobkin.lean": [
+    42722,
+    "8260f2b00ed73529e370183814ff6d332276539f757ca0e786947256a6c6397a"
+  ],
+  "https://github.com/0thernes/coded-pir-mlwe-complexity-lab/blob/84d2f721653d201a2573d4d0c43324f23c0d42da/lean/TriadFrontier/ShannonCapacity.lean": [
+    95629,
+    "a98f3a78177653c35c075db7ea55347711aacb8491c4bd3da63ba3d2bdd31c4e"
+  ],
+  "https://github.com/0thernes/coded-pir-mlwe-complexity-lab/blob/84d2f721653d201a2573d4d0c43324f23c0d42da/lean/TriadFrontier/AlgebraicComplexity.lean": [
+    49253,
+    "500584f95851fdc6376aeeb47dfd4a2277dc50b827a8f2eed7bc1e78e6aefa0a"
+  ],
+  "https://github.com/0thernes/coded-pir-mlwe-complexity-lab/blob/84d2f721653d201a2573d4d0c43324f23c0d42da/lean/TriadFrontier/PaleyCapacity.lean": [
+    107447,
+    "dec63a130f9a8cea957a249976acbd34d596c5acae149064ac7837e3b6a3217f"
+  ],
+  "https://github.com/0thernes/coded-pir-mlwe-complexity-lab/blob/84d2f721653d201a2573d4d0c43324f23c0d42da/lean/TriadFrontier/BlaserLowerBound.lean": [
+    226215,
+    "290e1813f213a496c199ca120ae22c9ac6401db176901bc4eec19c42dcb65eeb"
+  ],
+  "https://github.com/0thernes/p-vs-np-frontier-lab/blob/a70733fc388c24e3789eef9fb7afc8464f1669fe/lean/Solution.lean": [
+    2624,
+    "4bfe2de86dca49456e1c9fd142f5ce048f9e9586776fe104fb6d48cca3fe377e"
+  ],
+  "https://github.com/0thernes/p-vs-np-frontier-lab/blob/a70733fc388c24e3789eef9fb7afc8464f1669fe/lean/PVsNP/OTM.lean": [
+    45934,
+    "65ab0ab8879d3a2f3705339be447bfcf4d382bdfc1fb3b57068900e813572872"
+  ],
+  "https://github.com/0thernes/p-vs-np-frontier-lab/blob/a70733fc388c24e3789eef9fb7afc8464f1669fe/lean/PVsNP/Relativization.lean": [
+    811,
+    "13ab91152e1e2b732378b9134b13b6d3664f9fe3f5da06a6b0ad6dcdadea0b55"
+  ],
+  "https://github.com/0thernes/p-vs-np-frontier-lab/blob/a70733fc388c24e3789eef9fb7afc8464f1669fe/lean/PVsNP/RelativizationCol.lean": [
+    90514,
+    "feffdd86676d73205b2b46432926faf10a595dae4aa09699dc7221c0018f2a78"
+  ],
+  "https://github.com/0thernes/p-vs-np-frontier-lab/blob/a70733fc388c24e3789eef9fb7afc8464f1669fe/lean/PVsNP/RelativizationSep.lean": [
+    31309,
+    "1eb8eab0a066516cc70fdfdfd7ff51dc4733f380323c8cd53f030069b07b8138"
+  ],
+  "https://github.com/0thernes/p-vs-np-frontier-lab/blob/a70733fc388c24e3789eef9fb7afc8464f1669fe/lean/PVsNP/NaturalProofs.lean": [
+    14653,
+    "e001fc0e7dff92e88c3c9c0915678ec3372c894061d19e4f6be95ca2dabdb7ee"
+  ],
+  "https://github.com/0thernes/p-vs-np-frontier-lab/blob/a70733fc388c24e3789eef9fb7afc8464f1669fe/lean/PVsNP/SheafPolymorphism.lean": [
+    25008,
+    "d191a5b38651001ab77b565a8c1b1367a0ca7982285e56d97ca814bcc3bf1c5b"
+  ],
+  "https://github.com/0thernes/p-vs-np-frontier-lab/blob/a70733fc388c24e3789eef9fb7afc8464f1669fe/lean/PVsNP/CircuitPhaseTransition.lean": [
+    125561,
+    "34e4a26610f11bdc5c9e251281ff73594dc1e22922c871af91be10faa91c4ab3"
+  ],
+  "https://github.com/0thernes/p-vs-np-frontier-lab/blob/a70733fc388c24e3789eef9fb7afc8464f1669fe/lean/PVsNP/CatalyticAlgebra.lean": [
+    19989,
+    "bdf40d222b35df78d2bc014cdded60347eff2d3150a17f33ed553806cfceca5a"
+  ],
+  "https://github.com/0thernes/monodromia/blob/153792bdaee2b01f9a56afbcb60af7d2957d5669/lean/MonodromiaProofs/HatanoNelsonGBZ.lean": [
+    7168,
+    "a151c19e282695eec970e0ad47365c6583b272d337297051dac2576a70703d84"
+  ],
+  "https://github.com/0thernes/monodromia/blob/153792bdaee2b01f9a56afbcb60af7d2957d5669/lean/MonodromiaProofs/ExceptionalPoints.lean": [
+    15686,
+    "30506fea0c42154f00321e1f716dc575a3bad219bb0c5efcf5c81bbf18b7c7df"
+  ],
+  "https://github.com/0thernes/monodromia/blob/153792bdaee2b01f9a56afbcb60af7d2957d5669/lean/MonodromiaProofs/SpectralKnots.lean": [
+    15824,
+    "83c31b229d1b7311cc7a717e6122b049bc596cf9b94e42caecff31151926493f"
+  ],
+  "https://github.com/0thernes/monodromia/blob/153792bdaee2b01f9a56afbcb60af7d2957d5669/lean/MonodromiaProofs/NonReciprocalCEP.lean": [
+    3583,
+    "899d74b39f759c6259f75834f5bbc2c9d34072c18a2dde9f7208af52a8667462"
+  ],
+  "https://github.com/0thernes/monodromia/blob/153792bdaee2b01f9a56afbcb60af7d2957d5669/lean/MonodromiaProofs/PTSymmetryMetric.lean": [
+    6585,
+    "09e7111395e2dd5d46f0f188f50314804043ceea7533dccba43d1dbac1de508c"
+  ],
+  "https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/HaemersParadox.lean": [
+    91087,
+    "17aacd6a58ccc02d2c58d287944d7e3402b7e1749c3cd478771bc86b2a2cbe93"
+  ],
+  "https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/SeparationCalculus.lean": [
+    55906,
+    "f36dd923a31637665b772af79e3a2484eab3bdd1126949ab1e3e2e7106621ecb"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/ContextualityTensor.lean": [
+    11833,
+    "e51ac04d6cdf82beb4198bb8ff7a1765aa609016d16aa772157b967afa4be7e8"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/ContextualityTensor/ActualModel.lean": [
+    12818,
+    "e5bee2f905625ea8fd046ed488568f024925ecaa07cc2a5b8d92fad11bd58933"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/Solution.lean": [
+    23574,
+    "21e06c6de4cdad15ac92070881743e1861c4959639f69e7e89cc70de498a97e5"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/ConjectureE.lean": [
+    135590,
+    "e41464861bc9df8c127bf1c96374a3d2d26fcdc3b468956a3c0a87b68917a7ea"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/AuditUpgrades.lean": [
+    131926,
+    "fb5a604569faf203c2951d5e0be6ff8ed5d77d0884cd97c5ad1d86010823be92"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/ConjectureECore.lean": [
+    42196,
+    "6902790ad13a874d1d0017906ffe73c94491a81646ff096da1a3bcb4818bc244"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/NormPhaseFamily.lean": [
+    74866,
+    "6555455ac3feefdddadd417c45ea1a3014354d610ef5d6a88aee784ffa07e0c3"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/C3ExactOptima.lean": [
+    45816,
+    "9e84df43a550af023ce0ccb8931222a069163a62e0d3d310ef6d78d906963f69"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/ConjectureEExtras.lean": [
+    93835,
+    "0c51df0b6053344a2720a7db3e450f27c519df6dfc432433d80cceee9ac09477"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/Bound.lean": [
+    8670,
+    "8937ca5e9b112ba855d39e5334b3ef1e68dbd728f0d2b7347743691f9dc7d07a"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/Kramers.lean": [
+    41502,
+    "5e1f5ba271c1c73377f9bb32efab131ef68e1a64c60121feef9e15644dd6717d"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/SaturationTheory.lean": [
+    44154,
+    "6abe033584975b2088b70d6b53ba012e30ad4ec90fb7ef40ea9d705425e65478"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/ExactDegreesN4N5.lean": [
+    74389,
+    "b6c6334f1b916ac11c619187fa4f6d414b2fdda338c0e6b101e0b6916e1a43aa"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/Evidence/Square.lean": [
+    7570,
+    "c10000ac38ebacfa205ec72ef1bd4a43c0f2f407355211af53a491245fbe4719"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/Evidence/Sequential.lean": [
+    7923,
+    "de7c235827ed99a234ed6a3e4856e4dfb012bb765ca19fcbe0f3cdf75647c00a"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/TwoQubit.lean": [
+    5843,
+    "5d35449ee207152a94c59e14f5ca06d03aa4d57dc31341923c6fcb05012d6493"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/Witness.lean": [
+    6514,
+    "d9048fd7fe83bca19a075d6a8c58f89128c78d08eae2df0191743fffe8aa30fe"
+  ],
+  "https://github.com/0thernes/apollonian-sandpile-markov/blob/bc6464b19737aed6255993a966fbeb0110aa099e/lean/PalomarSolution.lean": [
+    4252,
+    "7d3a6ad198b10007c0401f67467593e8e5fc5360385c5d15fd6fc08ae1914c2a"
+  ],
+  "https://github.com/0thernes/cayley-dickson-terrace-frontier/blob/0ea58439e9f98b4f44f13fa484c5ee4b50badb10/lean/PalomarSolution.lean": [
+    1886,
+    "ae1000a3917932ff722ca79587947dff421f8a95372662ae952c948d69b0d7c0"
+  ],
+  "https://github.com/0thernes/cayley-dickson-terrace-frontier/blob/0ea58439e9f98b4f44f13fa484c5ee4b50badb10/lean/CDTerrace/MirrorConservation.lean": [
+    55870,
+    "92ee3bd9e70a74e4d5845bacd078966e7c88034dc681b607d7aab241c5ca2066"
+  ],
+  "https://github.com/0thernes/cayley-dickson-terrace-frontier/blob/0ea58439e9f98b4f44f13fa484c5ee4b50badb10/lean/CDTerrace/TerraceLaw.lean": [
+    78843,
+    "97ce90121c8b137f6987d84ef1707f1ecfe52b854a04e2e0d27790e85b3fa212"
+  ],
+  "https://github.com/0thernes/cayley-dickson-terrace-frontier/blob/0ea58439e9f98b4f44f13fa484c5ee4b50badb10/lean/CDTerrace/HurwitzRupture.lean": [
+    47744,
+    "27a9b991a517cb056132f5c015459641a46ee39dd40bf529dbd41a0b87fe26c4"
+  ],
+  "https://github.com/0thernes/promislow-fracton-amoeba/blob/17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde/lean/PalomarSolution.lean": [
+    3024,
+    "51563d87fdbc3c0c59bc7e7c4c64f87e1fab5cd8785a25dffb74e492b1bf0a46"
+  ],
+  "https://github.com/0thernes/promislow-fracton-amoeba/blob/17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde/lean/PromislowFracton/BlochMatrix.lean": [
+    28535,
+    "0acbedbb2154878da7eb3681cb2f16bb3db60bcccaae9969650e4672aba4fc78"
+  ],
+  "https://github.com/0thernes/promislow-fracton-amoeba/blob/17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde/lean/PromislowFracton/GardamUnit.lean": [
+    46733,
+    "49be2dcc3995de682ab1b506a099d70d35d7f845787a3d254dcf70a76233e5d0"
+  ],
+  "https://github.com/0thernes/promislow-fracton-amoeba/blob/17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde/lean/PromislowFracton/HaahFractons.lean": [
+    49423,
+    "9e891b26deb18cef26aaa545bb1a9e1065fe2d1ae00c5fbe6a3999c47cc7439c"
+  ],
+  "https://github.com/0thernes/cayley-dickson-terrace-frontier/blob/0ea58439e9f98b4f44f13fa484c5ee4b50badb10/lean/CDTerrace/FiniteCertificates.lean": [
+    110721,
+    "ff09c6841b81007ff97a2a3fa2e66a0140ce5d2c76b5b713fdc3092b6ea2b9d2"
+  ],
+  "https://github.com/0thernes/cayley-dickson-terrace-frontier/blob/0ea58439e9f98b4f44f13fa484c5ee4b50badb10/lean/CDTerrace/PathionRupture.lean": [
+    119886,
+    "c6c64b173f97a66c889058dc8608de688733ac2e42e36a7fc78f374abfa8c354"
+  ],
+  "https://github.com/0thernes/promislow-fracton-amoeba/blob/17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde/lean/PromislowFracton/PromislowGroup.lean": [
+    12175,
+    "f4037d7a08d23f74ebe6803997ca9b639c33ed8212be9ed5097e75c19a6281e3"
+  ],
+  "https://github.com/0thernes/promislow-fracton-amoeba/blob/17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde/lean/PromislowFracton/NonHermitianAmoeba.lean": [
+    14490,
+    "64153b09470ef93ca61bd7b8a9d37bf9f0f3745f74b7b50062a1dbe4166a557b"
+  ],
+  "https://github.com/0thernes/octonionica/blob/b485fd9f67451ce8e7abfd95be85199782684955/lean/OctonionicaProofs/OctonionsSedenions.lean": [
+    19219,
+    "b0709f179231b4408d3d56969702d2628f8066726721ba7369d20d01fe2f9149"
+  ],
+  "https://github.com/0thernes/octonionica/blob/b485fd9f67451ce8e7abfd95be85199782684955/lean/OctonionicaProofs/G2AndS6Nijenhuis.lean": [
+    61211,
+    "21aba193e356f49495146a6801a351b92217d39017197fc27dc1e5383a6a32f2"
+  ],
+  "https://github.com/0thernes/octonionica/blob/b485fd9f67451ce8e7abfd95be85199782684955/lean/OctonionicaProofs/AlbertJordan.lean": [
+    92888,
+    "ee189a8ad65ec5065e3e9523cdd0f219b84b57cf72e2c11db992c5073c26ee7d"
+  ],
+  "https://github.com/0thernes/octonionica/blob/b485fd9f67451ce8e7abfd95be85199782684955/lean/OctonionicaProofs/E8GolayMoonshine.lean": [
+    165841,
+    "40d41f01ca7cf32080f52e9d198f06b5ad20b214d35904509c4fedd520c38a2e"
+  ],
+  "https://github.com/0thernes/octonionica/blob/b485fd9f67451ce8e7abfd95be85199782684955/lean/OctonionicaProofs/FibonacciAnyons.lean": [
+    16909,
+    "057884551f0ccddac09ce39b033e3258ab836ef7abaefeba3e9a793f84ab510b"
+  ],
+  "https://github.com/0thernes/octonionica/blob/b485fd9f67451ce8e7abfd95be85199782684955/lean/OctonionicaProofs/MarkovTree.lean": [
+    32130,
+    "eb55c041f30b099534a55d008bb90dc6136811965fee8685e928d3ea4ee9a2b6"
+  ],
+  "https://github.com/0thernes/unsolved-mathematics/blob/0604df5c70c850df44f3fdd20519e46c82925224/lean/Solution.lean": [
+    9560,
+    "333f07ae23028a1a7fbc50f48697ea8f4a23012c2745d47045abf6c75ec5357b"
+  ],
+  "https://github.com/0thernes/cellulogonic-mecha/blob/d033ab025ede1118b8b1d3c9a9f9d876d97f3542/lean/CellulogonicProofs/StoichiometryThermo.lean": [
+    7985,
+    "26f2364bddd7c5b583eeed815ea5cde0e1bc5f2c0e8fe443ddb466059e13dca8"
+  ],
+  "https://github.com/0thernes/cellulogonic-mecha/blob/d033ab025ede1118b8b1d3c9a9f9d876d97f3542/lean/CellulogonicProofs/MembraneGeometry.lean": [
+    10603,
+    "890500eba7bb9cc095a168d45bcd16b05ae109e6eeef978e2ddfadab948d7c8d"
+  ],
+  "https://github.com/0thernes/cellulogonic-mecha/blob/d033ab025ede1118b8b1d3c9a9f9d876d97f3542/lean/CellulogonicProofs/BioenergeticsEndosymbiosis.lean": [
+    7014,
+    "33d8572ef672bfdcc184479983640a6e93cc17367ff4e8f6f47b9e2cc07ccab8"
+  ],
+  "https://github.com/0thernes/cellulogonic-mecha/blob/d033ab025ede1118b8b1d3c9a9f9d876d97f3542/lean/CellulogonicProofs/CytoskeletonNanomechanics.lean": [
+    4417,
+    "247e8c05147cf202c2f60df693cd59c853016cdba19c47c758a66898e2025580"
+  ],
+  "https://github.com/0thernes/cellulogonic-mecha/blob/d033ab025ede1118b8b1d3c9a9f9d876d97f3542/lean/CellulogonicProofs/MorphogeneticGRN.lean": [
+    9278,
+    "714445d0aea7bd0b24d9687bc306827efbf1244c4066e660b74be4b47bed0ae1"
+  ],
+  "https://github.com/0thernes/planaria/blob/6979cc1be4eaaf8d6af30387fe1ace3ec7586d00/lean/PlanariaProofs/GF256.lean": [
+    32463,
+    "8d09fc777937380b1cdaa804826937cd3445ed02361963011a60e7265efae3ec"
+  ],
+  "https://github.com/0thernes/planaria/blob/6979cc1be4eaaf8d6af30387fe1ace3ec7586d00/lean/PlanariaProofs/MitosisBounds.lean": [
+    10923,
+    "2a19b9aa42da8021e1734c77bab9b57c376c857f57c399128b4e94071db97f50"
+  ],
+  "https://github.com/0thernes/planaria/blob/6979cc1be4eaaf8d6af30387fe1ace3ec7586d00/lean/PlanariaProofs/ByzantineImmune.lean": [
+    23979,
+    "a6528f32a3ea60c97a98a7282d3bd6b373d16d9844f6e7e4b99b2d7d800737cf"
+  ],
+  "https://github.com/0thernes/planaria/blob/6979cc1be4eaaf8d6af30387fe1ace3ec7586d00/lean/PlanariaProofs/XenograftABI.lean": [
+    5960,
+    "e9c9b602a5186c26f5f9f78a8e322050c24c9326fea59f28c3326fbddb0197d7"
+  ],
+  "https://github.com/0thernes/planaria/blob/6979cc1be4eaaf8d6af30387fe1ace3ec7586d00/lean/PlanariaProofs/QuantumTemporal.lean": [
+    11453,
+    "3c778207fd409279a2462bd6037fcce0f01c0b4bb102c3887e15acc916ccf6d6"
+  ],
+  "https://github.com/0thernes/ultrametrica/blob/d538a4e32e6c99ca55ba1c1838b49cbdf1b810a4/lean/UltrametricaProofs/Basic.lean": [
+    17275,
+    "a69b52ce53348975834f57211b92aa15cda336eb95f225b0e97ef2327c5a8a80"
+  ],
+  "https://github.com/0thernes/ultrametrica/blob/d538a4e32e6c99ca55ba1c1838b49cbdf1b810a4/lean/UltrametricaProofs/OperatorAndSpectrum.lean": [
+    24810,
+    "22117a6149c98c17e722d7ce62e036a61d3252b67b28baebbc146b403979c84e"
+  ],
+  "https://github.com/0thernes/ultrametrica/blob/d538a4e32e6c99ca55ba1c1838b49cbdf1b810a4/lean/UltrametricaProofs/HolographyCurvature.lean": [
+    43326,
+    "5ee53782eebd21abd0b943354c28eeeebc6badd6d6ca46aefd1c50981d5490b7"
+  ],
+  "https://github.com/0thernes/ultrametrica/blob/d538a4e32e6c99ca55ba1c1838b49cbdf1b810a4/lean/UltrametricaProofs/FullGraphBTZ.lean": [
+    14895,
+    "e0c8c2b5b1d64d4ddd58b46acfc254b2608c3a52b4f37a3ebda409c418e9ac4a"
+  ],
+  "https://github.com/0thernes/ultrametrica/blob/d538a4e32e6c99ca55ba1c1838b49cbdf1b810a4/lean/UltrametricaProofs/MultiEdgeHolography.lean": [
+    47017,
+    "f110787282760f389da28063f84730a5285321dd1203e3a2ca43cb412388de6a"
+  ],
+  "https://github.com/0thernes/ultrametrica/blob/d538a4e32e6c99ca55ba1c1838b49cbdf1b810a4/lean/UltrametricaProofs/FiniteGraphGaussBonnet.lean": [
+    22730,
+    "9391bd8a7b1791e0d668a35b107bc6ee67625e9e88171892e0cedee176aa0220"
+  ],
+  "https://github.com/0thernes/ultrametrica/blob/d538a4e32e6c99ca55ba1c1838b49cbdf1b810a4/lean/UltrametricaProofs/VladimirovOperator.lean": [
+    43893,
+    "976979dc77700bda52594df9530aa8c3dd0871b4e23f1458d73bf145b13f530e"
+  ],
+  "https://github.com/0thernes/ultrametrica/blob/d538a4e32e6c99ca55ba1c1838b49cbdf1b810a4/lean/UltrametricaProofs/SolitonAndSolver.lean": [
+    21978,
+    "a4a3e5ff9eba37a24aac493c82bbacf307dec38bcedf77c90447de0efa63cd26"
+  ],
+  "https://github.com/0thernes/ultrametrica/blob/d538a4e32e6c99ca55ba1c1838b49cbdf1b810a4/lean/UltrametricaProofs/BulkOperatorPositivity.lean": [
+    12367,
+    "d59f912f8dffd63a4a1fc795d10a12c20674a08f599016d6ab9fbd7774703a10"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/e488704150ad2b11afecc0bc2657d86678571072/lean/Solution.lean": [
+    3592,
+    "e7202c171ab030ca6dfedcbfc7f5647ee4edae4afbf4522d7efd205340a5f3b2"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/e488704150ad2b11afecc0bc2657d86678571072/lean/PalomarSolution.lean": [
+    1843,
+    "ec2933932292aec40a2ef233557369059f08777335d7299e619114c33291eff9"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/e488704150ad2b11afecc0bc2657d86678571072/lean/MegaAtlasProofs/Scoring.lean": [
+    5754,
+    "6c718e4c7f9fa5d3329ab45a40e86481a720ae972109df585b3acdce5f5a6757"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/e488704150ad2b11afecc0bc2657d86678571072/lean/MegaAtlasProofs/AutoResearchInvariants.lean": [
+    5236,
+    "ace9fcd0ff639f9433210f9c14fa8b19b2836b8216170b469e1ffa2477726bde"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/e488704150ad2b11afecc0bc2657d86678571072/lean/MegaAtlasProofs/Quadrants.lean": [
+    5323,
+    "85c6bd4f9f914e4886f51b8d8af6c0296e565c7cacb7f09eb3c2ccc44406983b"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/e488704150ad2b11afecc0bc2657d86678571072/lean/MegaAtlasProofs/Taxonomy.lean": [
+    5058,
+    "a36120438b51f4051ef542db9f2bb3ca165c60d0a708fd7b86f28ae91b95274e"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/e488704150ad2b11afecc0bc2657d86678571072/lean/MegaAtlasProofs/LayerGradients.lean": [
+    6954,
+    "239410956043e7df58a137f48658981c4b3f907cae4e1239be04afe296ea9f9f"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/e488704150ad2b11afecc0bc2657d86678571072/lean/MegaAtlasProofs/GraphInvariants.lean": [
+    6791,
+    "fd310cd9cc98d70fe3eb3acd6538b8f60ba51c5443806eeddb78b14524e9aa67"
+  ],
+  "https://github.com/0thernes/unsolved-problems-mega-atlas/blob/e488704150ad2b11afecc0bc2657d86678571072/lean/MegaAtlasProofs/NonVacuity.lean": [
+    6730,
+    "f819c301a5d4d5a42c4f8c6288b7cf4c1b2ccf8f936db83eb685e24677ab3ea0"
+  ],
+  "https://github.com/0thernes/cellular-engine-omega/blob/4b257af5f2659ab29a29dc026a17d1c92d011ace/lean/OmegaCellularProofs/BioInteractionNets.lean": [
+    2962,
+    "7f4736795f275d32ca70994892b46aef9c215d482655605d2bc745dfeda8fa50"
+  ],
+  "https://github.com/0thernes/cellular-engine-omega/blob/4b257af5f2659ab29a29dc026a17d1c92d011ace/lean/OmegaCellularProofs/VirtualCellManifold.lean": [
+    3067,
+    "d3776cce4cfaa0d621afef1b684db5f18d3942ee556fbe1d0d71bbb5fc47a831"
+  ],
+  "https://github.com/0thernes/cellular-engine-omega/blob/4b257af5f2659ab29a29dc026a17d1c92d011ace/lean/OmegaCellularProofs/EigenProofreadingInfo.lean": [
+    3705,
+    "e343b9bac680cdcdd6a82cf203364acdcca3c47b1ca1dc6d9d79a23d5d91aade"
+  ],
+  "https://github.com/0thernes/cellular-engine-omega/blob/4b257af5f2659ab29a29dc026a17d1c92d011ace/lean/OmegaCellularProofs/TuringFeinbergCRNT.lean": [
+    3201,
+    "777f8ffac6f83e56d35cd7999c858518f25337d5d2b5b119049474960041c7ee"
+  ],
+  "https://github.com/0thernes/cellular-engine-omega/blob/4b257af5f2659ab29a29dc026a17d1c92d011ace/lean/OmegaCellularProofs/VerifyTraceReceipt.lean": [
+    4277,
+    "ac2628d8969650a8ab2e85bcdd82ba1a1a17ab4c6ce0da389adf73f2db39edd3"
+  ],
+  "https://github.com/0thernes/cellular-engine-omega/blob/4b257af5f2659ab29a29dc026a17d1c92d011ace/lean/OmegaCellularProofs/SubstratesCube.lean": [
+    1620,
+    "519cdcb244d2fefd2e232a52bb3b5c362db68b9eee86c46d748f62115b0106fd"
+  ],
+  "https://github.com/0thernes/autophage/blob/1956c2cc54845ebadc54b2a5276cbc66bf031a8b/lean/AutophageProofs.lean": [
+    57422,
+    "08974aefda10166139169d630ecbe73c3ebdcea81b5fe4cc9762eb5162bdd288"
+  ],
+  "https://github.com/0thernes/noetic-organism-omega/blob/c4301d926fa12334f8f8f54b2994dfc12ff649b8/lean/NoeticProofs.lean": [
+    18234,
+    "18e2fe919f9e63413caea0fff8550096c674fbe61aa618efab429d2560fdf651"
+  ],
+  "https://github.com/0thernes/asmodensius-native/blob/67bedd4abb9d03c7b94e70c8bf46f5b5f6893e6d/lean/AsmodensiusProofs/Core.lean": [
+    5858,
+    "465d8ba1ed5d696c87ac7ca8547b8441ed1e2af6b4079a94f52df61b14617907"
+  ],
+  "https://github.com/0thernes/asmodensius-native/blob/67bedd4abb9d03c7b94e70c8bf46f5b5f6893e6d/lean/AsmodensiusProofs/NonVacuity.lean": [
+    2339,
+    "9bcc197416092c860914d1bfbc2a399fd1c2e62c4e090ec0bf9645c7dfc072e2"
+  ],
+  "https://github.com/0thernes/xiaomi-17t-pro-lab/blob/f1da68b78e749a194b993bc8ad20f54016f610a0/lean/Solution.lean": [
+    7460,
+    "c96367eac2bdb8671ecb7967933daad7f2c1f097f167e6c02b3ab5e811a989fc"
+  ],
+  "https://github.com/0thernes/xiaomi-17t-pro-lab/blob/f1da68b78e749a194b993bc8ad20f54016f610a0/lean/XiaomiLabProofs/ThermalFdtd.lean": [
+    5988,
+    "699dbfe41cb235c28a204b085fcb452dae3f945951e687bee6e155577b2934c3"
+  ],
+  "https://github.com/0thernes/xiaomi-17t-pro-lab/blob/f1da68b78e749a194b993bc8ad20f54016f610a0/lean/XiaomiLabProofs/QuantumContextuality.lean": [
+    8156,
+    "0917ade83997625454b713e0f87bde7edaba9baa202e9fb9654ecc85b1b1aaf8"
+  ],
+  "https://github.com/0thernes/xiaomi-17t-pro-lab/blob/f1da68b78e749a194b993bc8ad20f54016f610a0/lean/XiaomiLabProofs/QuantumTransport.lean": [
+    8059,
+    "ac3197041ebdfc4c85c5034e2ec9d9ca3aa16fb79b4419ad5d222f8fe58996d0"
+  ],
+  "https://github.com/0thernes/xiaomi-17t-pro-lab/blob/f1da68b78e749a194b993bc8ad20f54016f610a0/lean/XiaomiLabProofs/SpectralBraggAndShards.lean": [
+    9996,
+    "8cdfc3880fa6ae49a783c7b1fb88d3ee3fc8ca3f84dbedd5974fb4c3bbe06d4d"
+  ],
+  "https://github.com/0thernes/alife-singularity-omega-package/blob/a08294c97f0e0e40cb1eff0dfee1b27dfe9ca5f2/lean/OmegaPackageProofs/OVBS52Scoring.lean": [
+    8311,
+    "ea942e419e243b8023b0684617fea910988248fd3f773a0570ec03efdafe061f"
+  ],
+  "https://github.com/0thernes/alife-singularity-omega-package/blob/a08294c97f0e0e40cb1eff0dfee1b27dfe9ca5f2/lean/OmegaPackageProofs/CastrationAndRing0.lean": [
+    5001,
+    "0a8339e62871f2cebf765d254fd9c8d40f8c7e0894bb9505eeb51f7d389c2c8a"
+  ],
+  "https://github.com/0thernes/glitchling-jam/blob/92799daae8682a2df30702077bdee4ac0e17c5cf/lean/GlitchlingProofs/EnergyMassConservation.lean": [
+    9244,
+    "b3d946396fe6e5ddb49689026a6e7d51083209b7dc25c008e95c2bf8bb23362f"
+  ],
+  "https://github.com/0thernes/glitchling-jam/blob/92799daae8682a2df30702077bdee4ac0e17c5cf/lean/GlitchlingProofs/QuantumContextuality.lean": [
+    9427,
+    "0b647ce933757c60ae850862f455fadefa627b0b3f9dda16d3e05188e38275cd"
+  ],
+  "https://github.com/0thernes/glitchling-jam/blob/92799daae8682a2df30702077bdee4ac0e17c5cf/lean/GlitchlingProofs/CodingAndGovernance.lean": [
+    14103,
+    "2569c8860f3d3f7f220e4ca89108475441e51ef606fbd18d1d4bf659db20a8b3"
+  ],
+  "https://github.com/0thernes/glitchling-jam/blob/92799daae8682a2df30702077bdee4ac0e17c5cf/lean/GlitchlingProofs/HyperbolicAndFlaws.lean": [
+    19626,
+    "644841b0316c39ff9dd698cdc8a415dca07ad62c123b4b6a4e03180ddb06d126"
+  ],
+  "https://github.com/0thernes/ALife-Framework/blob/48a2a0aa2baeea1e430c2134a7b963a7cf67727b/lean/ALifeProofs/LedgerConservation.lean": [
+    9445,
+    "93161e3f2dc059cab38d08ec772f1a54d4bc38a729d8810959831ac5e532c173"
+  ],
+  "https://github.com/0thernes/ALife-Framework/blob/48a2a0aa2baeea1e430c2134a7b963a7cf67727b/lean/ALifeProofs/Stoichiometry.lean": [
+    6136,
+    "5d3078c3f07cead75fad00d026e7e1ac16ae978d8d79449775cdf33c39263533"
+  ],
+  "https://github.com/0thernes/ALife-Framework/blob/48a2a0aa2baeea1e430c2134a7b963a7cf67727b/lean/ALifeProofs/HeptarchSimplex.lean": [
+    4833,
+    "78578c5d972a26f1bc1a046c76d8cc0c2d6a692befde7b28a2297e4aa3e6f679"
+  ],
+  "https://github.com/0thernes/ALife-Framework/blob/48a2a0aa2baeea1e430c2134a7b963a7cf67727b/lean/ALifeProofs/TensorAndCoding.lean": [
+    6107,
+    "b9fc2a377cb80634eb9d90b8566a57683acf62750f83c3bb414a9dd1e0b827cb"
+  ],
+  "https://github.com/0thernes/ALife-Framework/blob/48a2a0aa2baeea1e430c2134a7b963a7cf67727b/lean/Solution.lean": [
+    3040,
+    "43ec668a46f76375d0d1b92eac3b34ccd96a90cea728ac570d25583c9edcdc69"
+  ],
+  "https://github.com/0thernes/beast-civilization/blob/c4211353bb2bf3e8af3aab0bdef088db2ea0fb34/lean/BeastProofs.lean": [
+    15268,
+    "df3ea0b739f90e5755927ddd030c8ab1d068952fe3c1f4f6f522bf84ad5aa920"
+  ],
+  "https://github.com/0thernes/quantum-phasespace-rigidity/blob/83f32ba78e0f7eedf8a13caf120cb6ba2e43106c/lean/PalomarSolution.lean": [
+    34632,
+    "002a847f1496e193c2bdcbdd73539f204a0f644713d9a22039e61dc7832965d4"
+  ],
+  "https://github.com/0thernes/quantum-phasespace-rigidity/blob/83f32ba78e0f7eedf8a13caf120cb6ba2e43106c/lean/QPRigidity/AMEGraph.lean": [
+    94872,
+    "d7b06d320adf13fcd83048dd82acd2124bee550ed9a8801615beae1a07b0f8eb"
+  ],
+  "https://github.com/0thernes/quantum-phasespace-rigidity/blob/83f32ba78e0f7eedf8a13caf120cb6ba2e43106c/lean/QPRigidity/ResolvableQLS.lean": [
+    41029,
+    "ddb330ffcc59954f6aafbb7a1b92e5fc7744bd27afda443e7aafffbd95c09ab0"
+  ],
+  "https://github.com/0thernes/quantum-phasespace-rigidity/blob/83f32ba78e0f7eedf8a13caf120cb6ba2e43106c/lean/QPRigidity/MagicGeometry.lean": [
+    56382,
+    "34a9a10909440d0e59287133c2e3328fbb015b73772e344cbca82d0c218ea3cd"
+  ],
+  "https://github.com/0thernes/ybe-perfect-tensor-atlas/blob/87d1ea51e985c7986c125a5fef44f0185af5f505/lean/PalomarSolution.lean": [
+    11562,
+    "15a9f7bec53dd114d7203df9b6623c2dbd5a6a0d42fda275612f49869b6c335e"
+  ],
+  "https://github.com/0thernes/ybe-shelf-cycloid-atlas/blob/fbdfb0c1e6a0b8b9ce681871967fe1337e0b4849/lean/Solution.lean": [
+    4305,
+    "005375aeb65cefcdb6c2e3df7cddf5dbe0817100d2f31d100e2df762da54761e"
+  ],
+  "https://github.com/0thernes/simplex-laver-frontier/blob/1fd37317dbeaa53033acdec8bcc0d0efc5259405/lean/SimplexLaver/PentagonOrder3.lean": [
+    31087,
+    "44ffbd93bbe5d0d78e082a5430e474655710e316541b37b929289d61b2b0ce76"
+  ],
+  "https://github.com/0thernes/simplex-laver-frontier/blob/1fd37317dbeaa53033acdec8bcc0d0efc5259405/lean/SimplexLaver/LaverTower.lean": [
+    70398,
+    "927491f7aac6e2b4259a5d92c07d7befc134f864d86b760a255e52ee40b802e2"
+  ],
+  "https://github.com/0thernes/simplex-laver-frontier/blob/1fd37317dbeaa53033acdec8bcc0d0efc5259405/lean/SimplexLaver/QuantumSimplex.lean": [
+    28251,
+    "85a570bf05670c29a8d807d5e07099840731d8369c032da2ffdcdbb3887122e9"
+  ],
+  "https://github.com/0thernes/yang-baxter-equational-frontier/blob/0611c98528b61e662e995c44023ff13d69cf0a3a/lean/Solution.lean": [
+    8512,
+    "6ae74ca710b6aa885623646405890252e74c876bffcbb806a96efdcc2a1da524"
+  ],
+  "https://github.com/0thernes/fuglede-spectral-tiling-frontier/blob/36078ecb4c2707ea04b0736091eb09300eaf5b74/lean/Solution.lean": [
+    1947,
+    "04668fb548cdc4472d352fc6731cc64be8320a26308d779d021e8184f973543c"
+  ],
+  "https://github.com/0thernes/self-distributive-equational-frontier/blob/58c619184f2c7d9608c65f6dd5e2171ac0ffd712/lean/SelfDistributive/CompleteAtlas.lean": [
+    46990,
+    "737cb380061e122eb040ac139229d9580988e801b9827731a2cd299fe08bc3bd"
+  ],
+  "https://github.com/0thernes/self-distributive-equational-frontier/blob/58c619184f2c7d9608c65f6dd5e2171ac0ffd712/lean/SelfDistributive/BadLaver.lean": [
+    36283,
+    "8dcbb23ac757910c3d21692599d799f90475d9685adb754da8aaf9bc510882cb"
+  ],
+  "https://github.com/0thernes/self-distributive-equational-frontier/blob/58c619184f2c7d9608c65f6dd5e2171ac0ffd712/lean/SelfDistributive/FiniteZeropotent.lean": [
+    14327,
+    "26af810720d62ba30b606965e6c106e490651012bd3bd2c2e904ab15f78794c7"
+  ],
+  "https://github.com/0thernes/self-distributive-equational-frontier/blob/58c619184f2c7d9608c65f6dd5e2171ac0ffd712/lean/SelfDistributive/Equation677.lean": [
+    10131,
+    "4210c3dcdba3374bcec86f0f0d78630070afb59177d10a25ac405d23355b9a36"
+  ],
+  "https://github.com/0thernes/chiral-group-tiling-frontier/blob/673ed1c3e0fb8a0ab08aa2f8a093529b58b7b464/lean/ChiralTiling/DihedralDichotomy.lean": [
+    32154,
+    "7a7f8d6d477b63f69650ad3e48500218c9d596b554f0ab0f1bdde1564ded2b63"
+  ],
+  "https://github.com/0thernes/chiral-group-tiling-frontier/blob/673ed1c3e0fb8a0ab08aa2f8a093529b58b7b464/lean/ChiralTiling/FrobeniusInfinite.lean": [
+    45678,
+    "3d07aa40732c3b3a5e8e2ea5348130c45cf299a719544622bd7735950eaa5f1b"
+  ],
+  "https://github.com/0thernes/chiral-group-tiling-frontier/blob/673ed1c3e0fb8a0ab08aa2f8a093529b58b7b464/lean/ChiralTiling/FourierDiode.lean": [
+    46469,
+    "ba9cb5ed69021510d6f3d500ba9342fb011a1b11cb49f988d9b709653a806d20"
+  ],
+  "https://github.com/0thernes/weyl-magic-stabilizer-frontier/blob/ab70ad2e7c5c4c037e794b1e6944c12c98ff237d/lean/Solution.lean": [
+    3177,
+    "75c968c4a756632d33f4af55179ce23d4ce477a671a61a76dca76ee5447c9e34"
+  ],
+  "https://github.com/0thernes/weyl-magic-obstruction-frontier/blob/fbfd12365dfa963421a69f530cf0c97bc866663b/lean/Solution.lean": [
+    4072,
+    "98ec5888b473f13d21f0e618802c539bfb8e4c853869155574e06372ac933c1b"
+  ],
+  "https://github.com/0thernes/quantum-latin-spectrum-frontier/blob/08128d316d8dc82ed840c65ceb394e7d65dc39e5/lean/PalomarSolution.lean": [
+    3837,
+    "5bc117c5f8eea99b0d40f698efdbee1af740728db53388382282d267c13b7d5d"
+  ],
+  "https://github.com/0thernes/spectral-eclipse-frontier/blob/780519d24c05d8e0c4170fa45508d9e7cb62367f/lean/SpectralEclipse/Defs.lean": [
+    20503,
+    "f843cdac7df69a0b6ae5a7624eb7d100c7123346c66e7fdf7918408a91eff751"
+  ],
+  "https://github.com/0thernes/spectral-eclipse-frontier/blob/780519d24c05d8e0c4170fa45508d9e7cb62367f/lean/SpectralEclipse/Chains456.lean": [
+    26482,
+    "f7e8f843bc384719a5c1f11036bf2679459012e2ed83d61152ba3851a9e3fd69"
+  ],
+  "https://github.com/0thernes/clifford-radon-stabilizers/blob/6fde4054f2445da9c3f81c9d82930c9834470b5c/lean/Solution.lean": [
+    1886,
+    "3274e68eedeb73ff34c7ad938480ca73416f353ef6136b056aae2578bcf05f8a"
+  ],
+  "https://github.com/0thernes/schur-clifford-frontier/blob/09ea389f20d95d2424524715d9d856517435fd26/lean/Solution.lean": [
+    3360,
+    "1ba4d05ff57a44197a6b51967dd144e1a76f4f7c63a96400154aa6b26dabe7a6"
+  ],
+  "https://github.com/0thernes/nonlocal-magic-spectral-frontier/blob/9bf524a31abc4f42c27b96198c3618157ffc3bfc/lean/Solution.lean": [
+    4718,
+    "e7a0b38fb325da9120723e960cba107e34b4cae44fc2fa2e86c3b9f9704e0e65"
+  ],
+  "https://github.com/0thernes/quantum-latin-design-frontier/blob/c0ba7735c09a2d45aaa3c2dd295a6d294e43159d/lean/PalomarSolution.lean": [
+    1842,
+    "82e653a14d7d8f29669b49dcc4504e40c28ed85422d615f11deb31b1506d8ad4"
+  ],
+  "https://github.com/0thernes/barker-hadamard-frontier/blob/28f76669473eb86e43056d19465c3d1b35e23ce1/lean/Solution.lean": [
+    2608,
+    "e7d9b554a02d470bddce73c5c2f73494805421a5745a4ff8ae36b4525c670ca0"
+  ],
+  "https://github.com/0thernes/erdos-142-frontier-dossier/blob/000051c7c03c74712412f69bf9639939962a1747/lean/Neon4Erdos142/Core.lean": [
+    18476,
+    "505a4557a73c710459db7bfee25751c8d1d6ad0e3aaa020f2984b6664824dd2f"
+  ],
+  "https://github.com/0thernes/erdos-142-frontier-dossier/blob/000051c7c03c74712412f69bf9639939962a1747/lean/Neon4Erdos142/Saturation.lean": [
+    8454,
+    "96ed5cb66dfbad05fab9293c22486372ce2598cba22a1f51954e36405800c961"
+  ],
+  "https://github.com/0thernes/pauli-doily-bridge/blob/d8dfdcffa7b5145e8eab3e3228b2534735ba3c9f/lean/Solution.lean": [
+    3651,
+    "c68d3858ae0580c317238068cf53b247b50edae95988827285d65ab9de33c7c1"
+  ],
+  "https://github.com/0thernes/quandle-orbit-conduit-frontier/blob/60e2135fa0c9074486d839fd8d5c3f196309de3c/lean/Solution.lean": [
+    2489,
+    "bc288e7d68dbf0356f7bc45a7d160a143ca2430abe5a1e4be9beaef46e2507a7"
+  ],
+  "https://github.com/0thernes/quadirectional-topological-conduit/blob/426bbc8163b52af4887ea00dcc0c686fa2461a45/lean/QuadConduit/TropicalDominance.lean": [
+    20198,
+    "722c4b72b94dbbb7e927476b79a38b62c59de5ac240ffe8e0db624cd400df77a"
+  ],
+  "https://github.com/0thernes/quadirectional-topological-conduit/blob/426bbc8163b52af4887ea00dcc0c686fa2461a45/lean/Solution.lean": [
+    6891,
+    "8d9dd72b5dc84812f5bb47f42def9ca6c7afc353015cc453c907f2b6e45ff4a0"
+  ],
+  "https://github.com/0thernes/ybe-perfect-tensor-atlas/blob/87d1ea51e985c7986c125a5fef44f0185af5f505/lean/YbeAtlas/OQP35Bridge.lean": [
+    23239,
+    "17873f652af9618ce9cc2d83d4c47b231d657571ed809b350eee6f0a895d65d2"
+  ],
+  "https://github.com/0thernes/promislow-fracton-amoeba/blob/17dd42bda45e619cdcb6cefe347b9dfe2c7f8fde/lean/PromislowFracton/SupportMinimalityBridge.lean": [
+    114672,
+    "f51b7a7574402aa938938adf32eb35d34f26f9d83c4d100e47c71c317d18cc7b"
+  ],
+  "https://github.com/0thernes/self-distributive-equational-frontier/blob/58c619184f2c7d9608c65f6dd5e2171ac0ffd712/lean/SelfDistributive/MO321773Bridge.lean": [
+    23482,
+    "59ce4144eb5dc1169358f4f553911e81a330ef87a642745ba905dffb87e72a84"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/OctadExact308.lean": [
+    74412,
+    "0b509e50ec3d69fb606f6ab71f89e7889c383b7f92785a64fb10a260a051d7ee"
+  ],
+  "https://github.com/0thernes/pauli-doily-bridge/blob/d8dfdcffa7b5145e8eab3e3228b2534735ba3c9f/lean/PauliDoilyBridge/UniversalDoilies.lean": [
+    92126,
+    "84b2d0db7a8d9a2c2c2c600603f4acb461350c6657c897e488275ea5670eb698"
+  ],
+  "https://github.com/0thernes/pauli-doily-bridge/blob/d8dfdcffa7b5145e8eab3e3228b2534735ba3c9f/lean/PauliDoilyBridge/UniversalRealSolids.lean": [
+    38445,
+    "2c201b23fb2a4c3fc482926a4c71958d6777098cf99d36eb0aae3f9142181d52"
+  ],
+  "https://github.com/0thernes/right2solve/blob/de8bc9a5814cf9e616096cbae77e2803ab4bc7ad/lean/Solution.lean": [
+    4658,
+    "652c4246298b1e1b411255e66a1c669d4831f85835db03da295e0df14a661497"
+  ],
+  "https://github.com/0thernes/pauli-doily-bridge/blob/d8dfdcffa7b5145e8eab3e3228b2534735ba3c9f/lean/PauliDoilyBridge/OvoidSplitsAG23.lean": [
+    47711,
+    "45985dfa30b7fc7cdeaeafcb08390beb8f2228d40a77959bad287390fa97a459"
+  ],
+  "https://github.com/0thernes/pauli-contextuality-lab/blob/5fb558b37419dae00513e2d1421b0faeb81f7837/lean/HoggarBound/OvoidSplits960.lean": [
+    43268,
+    "e3d8f655ed89cc59590da2fd8b3be8dc3bfb393026ee041074d8584c4e47a5df"
+  ],
+  "https://github.com/0thernes/erdos-142-atlas/blob/2011171bf2f4a09557d31538500459999933569a/lean/Lasserre3CapSetBarrier.lean": [
+    259150,
+    "5ade57955f225af3fa1b0a1a1dc88fd924304e79c97e5d5306cf5cda77308257"
+  ],
+  "https://github.com/0thernes/erdos-142-atlas/blob/2011171bf2f4a09557d31538500459999933569a/lean/SA2UniversalAndK11Exact.lean": [
+    134898,
+    "20bd4ad5b32db737d3dd370efd79839868e5ad415e27dc9348d65f8f53dd311a"
+  ],
+  "https://github.com/0thernes/erdos-142-atlas/blob/2011171bf2f4a09557d31538500459999933569a/lean/MultiSpeciesReducibleTower.lean": [
+    18246,
+    "5be3e762b1a54eb10eaacc2f91e5dcd205c66a0b86582d783db0905c4d56c644"
+  ],
+  "https://github.com/0thernes/erdos-142-atlas/blob/2011171bf2f4a09557d31538500459999933569a/lean/Lasserre3CapSetLinearBarrier.lean": [
+    319204,
+    "d362bb46f660306a6a443e96d63d9f173548e93a5b72285b64bbc8eb815b15fb"
+  ],
+  "https://github.com/0thernes/erdos-142-atlas/blob/2011171bf2f4a09557d31538500459999933569a/lean/Lasserre3CapSetUpper.lean": [
+    87400,
+    "ca2541289176ecd8d6ea1ecb805316215af6236e9374b809bdf32625308b141b"
+  ],
+  "https://github.com/0thernes/erdos-142-atlas/blob/2011171bf2f4a09557d31538500459999933569a/lean/Lasserre3CapSetF33Exact.lean": [
+    194050,
+    "9dcc311113d0592296ba4a983901bf64f9d7951db2b699135305067126bde032"
+  ],
+  "https://github.com/0thernes/erdos-142-atlas/blob/2011171bf2f4a09557d31538500459999933569a/lean/SA2PrimeResonanceAllOddP.lean": [
+    69620,
+    "6628d612335f9ca19d3828c9a34d3bdcc5e5adee9cc607d0cef6a15cfd77bac0"
+  ],
+  "https://github.com/0thernes/erdos-142-atlas/blob/2011171bf2f4a09557d31538500459999933569a/lean/CapSetSATowerExact.lean": [
+    152775,
+    "db49bc29215a1527163da1428f43844acdb0a53e30e13889e05046e869d492b7"
+  ],
+  "https://github.com/0thernes/erdos-142-atlas/blob/2011171bf2f4a09557d31538500459999933569a/lean/Lasserre2AbelianMonoidal.lean": [
+    147473,
+    "3677e02a92473a39e8822515cbc96cf4f166ffd41aad0652b69a580715239dd7"
+  ]
+}
