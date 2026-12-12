@@ -1,0 +1,32 @@
+name: Mathematical correction
+description: Challenge a bound, definition, proof step or verdict.
+labels: ["statement fidelity"]
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. Exclude personal paths, credentials and private documents."
+  - type: input
+    id: version
+    attributes:
+      label: Edition or commit
+      placeholder: "v1.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence0
+    attributes:
+      label: "Claim ID, page and precise assertion"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence1
+    attributes:
+      label: "Counterexample or source with hypotheses"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence2
+    attributes:
+      label: "Which conclusion changes and what survives?"
+    validations:
+      required: true

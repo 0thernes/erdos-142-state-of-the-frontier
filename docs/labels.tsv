@@ -1,0 +1,16 @@
+label	color	meaning
+error	b32339	A mathematical assertion or data value needs correction
+issue	39507c	An actionable task with an acceptance test
+problem	8d3d87	An open mathematical objective
+concern	c45c15	An assumption or interpretation needs review
+dilemma	985f21	Two viable approaches have an unresolved tradeoff
+conflict	aa3962	Sources or reproductions disagree
+gap	6455a1	A proof step or evidence record is missing
+hole	842438	A missing case could invalidate the conclusion
+blindspot	346d72	A comparator, source or test may have been missed
+replication	036354	A reproducible calculation, run or independent implementation
+prior art	07598b	An earlier result may change credit or scope
+edition	204453	Release engineering, checksums and citation metadata
+statement fidelity	4b6887	Quantifiers, hypotheses and formal statement correspondence
+white paper	224e79	Methods, figures, bibliography and interpretation
+bug	d73a4a	Unexpected behavior in the package or explorer

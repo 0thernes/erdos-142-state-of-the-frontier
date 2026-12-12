@@ -10,3 +10,11 @@ end_of_line = lf
 [*.yml]
 indent_style = space
 indent_size = 2
+
+[*.py]
+indent_style = space
+indent_size = 4
+
+[*.{tsv,csv,raw}]
+insert_final_newline = unset
+charset = unset

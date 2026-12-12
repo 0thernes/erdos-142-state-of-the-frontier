@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security or privacy concern
+    url: https://github.com/0thernes/erdos-142-state-of-the-frontier/security/advisories/new
+    about: Keep sensitive reports out of public issues.
+  - name: Replication instructions
+    url: https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/main/REPLICATION.md
+    about: Check the exact version and evidence level before reporting a difference.

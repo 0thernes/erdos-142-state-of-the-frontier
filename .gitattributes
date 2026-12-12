@@ -4,3 +4,16 @@
 *.png binary
 *.xlsx binary
 *.py diff=python
+# Count the maintained sources. Derived embeds duplicate HTML, JS, CSS and evidence.
+/Atlas.html linguist-generated=true
+/Report.html linguist-generated=true
+/Dossier.html linguist-generated=true
+/Lab.html linguist-generated=true
+/Report.md linguist-generated=true
+/Dossier.md linguist-generated=true
+/data/*.json linguist-generated=true
+/data/*.csv linguist-generated=true
+/data/*.tsv linguist-generated=true
+/receipts/* linguist-generated=true
+/SHA256SUMS linguist-generated=true
+*.tex diff=tex

@@ -1,0 +1,32 @@
+name: Reproduction or software failure
+description: Report a failed test, a successful independent check or an accessibility issue.
+labels: ["replication"]
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. Exclude personal paths, credentials and private documents."
+  - type: input
+    id: version
+    attributes:
+      label: Edition or commit
+      placeholder: "v1.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence0
+    attributes:
+      label: "Command or browser action, platform and versions"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence1
+    attributes:
+      label: "Expected result and observed result"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence2
+    attributes:
+      label: "Minimal sanitized steps, evidence file or public log"
+    validations:
+      required: true

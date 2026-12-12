@@ -1,0 +1,32 @@
+name: Earlier work or attribution
+description: Document a comparable earlier paper, witness or implementation.
+labels: ["prior art"]
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. Exclude personal paths, credentials and private documents."
+  - type: input
+    id: version
+    attributes:
+      label: Edition or commit
+      placeholder: "v1.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence0
+    attributes:
+      label: "Claim and comparator"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence1
+    attributes:
+      label: "Dated primary source, version and page"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence2
+    attributes:
+      label: "Match the conventions and explain the effect on credit."
+    validations:
+      required: true

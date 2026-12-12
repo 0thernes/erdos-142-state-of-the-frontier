@@ -1,5 +1,9 @@
 # Sources, adaptations and attribution
 
+From 1.1.0, all original material in this edition is distributed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE). The upstream licenses below continue to govern their respective contents. The earlier frozen 1.0.0 tag retains its own notice. The two unmodified Build Standard schema files in docs/standards are also credited to Alex Donahue under CC BY 4.0. The adapted review matrix summarizes the research playbooks without redistributing the private working copies.
+
+The new 25-cycle check uses numerical constituent tables from Alexander Stephen Donahue’s [WorldRecords](https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/WorldRecords.lean#L310-L458) and [SeparationCalculus](https://github.com/0thernes/zero-error-torus-frontier/blob/af343aaa1701637e23733ac0abd7a8f9b2e22b60/lean/ZeroErrorFrontier/SeparationCalculus.lean#L961-L1013), including prior work by Buys, Polak and Zuiddam. See Portfolio.md for the distinction between the construction and its recheck.
+
 This edition assembles a comparison, indexes, computations and attributed data. The same attributions apply to the HTML, PDFs, JSON, source extracts, workbook and images of the atlas. The research program is directed by [Alexander Stephen Donahue](https://orcid.org/0009-0006-8168-9648), 0thernes. Linked source papers and records identify individual authors, collaborators and previous contributions.
 
 ## Source repositories
