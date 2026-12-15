@@ -428,8 +428,8 @@
     "title": "Can a maintainer diagnose and recover?",
     "status": "partial",
     "kind": "Repository review",
-    "summary": "A34 Observability basics: logs, errors, health [partial] · A35 Data, migrations, backups and an offsite repo mirror [partial] · A36 One-command deploy and rollback [partial]",
-    "scope": "Local verification, recovery and file budgets documented. No continuous monitoring or second archive service assumed. Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external.",
+    "summary": "A34 Observability basics: logs, errors, health [partial] · A35 Data, migrations, backups and an offsite repo mirror [done] · A36 One-command deploy and rollback [partial]",
+    "scope": "Local verification, recovery and file budgets documented. No continuous monitoring service assumed. Archived offsite on Software Heritage at swh:1:snp:124aeb07f9d0a3d58009f6edbae0ae9d192faa92 (request 2763761, accepted/succeeded/full); release checksums in SHA256SUMS. Read live main, release tag and Pages run records. Source describes the jobs. Deployment status is external.",
     "checks": [
       {
         "id": "A34",
@@ -440,8 +440,8 @@
       {
         "id": "A35",
         "criterion": "An offsite mirror or bundle of the repo exists and is no older than the last release; if the project stores data, migrations apply cleanly to an empty database and a documented backup has been restored once with the log saved.",
-        "disposition": "partial",
-        "evidence": "docs/operations.md"
+        "disposition": "done",
+        "evidence": "Audit.md"
       },
       {
         "id": "A36",
@@ -452,6 +452,7 @@
     ],
     "sources": [
       "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/docs/operations.md",
+      "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/Audit.md",
       "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/.github/workflows/verify.yml"
     ]
   },

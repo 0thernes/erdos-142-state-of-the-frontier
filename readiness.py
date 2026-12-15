@@ -137,10 +137,16 @@ record(
     "All ten issue classes are present alongside review-specific labels.",
 )
 record(
-    "A34 A35",
+    "A34",
     "partial",
     "docs/operations.md",
-    "Local verification, recovery and file budgets documented. No continuous monitoring or second archive service assumed.",
+    "Local verification, recovery and file budgets documented. No continuous monitoring service assumed.",
+)
+record(
+    "A35",
+    "done",
+    "Audit.md",
+    "Archived offsite on Software Heritage at swh:1:snp:124aeb07f9d0a3d58009f6edbae0ae9d192faa92 (request 2763761, accepted/succeeded/full); release checksums in SHA256SUMS.",
 )
 record(
     "A38",

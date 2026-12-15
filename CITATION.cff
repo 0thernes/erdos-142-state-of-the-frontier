@@ -13,6 +13,10 @@ authors:
   - name: "0thernes research collaboration"
 repository-code: "https://github.com/0thernes/erdos-142-state-of-the-frontier"
 url: "https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.4.0"
+identifiers:
+  - type: swh
+    value: "swh:1:snp:124aeb07f9d0a3d58009f6edbae0ae9d192faa92"
+    description: "Software Heritage snapshot of erdos-142-state-of-the-frontier (Save Code Now request 2763761, accepted/succeeded/full)"
 abstract: "An AI-assisted, unrefereed assessment of the evidence for advances in progression-free sets. Includes a searchable atlas, exact finite checks and an educational lab."
 keywords:
   - additive combinatorics
