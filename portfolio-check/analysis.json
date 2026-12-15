@@ -182,10 +182,10 @@
     "catalog.json": "a5e66a5f81cf450668b6f29b3c7742d4dfabdba3c1a20050113d1cea3a6f47dc",
     "portfolio-check/c25-witness.json": "6e1782d64838c58dc0de1a133c351e4287521ae646ee96fc28ab449b14297b5e",
     "portfolio-check/declaration-roles.json": "e039e7c8b54117018741294c6aa0146b4e02093a5d439b472ae189e4b61bfd41",
-    "portfolio-check/observations.json": "d0fa2080b0d066e2f5aeca389df39f3507f90b64d92cdfac0767a9a5bfeebce1",
+    "portfolio-check/observations.json": "30c03b6d84d38cecce36b830f1cbfa5da7ec173fe1db7d26e6048a969a287146",
     "portfolio-check/pointers.json": "2e8e1449cf7fd84e52bc6cd21f5fd143c315883639dfcf83f669650398258aed",
     "portfolio-check/source-map.json": "714bd98cc72fb6c851806bf10284a9308f9ee9cee0bc9f75bc904cbc4dc44ff6",
-    "portfolio.json": "b3c7c61c1908f31962376e7b2152208cb8a698476fb5411bd4b93b14435d59d4"
+    "portfolio.json": "41bb41cdb1f200bed608959baafae74b8da93322249d3ef89878b2b86f87f6ab"
   },
   "source_bytes": 21191140,
   "topics": 116

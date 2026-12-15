@@ -1695,7 +1695,7 @@ atlas,lab/h5_five/Chart5.lean,fa745e10ab84f1a6421bb4cb5060bc90d5bdd594,https://g
 atlas,lab/h5_five/Pencil54.lean,86cc0ad0df010145629a4f94020c232f26144c27,https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/Pencil54.lean
 atlas,lab/h5_five/README.md,73652dabd4b3419932d85954cfcc48617300fe97,https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/README.md
 atlas,lab/h5_five/SHA256SUMS,5fc91d7dae3e73ee4b5a331a79d689b56346b997,https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/SHA256SUMS
-atlas,lab/h5_five/Witness70.lean,f39f4722ab5bcc8300132d507c102e2e60f2c607,https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/Witness70.lean
+atlas,lab/h5_five/Witness70.lean,0a21be60ba8383ea64e35935c0f448ccb30912aa,https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/Witness70.lean
 atlas,lab/h5_five/cross.cpp,9362a1706c20cf15c85f0fdbc0bb6a7dc642be57,https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/cross.cpp
 atlas,lab/h5_five/cross_control.cpp,fd5e93c636c1dc7dae1c23a71ee3a27155853818,https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/cross_control.cpp
 atlas,lab/h5_five/lean-toolchain,a6aff065db2882c535684f8c5bcd4f16e9a23915,https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/h5_five/lean-toolchain
@@ -5501,7 +5501,7 @@ dossier,lab/h5_five/Chart5.lean,fa745e10ab84f1a6421bb4cb5060bc90d5bdd594,https:/
 dossier,lab/h5_five/Pencil54.lean,86cc0ad0df010145629a4f94020c232f26144c27,https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/Pencil54.lean
 dossier,lab/h5_five/README.md,73652dabd4b3419932d85954cfcc48617300fe97,https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/README.md
 dossier,lab/h5_five/SHA256SUMS,5fc91d7dae3e73ee4b5a331a79d689b56346b997,https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/SHA256SUMS
-dossier,lab/h5_five/Witness70.lean,f39f4722ab5bcc8300132d507c102e2e60f2c607,https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/Witness70.lean
+dossier,lab/h5_five/Witness70.lean,0a21be60ba8383ea64e35935c0f448ccb30912aa,https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/Witness70.lean
 dossier,lab/h5_five/cross.cpp,9362a1706c20cf15c85f0fdbc0bb6a7dc642be57,https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/cross.cpp
 dossier,lab/h5_five/cross_control.cpp,fd5e93c636c1dc7dae1c23a71ee3a27155853818,https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/cross_control.cpp
 dossier,lab/h5_five/lean-toolchain,a6aff065db2882c535684f8c5bcd4f16e9a23915,https://github.com/0thernes/erdos-142-frontier-dossier/blob/9a79fe57fe9f820a6bf9f22bde6a8094e817b2ce/lab/h5_five/lean-toolchain

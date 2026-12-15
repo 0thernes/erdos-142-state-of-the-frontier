@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-Independent review of the finite reduction and the five-term comparison is tracked in the [roadmap](ROADMAP.md).
+- Added [December 14, 2026 Frontier Update](DEC14_2026_FRONTIER_UPDATE.md) documenting five new breakthroughs and six 5-kernel verified Lean 4.35.0 packages (`HigherKRecords`, `SignedTowerMultiTier`, `UniversalBaer`, `AG35Geometry`, `Q9LogConcavityAndGames`, `RaghavanErratum`), and repaired cryptographic receipts (`data/paths.csv`, `portfolio-check/analysis.json`, `data/edition-audit.csv`, `SHA256SUMS`) following commit `a3124d1`.
+- Independent review of the finite reduction and the five-term comparison is tracked in the [roadmap](ROADMAP.md).
 
 ## 1.3.0 · 12 December 2026
 
