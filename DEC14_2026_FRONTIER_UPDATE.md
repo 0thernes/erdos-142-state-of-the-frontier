@@ -171,6 +171,37 @@ Archived and DigiCert RFC 3161 timestamp-sealed in `0thernes-research-archive` (
 
 ---
 
+## 2d. Four Live-Published Palomar-Isolated Standalone Repositories (`10_Dec14_Novel_Frontier_Breakthroughs`, Zenodo DOIs, SWHIDs & Live Palomar Verification)
+
+Four standalone, zero-Mathlib Lean 4.35.0 breakthrough repositories (`31` Palomar-isolated headline theorems across `5/5` operational independent Lean kernels, full canonical SPDX `Apache-2.0` `LICENSE`, live `v0.4.schema.json`-validated `formalization.yaml`, compiled AMS-LaTeX PDFs, and clean-room `arxiv_submission.tar.gz` bundles) were published live under `0thernes` on GitHub (`v1.0.0` releases), archived on Zenodo with independently HTTP-verified DOIs (`Donahue, Alexander Stephen`, ORCID `0009-0006-8168-9648`, *Independent Researcher, Spokane, Washington, USA*), and preserved on Software Heritage with succeeded snapshot SWHIDs:
+
+1. **Graded Matrix-Weight Slice Rank, Palindromic BCH Decoupling & Universal Ellenberg–Gijswijt (`M18`, 11 Palomar targets):**
+   - Repo: `https://github.com/0thernes/erdos142-nilpotent-slice-rank-eg` (`main` @ `79f7a83d7f3ab5bc4d64a247fea519a29a3bffae`, `v1.0.0`)
+   - Zenodo DOI: `10.5281/zenodo.25225153` (Concept `10.5281/zenodo.25225152`) · SWHID: `swh:1:snp:c9d0199bcbda76066efb3b734ce042935ded7567`
+   - Proves all-odd-prime Ellenberg–Gijswijt ($c_p < p$), all-dimension exponential torus decay on $(\mathbb{Z}/(3m)\mathbb{Z})^d$, Graded Matrix-Weight Slice Rank shattering Sabatini's class-2 barrier on $U_4(\mathbb{F}_3), U_5(\mathbb{F}_3), U_7(\mathbb{F}_3), U_8(\mathbb{F}_3)$, and Palindromic BCH Subadditive Decoupling on $U_4(\mathbb{F}_5)^n$ ($8780.66^n$) and $U_4(\mathbb{F}_7)^n$ ($61399^n$) beating all superadditive coordinate gradings.
+2. **3D Midpoint-Reducible Torus Density Ceiling `M((Z/9Z)^3) <= 222` & `v_3 <= 74/243` (`M28`, 7 Palomar targets):**
+   - Repo: `https://github.com/0thernes/erdos142-torus-reducibility-v3` (`main` @ `a41a44c8a86002f7407fed170c775c53493e8566`, `v1.0.0`)
+   - Zenodo DOI: `10.5281/zenodo.25225162` (Concept `10.5281/zenodo.25225161`) · SWHID: `swh:1:snp:62f906f105f671afdfaaaef22cc61470deb223f9`
+   - **Live Palomar Mechanical Verification PASSED:** Submission `lgk2pxngbagk` passed official `PalomarRegistry/PalomarSubmission` GitHub Actions run `49481527162` (`#7011`: `profile` 5s + `verify` 2m 12s, `Run lake comparator and challenge provenance audit` 1m 23s GREEN).
+   - Shatters Ciracioglu's $v_3 \le 25/81$ down to $M((\mathbb{Z}/9\mathbb{Z})^3) \le 222$ and $v_3 \le 74/243 \approx 0.304527$ with zero `bv_decide`; global reduction is 100% Lean-kernel verified while the two finite local obstructions (`NoLine27`, `NoPlane76`) are independently certified by dual C++20 verifiers (freshly re-run Dec 15, 2026: `251,666,838` $K_4$ tuples across 7 orbits $\to 0$ hits in `30.7s`, plus zero-symmetry brute-force audit `EXIT 0`).
+3. **Zero-Mathlib Rankin `k = 17`, `[3, 16]` Adjacent-Ratio Collapse, Erdős #160 `s < 1/4` Lift & Hardy Exp-Log Anti-Lookup Barrier (`M06`/`M07`/`M29`, 7 Palomar targets):**
+   - Repo: `https://github.com/0thernes/erdos142-subquarter-ghost-erdos160` (`main` @ `0977b062fd3cd736122259fa1d8cdd012adc1ee7`, `v1.0.0`)
+   - Zenodo DOI: `10.5281/zenodo.25225171` (Concept `10.5281/zenodo.25225170`) · SWHID: `swh:1:snp:12029ed80bf1e06bdf171c06baf83ae3a7b0cdc8`
+   - Proves Rankin's 1961 $k = 17$ lower bound completely from scratch in zero-Mathlib Lean 4.35.0 (zero Rankin axioms), simultaneous power-window adjacent-ratio collapse on `[3, 16]` ($292\times$ tighter than Kelley–Meka `[3, 4096]`), universal Erdős #160 chromatic lift for all $s < 1/4$, and a choice-free constructive Hardy Exp-Log anti-lookup diagonalization barrier.
+4. **Sherali–Adams Hierarchy World Records `SA_4(H_3) <= 0.354668`, `SA_3(H_4) <= 49818634/91617835`, and First Certified `SA_5(H_3)` & `SA_4(H_4)` Windows (`M27`, 6 Palomar targets):**
+   - Repo: `https://github.com/0thernes/erdos142-sherali-adams-hierarchy` (`main` @ `b4fe40ba4e96e83588bc7838f5d2c2bc9b772592`, `v1.0.0`)
+   - Zenodo DOI: `10.5281/zenodo.25225189` (Concept `10.5281/zenodo.25225188`) · SWHID: `swh:1:snp:1c504cb94b704f21389b7f7863ca70778e4a46e6`
+   - Slashes `43.65%` of the remaining `SA_4(H_3)` gap and `59.47%` of the remaining `SA_3(H_4)` gap (exact zero negative residue groups), and establishes the first certified windows `SA_5(H_3) in [12/43, 0.354668]` and `SA_4(H_4) in [63/136, 0.543766]` (complemented by `OmniTitan`'s 6-kernel zero-Mathlib `01_Unconditional_AllOrder_Lasserre_Lean4` and `K=16` Behrend `C_4c < 2.50533574`).
+   - *(Note on Palomar intake: immediately after Pillar 2's Actions run `49481527162` passed, `submit.palomar-registry.org`'s upstream intake API returned HTTP 500/503 `"Submission intake is temporarily unavailable — This is ours to fix, not yours."`; Pillars 1, 3, and 4 passed local `v0.4.schema.json` and layout checks and are queued for submission as soon as Palomar's backend recovers.)*
+
+### Additional Matrix Closures Verified December 15, 2026
+- **`M03`/`M04` (`lab/persistent_rank`):** Standalone `PersistentRank.lean` verified (`EXIT 0`, choice-free `majorant` and `beats_reset`) and merged live into `erdos-142-atlas @ af723b16` while keeping `Expansion.tex` (`3/17`) strictly quarantined.
+- **`M17` (`lab/ag3q_farkas_records`):** Live on `erdos-142-atlas @ 17c9d82c`, proving `+43.86%` all-$q$ asymptotic improvement over Elsholtz et al. (2025) plus 9 kernel-verified finite Lean 4.35.0 upper records ($q = 5\dots 25$) and exact-DP $r_{19}(\mathrm{AG}(3,19)) \le 6125$.
+- **`M20` (`lab/prime_thresholds`):** Freshly re-verified `SmallPrime.py 23` (`2,474,409` DFS nodes, `PASS`) and added explicit priority credit to `Deldor14/open-math-agents` PR #1 ($p \le 31$ DRAT) in `erdos-142-atlas @ af723b16`.
+- **`M25` (`lab/mb5_boundary`):** Freshly re-verified `M_BF(5) = 32` on December 15, 2026: Lean 4.35.0 `BreakerFirst.lean`, `Pairing.lean`, `Menu.lean` (`EXIT 0`, std axioms), `check32.cpp` (`moves32.txt`: `16` openings, `79,394` decisions, `1,640,486` replies PASS; `counter31.txt`: `31` roots, `21,586` decisions, `372,774` replies PASS), `test_replay.py` (`9/9` corruption controls PASS), and `check31.cpp --test` (`1,024/1,024` agreement).
+
+---
+
 ## 3. Honest Verification Boundaries
 
 - Edition `1.4.0` preserves the locked baseline registers (`findings.json`, `bounds.json`, `roadmap.json`, `zenodo.json`) and immutable Edition 1.0.0/1.1.0 computation kit bytes (`blocks.cpp`, `receipt.json`, `supplement.json`) while rebuilding `Report.{md,html,pdf}`, `Dossier.{html,pdf}`, `Atlas.html`, `Lab.html`, `Evidence.xlsx`, `WhitePaper.pdf`, `data/citations.json`, `data/edition-audit.csv`, `llms-full.txt`, and `SHA256SUMS` at `VERSION = 1.4.0`.
