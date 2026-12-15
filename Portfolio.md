@@ -1,6 +1,6 @@
 # The wider 0thernes mathematics portfolio
 
-**Edition 1.3.0 · 12 December 2026**
+**Edition 1.4.0 · 15 December 2026**
 
 Public repositories of Alexander Stephen Donahue and collaborators. Comparisons, the new crosswalk and computational spot checks were prepared with AI assistance. The public repository sample predates publication of this review. The original catalogues, ledger extracts and reference positions are frozen. An archive verdict is the research team's assessment unless a separate check is described.
 
@@ -10,7 +10,7 @@ Public repositories of Alexander Stephen Donahue and collaborators. Comparisons,
 
 | Unit | Count | What was measured |
 |---|---:|---|
-| Public GitHub repositories | 119 | 30 forks excluded from the authored-project inventory. The 89 remaining include four archived predecessors and many nonresearch projects. |
+| Public GitHub repositories | 119 | 30 forks excluded from the authored-project inventory. The 89 remaining partition disjointly into 4 archived predecessors, 55 research/reference projects (grouped below), and 30 nonresearch projects; counts across rows below measure distinct units and are not additive. |
 | Frozen research archive | 71 | 42 preprint, 17 build and 12 discovery or reference entries across 64 source repositories. Seven repositories have two archive IDs. |
 | Archive ledger | 127 | Result records across 51 archive IDs. A record can contain several assertions. |
 | Curated mathematics dossiers | 120 | 38 fields, 2,782 paper entries and 1,200 mathematician entries. Repeated appearances count separately. |
@@ -72,7 +72,7 @@ The [substitution tables](https://github.com/0thernes/zero-error-torus-frontier/
 
 These 3,200 comparisons recover the exact 158-digit cardinality M in portfolio-check/receipt.json without listing the final code. Integer powers check M > 23,125³⁶ and place its 144th root between 12.344196091426841 inclusive and 12.344196091426842 exclusive. The repository's Lean statements concern independent sets and integer inequalities. Converting them to capacity bounds uses the definition above. The C₂₇ and C₃₁ constructions were left to their source reports.
 
-[Wolfram MathWorld](https://mathworld.wolfram.com/ShannonCapacity.html) explicitly credits Donahue with the C₂₅ and C₂₉ bounds. This is external acknowledgment. It establishes neither an exhaustive contemporary record search nor the exact capacities. Two maintenance findings matter for readers. Some theorem names still say “world record” for weaker results, as the [errata](https://github.com/0thernes/zero-error-torus-frontier/blob/0474bb0f092f75f8da3b93a4406f42ffc393cb90/ERRATA.md) explain. Also, all four lovasz_upper_bound fields in [witnesses.json](https://github.com/0thernes/zero-error-torus-frontier/blob/0474bb0f092f75f8da3b93a4406f42ffc393cb90/data/witnesses.json) differ from the Lovász column in Table 1 and the corrected README. For C₂₉ the file gives 14.3769007725 while the standard odd-cycle expression n cos(π/n)/(1+cos(π/n)) gives approximately 14.4573753. Use the published comparison column when measuring the remaining gap. This discrepancy leaves the conflict check intact.
+[Wolfram MathWorld](https://mathworld.wolfram.com/ShannonCapacity.html) explicitly credits Donahue with the C₂₅ and C₂₉ bounds. This is external acknowledgment. It establishes neither an exhaustive contemporary record search nor the exact capacities. Two maintenance findings matter for readers. Some theorem names still say “world record” for weaker results, as the [errata](https://github.com/0thernes/zero-error-torus-frontier/blob/0474bb0f092f75f8da3b93a4406f42ffc393cb90/ERRATA.md) explain. Also, all four lovasz_upper_bound fields in [witnesses.json](https://github.com/0thernes/zero-error-torus-frontier/blob/0474bb0f092f75f8da3b93a4406f42ffc393cb90/data/witnesses.json) differ from the Lovász column in Table 1 and the corrected README. For C₂₉ the file gives 14.3769007725 while the standard odd-cycle expression n cos(π/n)/(1+cos(π/n)) gives approximately 14.4573753. Use the published comparison column when measuring the remaining gap. This discrepancy leaves the conflict check intact. *(Edition 1.4.0 remediation note: `zero-error-torus-frontier` subsequently repaired all four `lovasz_upper_bound` entries in `data/witnesses.json` at commit `5985170`, 32/32 tests passing; the frozen v1.3.0 observation above is retained as historical audit provenance.)*
 
 ## What the four literature-response labels actually prove or propose
 

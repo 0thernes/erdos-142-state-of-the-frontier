@@ -1,6 +1,6 @@
 # What changed after the first field comparison
 
-**Edition 1.3.0 · 12 December 2026** · [Earlier edition](https://github.com/0thernes/erdos-142-state-of-the-frontier/tree/23e022e8dcaf09fef3ccd245447282ae5c0a9c30) · [Previous audit](RECHECK.md) · [Research index](PUBLIC_MAP.md)
+**Edition 1.4.0 · 15 December 2026** (incorporating 1.3.0 patch audit) · [Earlier edition](https://github.com/0thernes/erdos-142-state-of-the-frontier/tree/23e022e8dcaf09fef3ccd245447282ae5c0a9c30) · [Previous audit](RECHECK.md) · [Research index](PUBLIC_MAP.md)
 
 ## Who is ahead?
 

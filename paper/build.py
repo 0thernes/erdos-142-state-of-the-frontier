@@ -14,7 +14,8 @@ root = paper.parent
 
 def sources():
     lean = (root / "formal/Witness70.lean").read_text(encoding="utf8")
-    masks = list(map(int, re.findall(r"^\s*\| [0-3_] => (\d+)$", lean, re.M)))
+    slice_block = lean.split("def slice", 1)[1].split("def selected", 1)[0]
+    masks = list(map(int, re.findall(r"^\s*\| [0-3_] => (\d+)$", slice_block, re.M)))
     if len(masks) != 5 or sum(m.bit_count() for m in masks) != 70:
         raise ValueError("Unexpected plane encoding")
     rows = [r"\begin{tabular}{ccccc}"]

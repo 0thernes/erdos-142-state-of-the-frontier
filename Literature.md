@@ -1,6 +1,6 @@
 # Where the interval bounds stand
 
-**Literature and attribution audit · Edition 1.3.0 · 12 December 2026**
+**Literature and attribution audit · Edition 1.4.0 · 15 December 2026**
 
 Erdős problem 142 · Alexander Stephen Donahue and the 0thernes research collection · AI-assisted comparative analysis
 

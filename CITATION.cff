@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Cite the comparative edition below, then cite the original research separately for each construction or proof."
 title: "Erdős 142 — State of the frontier"
 type: software
-version: "1.3.0"
-date-released: "2026-12-12"
+version: "1.4.0"
+date-released: "2026-12-15"
 license: Apache-2.0
 authors:
   - family-names: Donahue
@@ -12,7 +12,7 @@ authors:
     orcid: "https://orcid.org/0009-0006-8168-9648"
   - name: "0thernes research collaboration"
 repository-code: "https://github.com/0thernes/erdos-142-state-of-the-frontier"
-url: "https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.3.0"
+url: "https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.4.0"
 abstract: "An AI-assisted, unrefereed assessment of the evidence for advances in progression-free sets. Includes a searchable atlas, exact finite checks and an educational lab."
 keywords:
   - additive combinatorics
@@ -31,5 +31,5 @@ preferred-citation:
     name: "0thernes research collaboration"
   year: 2026
   month: 12
-  version: "1.3.0"
-  url: "https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.3.0"
+  version: "1.4.0"
+  url: "https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.4.0"

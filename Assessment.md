@@ -1,6 +1,6 @@
 # The state of Erdős 142
 
-**12 December 2026 · Comparative research audit · Edition 1.3.0**
+**15 December 2026 · Comparative research audit · Edition 1.4.0**
 
 Research program directed by [Alexander Stephen Donahue](https://orcid.org/0009-0006-8168-9648), Independent Researcher, Spokane, Washington, with the 0thernes collaboration. This comparative edition was prepared with OpenAI Codex. Source papers retain their own authorship and credit. It is an unrefereed assessment of existing work.
 
@@ -8,7 +8,7 @@ Research program directed by [Alexander Stephen Donahue](https://orcid.org/0009-
 
 For fixed k ≥ 3, what is the largest subset of N consecutive integers without a k-term arithmetic progression? The goal is an explicit formula with vanishing relative error. This review compares construction coefficients in common units, separates finite and asymptotic statements, and traces the results to pinned evidence. The strongest finite comparison would close the line-free maximum in affine three-space over five elements at 70. The interval results quantify uniform growth but leave the power in the three-term deficit unresolved.
 
-The second edition checks both directions for **all 226 bounded-step entries**, including 47 previously missing upper checks. Its separate Lean replay covers the geometric witness, the right-progression change of coordinates and the arithmetic reduction. The exclusion still depends on executable search. The critical reading chapter tests 23 allegations against the historical paper. These evidence upgrades do not add 47 new mathematical discoveries.
+This edition checks both directions for **all 226 bounded-step entries** (compressing to 59 constant-density plateaus), including 47 previously missing upper checks added in Edition 1.1.0. Its separate Lean replay covers the geometric witness (refactored to a reflected `Bool` checker in `formal/Witness70.lean`), the right-progression change of coordinates and the arithmetic reduction. The exclusion still depends on executable search. The critical reading chapter tests 23 allegations against the historical paper. These evidence upgrades do not add 47 new mathematical discoveries.
 
 ## The shortest defensible verdict
 

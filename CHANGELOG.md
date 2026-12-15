@@ -2,8 +2,15 @@
 
 ## Unreleased
 
-- Added [December 14, 2026 Frontier Update](DEC14_2026_FRONTIER_UPDATE.md) documenting five new breakthroughs and six 5-kernel verified Lean 4.35.0 packages (`HigherKRecords`, `SignedTowerMultiTier`, `UniversalBaer`, `AG35Geometry`, `Q9LogConcavityAndGames`, `RaghavanErratum`), and repaired cryptographic receipts (`data/paths.csv`, `portfolio-check/analysis.json`, `data/edition-audit.csv`, `SHA256SUMS`) following commit `a3124d1`.
 - Independent review of the finite reduction and the five-term comparison is tracked in the [roadmap](ROADMAP.md).
+
+## 1.4.0 · 15 December 2026
+
+[Changes from 1.3.0](https://github.com/0thernes/erdos-142-state-of-the-frontier/compare/v1.3.0...v1.4.0) · [December 14–15 frontier update](DEC14_2026_FRONTIER_UPDATE.md)
+
+- Synchronized edition headers to `1.4.0` across `docs/SCHOLARLY_REVIEW.md`, `docs/PAPER_REVIEW.md`, `finite-check/README.md`, and `portfolio-check/README.md` (fixing stale `1.1.0` headers), enforced all four in `tests/contracts.py` (`version_fields`), and replaced `"The second edition"` in `Assessment.md` while pairing the 226-cell count with its 59 constant-density plateaus.
+- Recorded the five eliminated TCB holes across the companion repositories (`torus7` pure-kernel GMP proof, `remark67` pinned `v4.37.0-rc1` replay, reflected-`Bool` `Witness70.lean`, 5/5 `AG(3,5)/H_5` affine lemmas in `lab/h5_five/AffineRealization.lean`, and `leanapap-verify` `ff` axiom check), classified `ReplayBlocks.lean`/`ReplayBlocks27.lean` explicitly as executable verifiers (`partial def`), noted the `zero-error-torus-frontier` `witnesses.json` Lovász fix (`5985170`) and live Crossref Mazzotta DOI (`10.46298/cm.12763`), and noted that the four HTTP 404 draft Zenodo IDs were scrubbed from Atlas/Dossier lab PDFs and the Atlas `v0.27.0` white paper while preserving the 35 historical rows in `data/zenodo.json`.
+- Extended [DEC14_2026_FRONTIER_UPDATE.md](DEC14_2026_FRONTIER_UPDATE.md) with Breakthrough Suites 1 and 2 (`erdos-142-uniform-doubling-k` all-$k$ uniform doubling & Cantor packing; `erdos-142-planar-notch-obstruction` all-$\beta \in (1/12, 1/8]$ outer-measure obstruction over Mathlib $\mathbb{R}^2$), alongside the five December 14 beyond-frontier breakthroughs, and rebuilt `Report.{md,html,pdf}`, `Dossier.{html,pdf}`, `Atlas.html`, `Lab.html`, `Evidence.xlsx`, `WhitePaper.pdf`, `data/citations.json`, `data/edition-audit.csv`, `llms-full.txt`, and `SHA256SUMS`.
 
 ## 1.3.0 · 12 December 2026
 

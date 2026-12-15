@@ -1,6 +1,6 @@
 # Finite frontiers and what actually moved
 
-**Comparative audit · Edition 1.3.0 · 12 December 2026 · AI-assisted, unrefereed**
+**Comparative audit · Edition 1.4.0 · 15 December 2026 · AI-assisted, unrefereed**
 
 The strongest direct comparison in this audit is a problem on **125 points**. In three-dimensional affine space over the field with five elements, the project reports a maximum line-free set of **70**. The published interval was 70–73. A December preprint had lowered the ceiling to 72. The new upper argument would eliminate the remaining two possibilities. The numerical witness of size 70 was already known. A separate prime-length result addresses a published conjecture, and a separate family of bounded-step problems admits an unusually broad numerical comparison. These results have different definitions and require different proofs.
 
@@ -135,7 +135,7 @@ For each of the 59 runs the audit checked a periodic lower construction at the l
 | 4 | 27–34 | 2/5 | 32 | 20 / 34 | [D = 27](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/cutoff27-34) |
 | 7 | 8 | 31/42 | 241 | 36 / 41 | [Independent state search for CP20B3](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/v023_frontier_chain) |
 
-The nine certificate files contain 1,617,219 checkpoint rows. This audit visited 16,297,928,166 nodes, including repeats, with 2,256,738 successful endpoint lookups. Three of the files supply redundant checks at D = 24, 25 and 26. Since f decreases weakly with D, the check at 23 already gives the needed upper bound through 26. Each displayed finite witness reaches its stated ceiling and remains legal through the last D in its row.
+The nine certificate files contain 1,617,219 checkpoint rows. This audit visited 16,297,928,166 nodes, including repeats, with 2,256,738 successful endpoint lookups. Three of the files supply redundant checks at D = 24, 25 and 26. Since f decreases weakly with D, the check at 23 already gives the needed upper bound through 26. Each displayed finite witness reaches its stated ceiling and remains legal through the last D in its row. Note on scope: in the companion Atlas (`v0.27.0`), `lab/cutoff22-future/ReplayBlocks.lean` and `lab/cutoff27-34/ReplayBlocks27.lean` are explicitly documented as **executable verifiers (`partial def`)** rather than kernel-proved theorems, while the pure-kernel `AG(3,5)/H_5` affine-realization lemmas (`lab/h5_five/AffineRealization.lean`) and reflected-`Bool` `Witness70.lean` are verified strictly in Lean's kernel.
 
 For seven terms and step at most eight, the oldest relevant position lies 48 places behind a prospective endpoint. For a given step, any past site separated from the present by a missing site along its progression cannot participate in a new forbidden progression of that step. Retain a past site if some step still needs it. The independent program reached 11,645,908 states. A separate scan of all 14,672,373 permitted outgoing transitions confirmed that no successor required a larger allowance. The word consisting of five copies of 1111110 followed by 111111 has score 42·36 − 31·41 = 241.
 

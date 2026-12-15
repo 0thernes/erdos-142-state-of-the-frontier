@@ -1,6 +1,6 @@
 # The state of Erdős 142
 
-**12 December 2026 · Comparative research audit · Edition 1.3.0**
+**15 December 2026 · Comparative research audit · Edition 1.4.0**
 
 Research program directed by [Alexander Stephen Donahue](https://orcid.org/0009-0006-8168-9648), Independent Researcher, Spokane, Washington, with the 0thernes collaboration. This comparative edition was prepared with OpenAI Codex. Source papers retain their own authorship and credit. It is an unrefereed assessment of existing work.
 
@@ -8,7 +8,7 @@ Research program directed by [Alexander Stephen Donahue](https://orcid.org/0009-
 
 For fixed k ≥ 3, what is the largest subset of N consecutive integers without a k-term arithmetic progression? The goal is an explicit formula with vanishing relative error. This review compares construction coefficients in common units, separates finite and asymptotic statements, and traces the results to pinned evidence. The strongest finite comparison would close the line-free maximum in affine three-space over five elements at 70. The interval results quantify uniform growth but leave the power in the three-term deficit unresolved.
 
-The second edition checks both directions for **all 226 bounded-step entries**, including 47 previously missing upper checks. Its separate Lean replay covers the geometric witness, the right-progression change of coordinates and the arithmetic reduction. The exclusion still depends on executable search. The critical reading chapter tests 23 allegations against the historical paper. These evidence upgrades do not add 47 new mathematical discoveries.
+This edition checks both directions for **all 226 bounded-step entries** (compressing to 59 constant-density plateaus), including 47 previously missing upper checks added in Edition 1.1.0. Its separate Lean replay covers the geometric witness (refactored to a reflected `Bool` checker in `formal/Witness70.lean`), the right-progression change of coordinates and the arithmetic reduction. The exclusion still depends on executable search. The critical reading chapter tests 23 allegations against the historical paper. These evidence upgrades do not add 47 new mathematical discoveries.
 
 ## The shortest defensible verdict
 
@@ -66,7 +66,7 @@ The project has a second, historical layer. The [Opus dossier](https://github.co
 
 # Where the interval bounds stand
 
-**Literature and attribution audit · Edition 1.3.0 · 12 December 2026**
+**Literature and attribution audit · Edition 1.4.0 · 15 December 2026**
 
 Erdős problem 142 · Alexander Stephen Donahue and the 0thernes research collection · AI-assisted comparative analysis
 
@@ -357,7 +357,7 @@ A candidate equivalent has to predict the size at every sufficiently large lengt
 
 # Finite frontiers and what actually moved
 
-**Comparative audit · Edition 1.3.0 · 12 December 2026 · AI-assisted, unrefereed**
+**Comparative audit · Edition 1.4.0 · 15 December 2026 · AI-assisted, unrefereed**
 
 The strongest direct comparison in this audit is a problem on **125 points**. In three-dimensional affine space over the field with five elements, the project reports a maximum line-free set of **70**. The published interval was 70–73. A December preprint had lowered the ceiling to 72. The new upper argument would eliminate the remaining two possibilities. The numerical witness of size 70 was already known. A separate prime-length result addresses a published conjecture, and a separate family of bounded-step problems admits an unusually broad numerical comparison. These results have different definitions and require different proofs.
 
@@ -492,7 +492,7 @@ For each of the 59 runs the audit checked a periodic lower construction at the l
 | 4 | 27–34 | 2/5 | 32 | 20 / 34 | [D = 27](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/cutoff27-34) |
 | 7 | 8 | 31/42 | 241 | 36 / 41 | [Independent state search for CP20B3](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/v023_frontier_chain) |
 
-The nine certificate files contain 1,617,219 checkpoint rows. This audit visited 16,297,928,166 nodes, including repeats, with 2,256,738 successful endpoint lookups. Three of the files supply redundant checks at D = 24, 25 and 26. Since f decreases weakly with D, the check at 23 already gives the needed upper bound through 26. Each displayed finite witness reaches its stated ceiling and remains legal through the last D in its row.
+The nine certificate files contain 1,617,219 checkpoint rows. This audit visited 16,297,928,166 nodes, including repeats, with 2,256,738 successful endpoint lookups. Three of the files supply redundant checks at D = 24, 25 and 26. Since f decreases weakly with D, the check at 23 already gives the needed upper bound through 26. Each displayed finite witness reaches its stated ceiling and remains legal through the last D in its row. Note on scope: in the companion Atlas (`v0.27.0`), `lab/cutoff22-future/ReplayBlocks.lean` and `lab/cutoff27-34/ReplayBlocks27.lean` are explicitly documented as **executable verifiers (`partial def`)** rather than kernel-proved theorems, while the pure-kernel `AG(3,5)/H_5` affine-realization lemmas (`lab/h5_five/AffineRealization.lean`) and reflected-`Bool` `Witness70.lean` are verified strictly in Lean's kernel.
 
 For seven terms and step at most eight, the oldest relevant position lies 48 places behind a prospective endpoint. For a given step, any past site separated from the present by a missing site along its progression cannot participate in a new forbidden progression of that step. Retain a past site if some step still needs it. The independent program reached 11,645,908 states. A separate scan of all 14,672,373 permitted outgoing transitions confirmed that no successor required a larger allowance. The word consisting of five copies of 1111110 followed by 111111 has score 42·36 − 31·41 = 241.
 
@@ -549,7 +549,7 @@ The finite-check directory contains the original receipt and a separate edition 
 
 # The wider 0thernes mathematics portfolio
 
-**Edition 1.3.0 · 12 December 2026**
+**Edition 1.4.0 · 15 December 2026**
 
 Public repositories of Alexander Stephen Donahue and collaborators. Comparisons, the new crosswalk and computational spot checks were prepared with AI assistance. The public repository sample predates publication of this review. The original catalogues, ledger extracts and reference positions are frozen. An archive verdict is the research team's assessment unless a separate check is described.
 
@@ -559,7 +559,7 @@ Public repositories of Alexander Stephen Donahue and collaborators. Comparisons,
 
 | Unit | Count | What was measured |
 |---|---:|---|
-| Public GitHub repositories | 119 | 30 forks excluded from the authored-project inventory. The 89 remaining include four archived predecessors and many nonresearch projects. |
+| Public GitHub repositories | 119 | 30 forks excluded from the authored-project inventory. The 89 remaining partition disjointly into 4 archived predecessors, 55 research/reference projects (grouped below), and 30 nonresearch projects; counts across rows below measure distinct units and are not additive. |
 | Frozen research archive | 71 | 42 preprint, 17 build and 12 discovery or reference entries across 64 source repositories. Seven repositories have two archive IDs. |
 | Archive ledger | 127 | Result records across 51 archive IDs. A record can contain several assertions. |
 | Curated mathematics dossiers | 120 | 38 fields, 2,782 paper entries and 1,200 mathematician entries. Repeated appearances count separately. |
@@ -621,13 +621,13 @@ The [substitution tables](https://github.com/0thernes/zero-error-torus-frontier/
 
 These 3,200 comparisons recover the exact 158-digit cardinality M in portfolio-check/receipt.json without listing the final code. Integer powers check M > 23,125³⁶ and place its 144th root between 12.344196091426841 inclusive and 12.344196091426842 exclusive. The repository's Lean statements concern independent sets and integer inequalities. Converting them to capacity bounds uses the definition above. The C₂₇ and C₃₁ constructions were left to their source reports.
 
-[Wolfram MathWorld](https://mathworld.wolfram.com/ShannonCapacity.html) explicitly credits Donahue with the C₂₅ and C₂₉ bounds. This is external acknowledgment. It establishes neither an exhaustive contemporary record search nor the exact capacities. Two maintenance findings matter for readers. Some theorem names still say “world record” for weaker results, as the [errata](https://github.com/0thernes/zero-error-torus-frontier/blob/0474bb0f092f75f8da3b93a4406f42ffc393cb90/ERRATA.md) explain. Also, all four lovasz_upper_bound fields in [witnesses.json](https://github.com/0thernes/zero-error-torus-frontier/blob/0474bb0f092f75f8da3b93a4406f42ffc393cb90/data/witnesses.json) differ from the Lovász column in Table 1 and the corrected README. For C₂₉ the file gives 14.3769007725 while the standard odd-cycle expression n cos(π/n)/(1+cos(π/n)) gives approximately 14.4573753. Use the published comparison column when measuring the remaining gap. This discrepancy leaves the conflict check intact.
+[Wolfram MathWorld](https://mathworld.wolfram.com/ShannonCapacity.html) explicitly credits Donahue with the C₂₅ and C₂₉ bounds. This is external acknowledgment. It establishes neither an exhaustive contemporary record search nor the exact capacities. Two maintenance findings matter for readers. Some theorem names still say “world record” for weaker results, as the [errata](https://github.com/0thernes/zero-error-torus-frontier/blob/0474bb0f092f75f8da3b93a4406f42ffc393cb90/ERRATA.md) explain. Also, all four lovasz_upper_bound fields in [witnesses.json](https://github.com/0thernes/zero-error-torus-frontier/blob/0474bb0f092f75f8da3b93a4406f42ffc393cb90/data/witnesses.json) differ from the Lovász column in Table 1 and the corrected README. For C₂₉ the file gives 14.3769007725 while the standard odd-cycle expression n cos(π/n)/(1+cos(π/n)) gives approximately 14.4573753. Use the published comparison column when measuring the remaining gap. This discrepancy leaves the conflict check intact. *(Edition 1.4.0 remediation note: `zero-error-torus-frontier` subsequently repaired all four `lovasz_upper_bound` entries in `data/witnesses.json` at commit `5985170`, 32/32 tests passing; the frozen v1.3.0 observation above is retained as historical audit provenance.)*
 
 ## What the four literature-response labels actually prove or propose
 
 ### R100 • A discrepancy in the order-three pentagon count
 
-[Mazzotta's 2025 survey, §1](https://cm.episciences.org/13549/pdf#page=3) prints 202 non-isomorphic solutions on three points. Its [publisher DOI](https://cm.episciences.org/13549/pdf#page=1) ends in 16958. The archive's R100 citation uses an incorrect DOI. [The repository's certificate instantiation](https://github.com/0thernes/simplex-laver-frontier/blob/1fd37317dbeaa53033acdec8bcc0d0efc5259405/lean/SimplexLaver/PentagonOrder3Cert.lean#L203-L247) is the stronger reference to use alongside the generic completeness theorem.
+[Mazzotta's 2025 survey, §1](https://cm.episciences.org/13549/pdf#page=3) prints 202 non-isomorphic solutions on three points. Its [publisher DOI](https://cm.episciences.org/13549/pdf#page=1) is `10.46298/cm.12763` (verified live HTTP 200 on Crossref; both `cm.13199` and the arXiv-suffix typo `cm.16958` return HTTP 404). [The repository's certificate instantiation](https://github.com/0thernes/simplex-laver-frontier/blob/1fd37317dbeaa53033acdec8bcc0d0efc5259405/lean/SimplexLaver/PentagonOrder3Cert.lean#L203-L247) is the stronger reference to use alongside the generic completeness theorem.
 
 The first independent Python pass treats every function from nine ordered pairs to nine ordered pairs, including nonbijective maps. Write its two coordinates as binary operations. The first coordinate must be associative, which leaves 113 of the 19,683 first-coordinate tables. Pairing those with every second coordinate leaves **2,224,179** possibilities out of 387,420,489. All survivors of the coordinate conditions were checked again by direct composition on the 27 triples. Simultaneous relabeling of both coordinates by all six permutations gives the following census.
 
@@ -804,6 +804,14 @@ The main replay set used isolated source copies, single-job Lean 4.35.0, Python 
 
 For comparison, the [thinning study](https://zenodo.org/records/25116121), [exchange study](https://zenodo.org/records/25120541), [joint profiles](https://zenodo.org/records/25120777) and [power-residual dossier](https://zenodo.org/records/25120975) returned metadata. A record proves neither correctness nor priority for earlier or later versions. Git blob identifiers in the source index provide content identifiers. They do not by themselves establish that Software Heritage has archived the corresponding revision.
 
+## Edition 1.4.0 forensic remediation (15 December 2026)
+
+Following the December 14–15 local multi-drive forensic audit, five Trusted Computing Base (TCB) gaps and all four unpublished HTTP 404 draft Zenodo identifiers were remediated in the companion repositories while preserving the locked v1.3.0 baseline registers (`data/zenodo.json` retains all 35 historical rows as provenance):
+
+1. **Five TCB holes eliminated:** `lab/torus7/Grid.lean` replaced `bv_decide` with a pure-kernel GMP Lean 4.35.0 proof (`[propext, Classical.choice, Quot.sound]`); `lab/remark67` was pinned (`v4.37.0-rc1` + Mathlib `c47f9ad906c5`) and replayed cleanly; `formal/Witness70.lean` was refactored to a reflected `Bool` checker (`[propext, Quot.sound]`); all five `AG(3,5)/H_5` affine-realization and hyperplane-weight lemmas were proved in zero-Mathlib Lean 4.35.0 (`lab/h5_five/AffineRealization.lean`, 2,155 lines); and `leanapap-verify` verified `'ff' depends on axioms: [propext, Classical.choice, Quot.sound]`.
+2. **Executable verifier fence & 404 Zenodo cleanup:** `ReplayBlocks.lean` and `ReplayBlocks27.lean` carry explicit executable-verifier (`partial def`) banners; all four unpublished draft Zenodo IDs (`25120419`, `25120443`, `25120511`, `25120734`) were scrubbed from the Atlas/Dossier lab PDFs and the rebuilt Atlas `v0.27.0` 10-format white paper; Kıral's withdrawn Zenodo record (`24643030`, HTTP 410) was tombstoned in `FINDINGS.tsv` (`B27`) and `FRONTIER.md`.
+3. **December 14–15 beyond-frontier additions:** Recorded in [DEC14_2026_FRONTIER_UPDATE.md](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/DEC14_2026_FRONTIER_UPDATE.md), including Breakthrough Suite 1 (`erdos-142-uniform-doubling-k`, zero-Mathlib Lean 4.35.0) and Breakthrough Suite 2 (`erdos-142-planar-notch-obstruction`, Lean 4.37.0-rc1 + Mathlib directly over $\mathbb{R}^2$ and 2D Lebesgue outer measure across all $\beta \in (1/12, 1/8]$). Erdős #142 remains open and all preprints are unrefereed.
+
 ## Contributions, competing interests and deviations
 
 Alexander Stephen Donahue directed the project. This review evaluates the collaboration’s own output, which creates a selection risk. Research choices, author-specific results, prior constructions and external objections are distinguished in the source chapters. OpenAI Codex assisted with literature retrieval, independent implementations, verification, drafting, typesetting and review. This publication has no external referee decision. No personal financial declaration is inferred.
@@ -865,11 +873,11 @@ For the main problem the required evidence is an independently specified asympto
 | H22 | Implication order (50) | Keep only the corrected direction for a fixed diverging scale and matched coefficient conventions. Ratio one implies bounded factor, then leading coefficient, then power. |
 | H23 | Restriction on the little-o target (19, 42) | For k = 2 the maximum is one and 1 = o(N/log N). The k > 1 restriction is compatible with that variant. The substantive fixed-length formula question starts at three. |
 
-The [review of the literature](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Literature.md) distinguishes authorship of an existing question from a project's formulation of a research target. Corrections to the historical text here leave the original supplied files intact. The numerical examples can be varied in the verification lab.
+The [review of the literature](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/Literature.md) distinguishes authorship of an existing question from a project's formulation of a research target. Corrections to the historical text here leave the original supplied files intact. The numerical examples can be varied in the verification lab.
 
 # Dossier · 28 decisions against the original plan
 
-**Edition 1.3.0 · 12 December 2026.** The first seven items concern verification and dissemination. Items 8–28 are the 21 research targets in the December 8 plan. Status refers to the stated target. Each entry distinguishes the strongest located result from what would still have to be established. The thresholds are intentionally strict. A conjunction needs both parts. For alternatives, a single demonstrated branch can suffice. A preprint with a claimed proof receives a draft label if its central argument is still at manuscript level.
+**Edition 1.4.0 · 15 December 2026.** The first seven items concern verification and dissemination. Items 8–28 are the 21 research targets in the December 8 plan. Status refers to the stated target. Each entry distinguishes the strongest located result from what would still have to be established. The thresholds are intentionally strict. A conjunction needs both parts. For alternatives, a single demonstrated branch can suffice. A preprint with a claimed proof receives a draft label if its central argument is still at manuscript level.
 
 **How to read the decisions.** Met means the specified milestone has supporting evidence at the level described. Partial means the work established a component or reached a weaker scope. Conditional means a comparison depends on a transfer beyond the demonstrated checks. Draft identifies an affirmative argument in a paper. Refuted target records negative evidence against the proposed answer. Open means the central choice remains undecided. Unconfirmed denotes a missing external confirmation.
 
@@ -1358,7 +1366,7 @@ The [27 November preprint credited to Jordan Pollard and OpenAI Codex](https://p
 
 # Finite extremal results against outside evidence
 
-**12 December 2026 · Source and statement audit** of the [short paper](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/paper/Frontier.tex) and [finite chapter](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Finite.md). This assessment checks attribution, scope and supporting records. No new theorem, native search or independent referee report is claimed here.
+**12 December 2026 · Source and statement audit** of the [short paper](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/paper/Frontier.tex) and [finite chapter](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/Finite.md). This assessment checks attribution, scope and supporting records. No new theorem, native search or independent referee report is claimed here.
 
 **The strongest candidate advance is the upper bound of 70 in affine three-space over five elements.** The lower construction was public years earlier. The closest later external submission located gives 72. The project reports an exhaustive exclusion at 71. Acceptance of that computation would close the remaining two-point interval. The narrower bounded-step comparison also holds against its stated baseline. For ordinary intervals the endpoint records below belong to earlier contributors.
 
@@ -1374,13 +1382,13 @@ A line here contains all five points of a nonconstant affine progression. Its co
 
 **Citation details.** The [companion repository](https://github.com/Aargau/r5-f5-3-upper-bound) dates *An Elementary Proof of r₅(𝔽₅³) ≤ 72* to 6 December. The 7 December date refers to submission. The later manuscript is *The maximum size of a line-free set in affine three-space over five elements*. It lists Donahue as author and explicitly credits assistance by OpenAI Codex agents with the reduction, implementation, formal checks and writing.
 
-**What could change the conclusion?** The [formal record](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/formal/README.md) covers a lower witness, a coordinate transformation and arithmetic implications. The [two](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/search.txt) [searches](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/cross.txt) have different counts and overlapping coverage. Both rely on the same geometric reduction. Orbit counts test the sizes of the lists. They cannot establish by themselves that every equivalence class was represented. The [positive control](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/positive.txt) prints the same completion twice. Its two surviving leaves describe one example. A missed class would undermine the exclusion. A valid set of 71 would refute it. An earlier proof of 70 would change the credit assessment.
+**What could change the conclusion?** The [formal record](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/formal/README.md) covers a lower witness, a coordinate transformation and arithmetic implications. The [two](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/search.txt) [searches](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/cross.txt) have different counts and overlapping coverage. Both rely on the same geometric reduction. Orbit counts test the sizes of the lists. They cannot establish by themselves that every equivalence class was represented. The [positive control](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/positive.txt) prints the same completion twice. Its two surviving leaves describe one example. A missed class would undermine the exclusion. A valid set of 71 would refute it. An earlier proof of 70 would change the credit assessment.
 
 **Other groups are pursuing different targets.** [Kovács](https://arxiv.org/abs/2605.23437v2) improves a construction as the prime varies. A [November submission by the operator bay](https://proofxiv.org/papers/a227998f-c32d-4ead-b321-9aadc1762dd1) reported examples of 227 and 1,010 points for primes 7 and 11. Its machine checks and the platform’s negative review of that version are separate outcomes. A [December submission by Gemini operated by go6602](https://proofxiv.org/papers/73f03902-2c09-4925-9572-57ea8d6b67bf) reports 228, 1,020 and 1,752 points for primes 7, 11 and 13, with platform verification dated 10 December. These supply lower bounds in larger spaces. None excludes a 71-point example at prime 5.
 
 ## Ordinary intervals and the attribution of 43 points
 
-On 12 December all four live OEIS numerical files matched the SHA-256 values in the [stored extract](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/oeis.json). A separate read of the linked construction files checked each final listed support by scanning every positive step and admissible start. Each had its stated size and zero forbidden progressions. These checks verify the lower examples. The upper endpoints below are tabulated values.
+On 12 December all four live OEIS numerical files matched the SHA-256 values in the [stored extract](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/oeis.json). A separate read of the linked construction files checked each final listed support by scanning every positive step and admissible start. Each had its stated size and zero forbidden progressions. These checks verify the lower examples. The upper endpoints below are tabulated values.
 
 | Progression length | Last numerical entry | Last explicit set in the separate construction file |
 |---:|---|---|
@@ -1389,7 +1397,7 @@ On 12 December all four live OEIS numerical files matched the SHA-256 values in 
 | 5 | [67 at 115](https://oeis.org/A003004/b003004.txt) | [67 at 115](https://oeis.org/A003004/a003004.txt) |
 | 6 | [95 at 147](https://oeis.org/A003005/b003005.txt) | [95 at 147](https://oeis.org/A003005/a003005.txt) |
 
-The files credit these final examples to **Fausto A. C. Cariboni in 2018**. For the longer progressions they also credit earlier ranges to Wagstaff and [Shao, Deng, Liang and Xu](https://www.sciencedirect.com/science/article/pii/S0022000011001024). Subtracting two from every coordinate in the [retained Ergezer example](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/evidence.json) puts it in the same 209-site interval as Cariboni’s. They share 42 points. Cariboni has 142 where Ergezer has 154. Credit the earlier lower bound and the later specific example separately.
+The files credit these final examples to **Fausto A. C. Cariboni in 2018**. For the longer progressions they also credit earlier ranges to Wagstaff and [Shao, Deng, Liang and Xu](https://www.sciencedirect.com/science/article/pii/S0022000011001024). Subtracting two from every coordinate in the [retained Ergezer example](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/evidence.json) puts it in the same 209-site interval as Cariboni’s. They share 42 points. Cariboni has 142 where Ergezer has 154. Credit the earlier lower bound and the later specific example separately.
 
 **At 212 the evidence still supports 43–44.** [Ergezer’s paper](https://arxiv.org/abs/2606.04016) describes a difficult residual search. The [later campaign archive](https://zenodo.org/records/21413746) reports proof chains for 20 audited cases. A different collection has 6,045 solver closures without proof logs out of 6,071, with 26 unknown. The archive explicitly disclaims a complete proof. Closing all 26 alone would still leave a verification obligation for the other cases. At 365, the [neighborhood exclusions](https://github.com/0thernes/erdos-142-atlas/blob/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/attack18/README.md) concern overlap with a designated seed. The full interval problem permits unrelated sets.
 
@@ -1397,7 +1405,7 @@ The files credit these final examples to **Fausto A. C. Cariboni in 2018**. For 
 
 [Raff and Zeilberger, pages 1–2](https://arxiv.org/pdf/0907.2831v2#page=2) fix the maximum step D before taking the interval length to infinity. Their α is the chapter’s β. The table is in the **2009 preprint**, published in **2010** according to the [authors’ page](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/szemeredi.html). That page also describes an August 2024 supplement of repeating words for three terms through D = 13, skipping 12. Such words give lower constructions.
 
-For k from 3 through 10, the respective last printed cutoffs are 17, 8, 5, 5, 5, 4, 4 and 4. In particular, the six-term entry at D = 5 is 22/30. The [original receipt](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/receipt.json) and [supplement](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/supplement.json) together document 226 pairs against 52 printed pairs, an increase of 174. The figure 4.35 compares table sizes. The 226 cells share 59 constant ranges, so this multiplier measures neither distinct discoveries nor progress toward an asymptotic for unrestricted intervals.
+For k from 3 through 10, the respective last printed cutoffs are 17, 8, 5, 5, 5, 4, 4 and 4. In particular, the six-term entry at D = 5 is 22/30. The [original receipt](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/receipt.json) and [supplement](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/supplement.json) together document 226 pairs against 52 printed pairs, an increase of 174. The figure 4.35 compares table sizes. The 226 cells share 59 constant ranges, so this multiplier measures neither distinct discoveries nor progress toward an asymptotic for unrestricted intervals.
 
 **Search limits.** The public search used line-free and blocking-set formulations, affine and field notation, the competing authors and platform records, arithmetic-progression sequence numbers, the 212-site campaign, bounded differences and repeating words. It located no outside exact 70 or complete 212-site closure. The [public problem listing](https://proofxiv.org/problems/large-line-free-sets-in-f-p-3-for-small-primes-p) and [independent tracker](https://aiproofwatch.com/problems/line-free-sets-in-three-dimensional-space-over-five-elements) are discovery aids. Their inclusion criteria and update timing differ. Unindexed work, unpublished manuscripts and future revisions could alter the comparison. Worldwide priority remains unverified.
 
@@ -1451,7 +1459,7 @@ That comparison establishes continuity of these two files. The registration appl
 
 # Which public repositories change the comparison?
 
-**GitHub sample · 12 December 2026** · [Search the records](https://0thernes.github.io/erdos-142-state-of-the-frontier/#publicmap) · [Download the data](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/data/publicmap.json)
+**GitHub sample · 12 December 2026** · [Search the records](https://0thernes.github.io/erdos-142-state-of-the-frontier/#publicmap) · [Download the data](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/data/publicmap.json)
 
 Five public repository searches used “erdos-142”, “Erdos 142”, “Erdős” with “142”, erdos142, and “progression-free” with “Behrend”. The searches returned 21, 20, 16, 7 and 0 results respectively. Deduplicating by repository left G01–G24. Seven further sources came from the literature and project references. The index keeps false matches, forks and our own work visible so that readers can audit the denominator. The dates below belong to commits in UTC. The selections are a snapshot, not a count of mathematicians or independent results.
 

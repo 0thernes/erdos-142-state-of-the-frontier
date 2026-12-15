@@ -4,6 +4,7 @@ This is a dated research edition. [The 28-item dossier](Dossier.md) measures the
 
 ## Now
 
+- [Edition 1.4.0](DEC14_2026_FRONTIER_UPDATE.md) completes the December 14–15 forensic remediation (synchronizing auxiliary edition headers and guarding them in `tests/contracts.py`, recording five eliminated TCB holes and scrubbed 404 Zenodo lab PDFs) and logs the December 14–15 beyond-frontier breakthroughs, including Breakthrough Suites 1 and 2.
 - [Edition 1.3.0](docs/PATCH_AUDIT.md) separates public projects from results and repairs the affected comparison records.
 - [Edition 1.2.0](docs/RECHECK.md) updates competing claims, resolves citation and navigation defects, and adds a thirty-question review.
 - [Release integrity](https://github.com/0thernes/erdos-142-state-of-the-frontier/issues/1) closed after the 1.1.0 publication, attribution and clean-download tests.

@@ -1068,51 +1068,55 @@
   "result": "200"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Finite.md",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/DEC14_2026_FRONTIER_UPDATE.md",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/Literature.md",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/Finite.md",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/data/publicmap.json",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/Literature.md",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/cross.txt",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/data/publicmap.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/evidence.json",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/cross.txt",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/oeis.json",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/evidence.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/positive.txt",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/oeis.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/receipt.json",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/positive.txt",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/search.txt",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/receipt.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/finite-check/supplement.json",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/search.txt",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/formal/README.md",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/finite-check/supplement.json",
   "result": "Edition path"
  },
  {
-  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.3.0/paper/Frontier.tex",
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/formal/README.md",
+  "result": "Edition path"
+ },
+ {
+  "url": "https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/v1.4.0/paper/Frontier.tex",
   "result": "Edition path"
  },
  {

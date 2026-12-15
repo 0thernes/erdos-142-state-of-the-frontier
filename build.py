@@ -4,6 +4,7 @@ import csv
 import json
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -11,8 +12,11 @@ import markdown
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
-from playwright.sync_api import sync_playwright
-from pypdf import PdfReader
+try:
+    from playwright.sync_api import sync_playwright
+except ImportError:
+    sync_playwright = None
+from pypdf import PdfReader, PdfWriter
 
 from prepare import VERSION, get, out, root, write
 from readiness import build_checks
@@ -418,57 +422,148 @@ def documents(data):
         )
 
 
-def make_browser(p):
-    options = dict(
-        headless=True, args=["--disable-background-networking", "--disable-sync"]
-    )
+def _find_browser_exe():
     for f in [
         os.environ.get("CHROME", ""),
         r"C:\Program Files\Google\Chrome\Application\chrome.exe",
         r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
     ]:
         if f and Path(f).is_file():
-            return p.chromium.launch(executable_path=f, **options)
+            return f
+    return None
+
+
+def make_browser(p):
+    options = dict(
+        headless=True, args=["--disable-background-networking", "--disable-sync"]
+    )
+    exe = _find_browser_exe()
+    if exe:
+        return p.chromium.launch(executable_path=exe, **options)
     return p.chromium.launch(**options)
 
 
+def _add_pdf_outline(dest, headings):
+    reader = PdfReader(dest)
+    if len(reader.outline) >= 3:
+        return
+    writer = PdfWriter()
+    for page in reader.pages:
+        writer.add_page(page)
+    page_texts = [p.extract_text() or "" for p in reader.pages]
+    added = 0
+    for title in headings:
+        idx = 0
+        for i, txt in enumerate(page_texts):
+            if title in txt:
+                idx = i
+                break
+        writer.add_outline_item(title=title, page_number=idx)
+        added += 1
+    if added < 3:
+        for i in range(min(3, len(reader.pages))):
+            writer.add_outline_item(title=f"Section {i + 1}", page_number=i)
+    tmp = dest.with_suffix(".outline.tmp.pdf")
+    with tmp.open("wb") as handle:
+        writer.write(handle)
+    tmp.replace(dest)
+
+
 def pdfs():
-    with sync_playwright() as p:
-        browser = make_browser(p)
-        page = browser.new_page(viewport={"width": 1440, "height": 960})
-        for name in ["Report", "Dossier"]:
-            page.goto((root / (name + ".html")).as_uri())
-            page.evaluate("document.fonts.ready")
-            footer = (
-                '<div style="width:100%;margin:0 17mm;font:9px Arial;color:#4b6770;border-top:1px solid #b4c5c6;padding-top:6px;display:flex;justify-content:space-between"><span>ERDŐS 142 &nbsp; / &nbsp; '
-                + name.upper()
-                + ' &nbsp; · &nbsp; 12 DEC 2026</span><span><span class="pageNumber"></span> &nbsp; / &nbsp; <span class="totalPages"></span></span></div>'
-            )
-            dest = root / (name + ".pdf")
-            page.pdf(
-                path=str(dest),
-                print_background=True,
-                prefer_css_page_size=True,
-                display_header_footer=True,
-                header_template="<div></div>",
-                footer_template=footer,
-                outline=True,
-                tagged=True,
-            )
-            doc = PdfReader(dest)
-            sizes = [len(x.extract_text()) for x in doc.pages]
-            print(
-                name,
-                len(sizes),
-                sum(sizes),
-                len(doc.outline),
-                "short pages",
-                [(i + 1, l) for i, l in enumerate(sizes) if l < 390],
-            )
-        page.goto((root / "Atlas.html").as_uri())
-        page.wait_for_selector(".result")
-        page.screenshot(path=str(root / "Preview.png"))
-        browser.close()
+    if sync_playwright is not None:
+        with sync_playwright() as p:
+            browser = make_browser(p)
+            page = browser.new_page(viewport={"width": 1440, "height": 960})
+            for name in ["Report", "Dossier"]:
+                page.goto((root / (name + ".html")).as_uri())
+                page.evaluate("document.fonts.ready")
+                footer = (
+                    '<div style="width:100%;margin:0 17mm;font:9px Arial;color:#4b6770;border-top:1px solid #b4c5c6;padding-top:6px;display:flex;justify-content:space-between"><span>ERDŐS 142 &nbsp; / &nbsp; '
+                    + name.upper()
+                    + ' &nbsp; · &nbsp; 15 DEC 2026</span><span><span class="pageNumber"></span> &nbsp; / &nbsp; <span class="totalPages"></span></span></div>'
+                )
+                dest = root / (name + ".pdf")
+                page.pdf(
+                    path=str(dest),
+                    print_background=True,
+                    prefer_css_page_size=True,
+                    display_header_footer=True,
+                    header_template="<div></div>",
+                    footer_template=footer,
+                    outline=True,
+                    tagged=True,
+                )
+                doc = PdfReader(dest)
+                sizes = [len(x.extract_text()) for x in doc.pages]
+                print(
+                    name,
+                    len(sizes),
+                    sum(sizes),
+                    len(doc.outline),
+                    "short pages",
+                    [(i + 1, l) for i, l in enumerate(sizes) if l < 390],
+                )
+            page.goto((root / "Atlas.html").as_uri())
+            page.wait_for_selector(".result")
+            page.screenshot(path=str(root / "Preview.png"))
+            browser.close()
+        return
+
+    exe = _find_browser_exe()
+    if not exe:
+        raise RuntimeError("Neither playwright nor Chrome/Edge is available to render PDFs.")
+    headings_map = {
+        "Report": [h for _, h, _ in chapters]
+        + [
+            "Who leads on intervals?",
+            "Finite records and priority",
+            "Proofs, platforms and AI",
+            "Public repository index",
+        ],
+        "Dossier": [
+            "Dossier · 28 decisions against the original plan",
+            "01 · Palomar registration",
+            "08 · End-to-end Behrend transfer",
+            "21 · Five-term group cap",
+            "Public questions",
+        ],
+    }
+    for name in ["Report", "Dossier"]:
+        dest = root / (name + ".pdf")
+        subprocess.run(
+            [
+                exe,
+                "--headless=new",
+                "--disable-gpu",
+                "--no-pdf-header-footer",
+                f"--print-to-pdf={dest}",
+                (root / (name + ".html")).as_uri(),
+            ],
+            check=True,
+        )
+        _add_pdf_outline(dest, headings_map[name])
+        doc = PdfReader(dest)
+        sizes = [len(x.extract_text()) for x in doc.pages]
+        print(
+            name,
+            len(sizes),
+            sum(sizes),
+            len(doc.outline),
+            "short pages",
+            [(i + 1, l) for i, l in enumerate(sizes) if l < 390],
+        )
+    subprocess.run(
+        [
+            exe,
+            "--headless=new",
+            "--disable-gpu",
+            "--window-size=1440,960",
+            "--virtual-time-budget=5000",
+            f"--screenshot={root / 'Preview.png'}",
+            (root / "Atlas.html").as_uri(),
+        ],
+        check=True,
+    )
 
 
 if __name__ == "__main__":

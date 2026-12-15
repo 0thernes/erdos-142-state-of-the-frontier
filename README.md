@@ -1,16 +1,16 @@
 # Erdős 142 · State of the frontier
 
 [![Offline checks](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml/badge.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/actions/workflows/verify.yml)
-[![Edition 1.3.0](docs/edition.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.3.0)
+[![Edition 1.4.0](docs/edition.svg)](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.4.0)
 [![Apache 2.0](docs/license.svg)](LICENSE)
 
 This atlas compares the 0thernes collaboration’s work on arithmetic progressions with the closest bounds we could document, and gives readers the examples, tests and sources needed to challenge the comparison.
 
-**Active** · Research edition **1.3.0** · 12 December 2026 · Unrefereed
+**Active** · Research edition **1.4.0** · 15 December 2026 · Unrefereed
 
 **Erdős #142 remains open.** The clearest candidate for a strict advance is a maximum of 70 in a finite space of 125 points. In intervals, the project proves that doubling the available length increases the maximum size by a definite factor. A formula asymptotic to that size still eludes us.
 
-[**Explore the atlas**](https://0thernes.github.io/erdos-142-state-of-the-frontier/) · [**Try the lab**](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) · [**Download the offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.3.0/Erdos142-Frontier-v1.3.0.zip) · [**Quickstart**](#quickstart) · [**Usage**](#usage) · [**Limitations**](#limitations)
+[**Explore the atlas**](https://0thernes.github.io/erdos-142-state-of-the-frontier/) · [**Try the lab**](https://0thernes.github.io/erdos-142-state-of-the-frontier/Lab.html) · [**Download the offline edition**](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.4.0/Erdos142-Frontier-v1.4.0.zip) · [**Quickstart**](#quickstart) · [**Usage**](#usage) · [**Limitations**](#limitations)
 
 | Start with a question | Read or use |
 |---|---|
@@ -50,7 +50,7 @@ For bounded steps, the 226 cells cover about 4.35 times the 52 entries in the ma
 
 ## Quickstart
 
-Open the [hosted atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) or extract the [complete ZIP](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.3.0/Erdos142-Frontier-v1.3.0.zip) and open **Atlas.html** in a browser with JavaScript enabled. Both the atlas and **Lab.html** run locally without a server or account. External references require an internet connection. GitHub’s file view displays source code.
+Open the [hosted atlas](https://0thernes.github.io/erdos-142-state-of-the-frontier/) or extract the [complete ZIP](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/download/v1.4.0/Erdos142-Frontier-v1.4.0.zip) and open **Atlas.html** in a browser with JavaScript enabled. Both the atlas and **Lab.html** run locally without a server or account. External references require an internet connection. GitHub’s file view displays source code.
 
 ![Interactive finite witness, line inspector, benchmark and step cutoff explorer](Preview.png)
 

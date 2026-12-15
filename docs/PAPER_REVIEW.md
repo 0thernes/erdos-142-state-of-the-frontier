@@ -1,6 +1,6 @@
 # White paper review
 
-**Edition 1.1.0 · 12 December 2026 · Internal, AI-assisted assessment**
+**Edition 1.4.0 · 15 December 2026 · Internal, AI-assisted assessment**
 
 The [short paper](../WhitePaper.pdf) evaluates a proposed computational exclusion of a 71-point line-free set. The three Lean files cover a lower example, a change of coordinates and arithmetic implications. Both completion programs rely on the same reduction. An independent check of that reduction and of the exhaustive search would have the greatest effect on confidence in the upper bound. The interval asymptotic remains open.
 

@@ -1,6 +1,6 @@
 # Scholarly review of the interval bounds and case studies
 
-**Edition 1.1.0 · 12 December 2026 · Erdős problem 142**
+**Edition 1.4.0 · 15 December 2026 · Erdős problem 142**
 
 This evidence note accompanies [the comparison of interval bounds](../Literature.md) and [the mathematical case studies](../Case-studies.md). It gives the search scope, corrects older statements against the supplied editions, and records additional numerical checks. It distinguishes the mathematics of Alexander Stephen Donahue and collaborators from results credited to other authors. The audit and prose were prepared with AI assistance. Independent expert review and worldwide priority remain outstanding.
 

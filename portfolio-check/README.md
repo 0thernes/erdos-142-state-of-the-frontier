@@ -1,6 +1,6 @@
 # Reproducing the portfolio chapter
 
-**Edition 1.1.0 · 12 December 2026**
+**Edition 1.4.0 · 15 December 2026**
 
 The [chapter](../Portfolio.md) compares published questions with the 0thernes research archive. This kit lets readers challenge specific finite calculations, inspect the catalogue joins and reconstruct the original public exports. The 1.0.0 exports [portfolio.json](../portfolio.json), [catalog.json](../catalog.json) and [pointers.json](pointers.json) retain their exact bytes.
 

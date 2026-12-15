@@ -128,6 +128,14 @@ def version_fields(v, read):
             == [v],
             (filename, "opening edition"),
         )
+    for aux in (
+        "docs/SCHOLARLY_REVIEW.md",
+        "docs/PAPER_REVIEW.md",
+        "finite-check/README.md",
+        "portfolio-check/README.md",
+    ):
+        head = "\n".join(read(aux).splitlines()[:5])
+        require(f"Edition {v}" in head, (aux, "auxiliary edition header"))
     require(f"EDITION {v}</span>" in read("Lab.html"), "lab heading")
     require(f"&nbsp; v{v}</span>" in read("Atlas.html"), "atlas heading")
     badge = read("docs/edition.svg")

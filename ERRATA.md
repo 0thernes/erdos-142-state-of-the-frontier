@@ -1,5 +1,9 @@
 # Corrections and superseded statements
 
+## Edition 1.4.0
+
+Edition 1.3.0 left four auxiliary documents carrying `Edition 1.1.0` headers (`docs/SCHOLARLY_REVIEW.md`, `docs/PAPER_REVIEW.md`, `finite-check/README.md`, `portfolio-check/README.md`) and retained `"The second edition"` in `Assessment.md`. All four headers are now synchronized to `Edition 1.4.0` and enforced in `tests/contracts.py` (`version_fields`); the immutable Edition 1.0.0/1.1.0 computation kit files (`blocks.cpp`, `receipt.json`, `supplement.json`) remain byte-frozen. `Assessment.md` pairs the 226 bounded-step cells with their 59 constant-density plateaus; `Finite.md` explicitly classifies Atlas `ReplayBlocks.lean` and `ReplayBlocks27.lean` as executable verifiers (`partial def`) rather than kernel-proved theorems; `Portfolio.md` notes the `zero-error-torus-frontier` Lovász fix at commit `5985170` and live Crossref Mazzotta DOI `10.46298/cm.12763`; and `Audit.md` records the five eliminated TCB holes and the removal of four unpublished HTTP 404 Zenodo draft IDs from Atlas/Dossier lab PDFs (while preserving all 35 historical rows in `data/zenodo.json`).
+
 ## Edition 1.3.0
 
 Edition 1.2.0 assigned the Lean threshold of 2.50735 to the wrong progression length in F08. It applies to triples. The separate 2.50725 argument for four terms uses written reasoning and exact arithmetic. F09 now separates a public inequality from decimal evaluation by the project. F11 cited an unrelated block study and F17 linked the same directory twice. Both now cite the corresponding manuscripts. F16, F18 and F22 distinguish submission status, manuscript and posting dates, logarithmic density and contributor roles. The paper corrects the 1981 title. [Details](docs/PATCH_AUDIT.md).

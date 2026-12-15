@@ -2,8 +2,8 @@
 
 **Author:** Alexander Stephen Donahue (ORCID: [0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648))  
 **Affiliation:** Independent Researcher, Spokane, Washington, USA  
-**Date:** December 14, 2026  
-**Scope:** Additive frontier update preserving all locked v1.3.0 registers, receipts, and 28 historical assessments while recording the December 14, 2026 world records, formal Lean 4.35.0 packages, and verification repairs.
+**Date:** December 14–15, 2026  
+**Scope:** Edition 1.4.0 frontier update preserving all locked baseline registers (`findings.json`, `bounds.json`, `roadmap.json`, `zenodo.json`), receipts, and 28 historical assessments while recording the December 14–15, 2026 breakthroughs, two new Palomar-packaged Lean 4 breakthrough suites, and forensic TCB remediation.
 
 ---
 
@@ -48,9 +48,17 @@ Five new research preprints and six standalone, zero-Mathlib Lean 4.35.0 formali
 5. **Raghavan `arXiv:2603.27045v3` Theorem 4.9 Erratum & Balanced Repair (`RaghavanErratum`):**
    - Formalizes the literal counterexample on $\mathbb{Z}/3\mathbb{Z}$ ($A = M = L = \{0\}$, $S = \{1\}$), the exact symmetrized repair $(\mu_X * \mu_{-X})^{*q}$, and cleared-denominator numerical/sharpness budgets ($q=8$ fails vs. $q=9$ succeeds; zero `Classical.choice`, strictly `[propext, Quot.sound]`).
 
+6. **Breakthrough Suite 1 — All-$k$ Uniform Interval Doubling & Exact Integer Binary-Tree Cantor Packing (`erdos-142-uniform-doubling-k`, mirrored in `atlas/lab/uniform_doubling_k/` & `dossier/lab/uniform_doubling_k/`):**
+   - Zero-Mathlib Lean 4.35.0 (`autoImplicit = false`, 6 PalomarChallenge theorems + 4 higher Cantor corollaries, `leanchecker` PASS on `PalomarSolution` and `NonVacuity`, 15/15 audited declarations strictly `[propext, Classical.choice, Quot.sound]`, 3 negative `Falsify/*.lean` controls rejected exit 1).
+   - Proves for every $k \ge 3$ and $N \ge 1$ an explicit lower bound matching the universal ceiling $2 - 1/\lceil k/2 \rceil$ to leading constant $2/k$ as $k \to \infty$, plus 7 all-$N$ dual-certified rational doubling bounds strictly surpassing $3/2$ for $k \ge 6, 7, 8, 9, 10, 12, 16$ (and Cantor corollaries for $k \ge 20, 32, 64, 128$), accompanied by a 7-page AMS-LaTeX preprint (`Donahue_2026_all_k_uniform_doubling.pdf`).
+
+7. **Breakthrough Suite 2 — All-$\beta \in (1/12, 1/8]$ Planar Notched-Domain Midpoint-Potential Obstruction & Exponential Arbitrary-Deletion Lower Bound (`erdos-142-planar-notch-obstruction`, mirrored in `atlas/lab/planar_notch_obstruction/` & `dossier/lab/planar_notch_obstruction/`):**
+   - Lean 4.37.0-rc1 + Mathlib (`c47f9ad906c5ec32a953f99911b446cd26dcc123`, `autoImplicit = false`, 4 PalomarChallenge theorems, `lake build` 5,757/5,757 exit 0, `leanchecker` PASS on `PalomarSolution` and `NonVacuity`, 9/9 audited declarations strictly `[propext, Classical.choice, Quot.sound]`, 3 negative `Falsify/*.lean` controls rejected exit 1, exact zero-float Python `Fraction` verifier across 5 $\beta$ regimes including $\beta = 2503/30000, 9/100, 1/10, 11/100, 1/8$).
+   - Proves directly over Mathlib `ℝ × ℝ` and 2D Lebesgue outer measure `MeasureTheory.volume`—with **zero measurability assumption** on $S$ or $f$—that across the entire continuous real regime $\beta \in (1/12, 1/8]$ (including both $\beta = 1/10$ and the exact upper endpoint $\beta = 1/8$), no midpoint-subadditive potential can exist on $R_\beta \setminus S$ for any deleted set $S$ with $\mathrm{volume}(S) < \delta(\beta)$, yielding an explicit exponential arbitrary-deletion lower bound $K \ge \exp(\Omega_\beta(\delta^{-1/2}))$, accompanied by an 8-page AMS-LaTeX preprint (`Donahue_2026_planar_notch_obstruction.pdf`).
+
 ---
 
 ## 3. Honest Verification Boundaries
 
-- The locked v1.3.0 registers (`findings.json`, `bounds.json`, `roadmap.json`, `Evidence.xlsx`, `Report.pdf`, `Dossier.pdf`, `WhitePaper.pdf`) remain preserved verbatim at `VERSION = 1.3.0` so all published release hashes and workbook contracts remain reproducible; a future `v1.4.0` full visual rebuild will fold these December 14 entries into the rendered HTML/PDF/XLSX edition once external Zenodo/arXiv/Palomar identifiers are minted.
-- All December 14 preprints and Lean 4 packages are archived locally in `L:\Erdos 142\04_Research_Campaigns\12_Dec14_Beyond_Frontier_1of1\` and mirrored in `0thernes-research-archive` with SHA-256 digests; no unverified external DOIs, arXiv IDs, or Palomar IDs are claimed.
+- Edition `1.4.0` preserves the locked baseline registers (`findings.json`, `bounds.json`, `roadmap.json`, `zenodo.json`) and immutable Edition 1.0.0/1.1.0 computation kit bytes (`blocks.cpp`, `receipt.json`, `supplement.json`) while rebuilding `Report.{md,html,pdf}`, `Dossier.{html,pdf}`, `Atlas.html`, `Lab.html`, `Evidence.xlsx`, `WhitePaper.pdf`, `data/citations.json`, `data/edition-audit.csv`, `llms-full.txt`, and `SHA256SUMS` at `VERSION = 1.4.0`.
+- All December 14–15 preprints and Lean 4 packages are archived in `erdos-142-atlas` (`v0.27.0`), `erdos-142-frontier-dossier` (`v2.7.0`), and `0thernes-research-archive` with SHA-256 digests; no unverified external DOIs, arXiv IDs, or Palomar IDs are claimed, all manuscripts are unrefereed, and Erdős #142 remains open.

@@ -1,4 +1,6 @@
-# Finite verification kit · Edition 1.1.0
+# Finite verification kit · Edition 1.4.0
+
+*(Immutable computation kit files `blocks.cpp`, `receipt.json`, and `supplement.json` retain their exact Editions 1.0.0/1.1.0 bytes verified by `audit.py`.)*
 
 This directory accompanies the 12 December 2026 comparative study of the [public Atlas](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e). The chapter in [Finite.md](../Finite.md) states the conclusions. Paths in the commands assume this directory. Python 3.10 or newer suffices for the offline checks. The transcript-driven pass and the expensive recomputations have different scopes.
 

@@ -4,7 +4,7 @@ The edition has three levels of verification. Each answers a different question.
 
 For a clean, dependency-free portable run, use `python -B tasks.py setup` to check the interpreter and `python -B tasks.py reproduce` for the same checks as the test recipe. Rendering dependencies and long computations are separate.
 
-## Checking the 1.3.0 audit
+## Checking the 1.4.0 audit
 
 Use `python -B research_index.py` to compare the GitHub appendix with the 31 decisions in the public index. This checks recorded URLs and revisions locally. To inspect an external claim, follow its pinned file, check its hypotheses against the adjacent text, and compare the relevant manuscript and proof. A matching hash or working URL cannot perform that review. HTTP observations are reused for unchanged links from the same day. To refresh them in a disposable checkout, run `python -B citations.py --all` after rendering the report.
 
@@ -20,7 +20,7 @@ After installing the renderer dependencies, use `python -B tasks.py build` in a 
 
 ## 1 · Check the distributed edition
 
-Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.3.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-v1.3.0.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-v1.3.0.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
+Download the [release archive and sidecar](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.4.0). Compare the ZIP’s SHA-256 with the digest on the release page. Use `Get-FileHash -Algorithm SHA256 .\Erdos142-Frontier-v1.4.0.zip` on PowerShell or `sha256sum -c Erdos142-Frontier-v1.4.0.zip.sha256` on Linux. Extract the full directory before opening Atlas.html.
 
 ```sh
 python -B verify.py
