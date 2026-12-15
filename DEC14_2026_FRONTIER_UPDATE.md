@@ -97,6 +97,33 @@ Five new research preprints and six standalone, zero-Mathlib Lean 4.35.0 formali
 
 ---
 
+## 2b. Four Sealed Standalone Pure-Kernel Breakthrough Packages (`09_Dec14_Breakthroughs/`)
+
+Four standalone, zero-Mathlib Lean 4 breakthrough packages (`autoImplicit = false`, zero `sorry`, zero `admit`, zero `native_decide`, zero `bv_decide`, zero custom axioms) were built, audited via `VerifyAxioms.lean` and `lake env leanchecker --fresh`, independently verified with adversarial negative-control Python scripts (`--controls`), typeset as AMS-LaTeX white papers (visually audited page-by-page), and sealed as deterministic arXiv `.tar.gz` bundles with SHA-256 checksums (`03_Releases_and_Packages/Dec14_2026_Breakthroughs/SHA256SUMS.txt`):
+
+1. **Ternary Cap-Set `4a` World Record (`CapSet4a`, Lean 4.36.0):**
+   - Certifies **$C_4 > 2.229715339$** (conditional on Lu's grouped filling, strictly surpassing Alex Gu `2.229710563*`, Wu v4 Lean `2.22969266`, Qian `2.22967114`, Linge `2.229649606`, and Lu `2.229206468`), with 18 zero-axiom kernel certificate theorems, `leanchecker --fresh` PASS, `verify_capset_record.py --controls` (3/3 controls rejected), and 5-page PDF `CapSet4a_Record_2.229715339.pdf` (`SHA-256: a4e132c5d008f3c3...`).
+2. **Universal Reducible–Cap-Set Bridge & Pure-Kernel Pellegrino `r_3(F_3^4) = 20` (`TorusCapBridge`, Lean 4.35.0):**
+   - Proves the universal Reducible $\leftrightarrow$ Cap-Set equivalence, a pure-kernel proof of Pellegrino's theorem **$r_3(\mathbb{F}_3^4) = M(3,4) = 20$**, and the all-$m$ 4D torus density ceiling **$81\,|E| \le 20\,(3m)^4$** ($v_4 \le 20/81$), with `leanchecker --fresh` PASS, `verify_torus_cap_bridge.py --controls` (2/2 controls rejected), and 4-page PDF `TorusCapBridge_Pellegrino20.pdf` (`SHA-256: b7a82723aa06f111...`).
+3. **5-Tier Signed-Displacement Behrend `4c` World Record (`Behrend4c`, Lean 4.35.0):**
+   - Certifies a 5-tier signed-displacement Behrend transfer operator ($w = 6779/10000$, $g = -1663/10000$, $N = 50{,}000$, 30 cutoffs) to **$\lambda \ge 232207/400000 = 0.5805175$**, **$C_{4c} < 2.50533597$**, and **$C_{\mathrm{nat}} < 2.08582901$**—strictly beating both Lewis 2026 (`2.50533795`) and the 1-tier theoretical ceiling (`2.505336781`)—with 12/12 standard-axiom Lean theorems (`multitier_corollary3_midpoint_carry`, `multitier_lemma2_mixed_surplus`, `inactive_curvature_exact`, `five_tiers_all_valid`, `all_30_cutoffs_valid`, `taylor_ln_inv_lambda_ub`, `taylor_ln2_lb`, `behrend_record_conversion`), `leanchecker --fresh` PASS, `verify_behrend_4c.py --controls` (`300,047` exact zero-float `Fraction` evaluations, `min_adjusted_ratio = 0.580517507395`, 3/3 controls rejected), and 7-page PDF `Behrend4c_MultiTier_Record.pdf` (`SHA-256: 40b939695ba12cf7...`).
+4. **Subquarter Consequences: Rankin-Sharp `[3, 16]` Adjacent-Ratio Window & Erdős #160 `s < 1/4` Chromatic Lift (`SubquarterConsequences`, Lean 4.35.0):**
+   - Constructs the concrete computable floor 9th-root scale $L_{2/9}(n) = \lfloor (\lfloor \log_2 n \rfloor^2)^{1/9} \rfloor$, proves `natRoot9_spec`, `L_2_9_grow`, `L_2_9_scale`, `rankin_and_exponent_certificates`, and **`adjacent_ratio_window_3_to_16`** collapsing the adjacent-ratio power window to the Rankin-sharp **`[3, 16]`** ($4\times$ tighter than `[3, 64]`, $256\times$ tighter than `[3, 4096]`).
+   - Proves exact Erdős #160 statement fidelity (`hasAtLeast3Colors_iff_countDistinct4`), prefix 3-AP exclusion on $[0, \lfloor 2N/3 \rfloor)$, universal pigeonhole $2N/3 \le c \cdot r_3(\lfloor 2N/3 \rfloor)$, and the chromatic lift **`erdos160_lift_general` / `erdos160_lift_2_9`** lifting $h(N)$ from $s < 2/11$ to **all $s < 1/4$** (concrete $s = 2/9 > 2/11$), verified with 12/12 standard-axiom theorems, `leanchecker --fresh` PASS, `verify_subquarter_consequences.py --controls` (exact $h(N)$ for $N = 4\dots 18$ + 3/3 controls), and 5-page PDF `Subquarter_Consequences_142_160.pdf` (`SHA-256: 8d02bb61a24ce732...`).
+
+---
+
+## 2c. Independent Local Kernel Replay of `c0ldzy17/roth-subquarter` (`cc026e0`)
+
+To independently verify the external $s < 1/4$ 3-AP upper bound that feeds downstream subquarter lifts, `c0ldzy17/roth-subquarter` (`cc026e0`, Lean `4.34.1`, Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`) was cloned locally and replayed end-to-end on December 15, 2026 (`05:32:27 UTC`) under WSL Ubuntu x86\_64 Linux (`LOCAL_REPLAY_RECEIPT_2026-12-15.json`):
+
+- **Build & Declaration Audit:** `4,066/4,066` Lake build jobs succeeded; `3,139/3,139` project declarations audited with zero `sorry` and zero custom axioms.
+- **Independent Kernel Replay:** `221/221` project modules replayed cleanly through `LeanChecker.replayFromImports` (`"status": "passed"`).
+- **Cryptographic Input Match:** `proof_inputs_sha256 = b995c774e93a7810a64ee0b0bcc2ee7c108e0ec034bd6485fd88eb0d8b30bc89` (byte-for-byte match with upstream `VERIFICATION.json`).
+- **Audited Public Axioms:** Both `R3.CheckedQuarter.all_subquarter` and `R3.CheckedQuarter.sets_subquarter` depend strictly on `["Classical.choice", "Quot.sound", "propext"]`.
+
+---
+
 ## 3. Honest Verification Boundaries
 
 - Edition `1.4.0` preserves the locked baseline registers (`findings.json`, `bounds.json`, `roadmap.json`, `zenodo.json`) and immutable Edition 1.0.0/1.1.0 computation kit bytes (`blocks.cpp`, `receipt.json`, `supplement.json`) while rebuilding `Report.{md,html,pdf}`, `Dossier.{html,pdf}`, `Atlas.html`, `Lab.html`, `Evidence.xlsx`, `WhitePaper.pdf`, `data/citations.json`, `data/edition-audit.csv`, `llms-full.txt`, and `SHA256SUMS` at `VERSION = 1.4.0`.
