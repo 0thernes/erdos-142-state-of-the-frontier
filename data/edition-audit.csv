@@ -32,9 +32,9 @@ Finite.md,950c49a7d52bfa55ac3d8f1829d148713832fda1,revised,c48019b5edb4fa6b6f1cb
 GEMINI.md,,added,fa78c17c411a070cd1305b12e6391326ea5ac04588da605f4dbc5f6069de19e8,"Exposition, attribution or operating documentation"
 LICENSE,,added,cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30,"Exposition, attribution or operating documentation"
 LICENSE.md,1b1e4e70306a23134aa0a3a27cbb40629863f04f,retired,,"Replaced by LICENSE, NOTICE and external attribution"
-LIMITATIONS.md,,added,15308bea9522593b0a0197558fc0d60f03bf958e8851c42eccf1530c2b40069c,"Exposition, attribution or operating documentation"
+LIMITATIONS.md,,added,bd68abbc51f531be5a9de45ae289eb65af0f89a42e44efcaf63f45b57a93fab5,"Exposition, attribution or operating documentation"
 Lab.html,,added,5fa8d5825e028884e40b6c4614d1e8a7f9bfdd91e9e713bb5a74439c5f29eb91,Reader edition output
-Literature.md,3e44638a336ef087c7c3c5c689c8e6736d7ff2bf,revised,0bf0294ad5cab7559927cd7c7143df11c6c8372ad58e290dc9cb12b27d2b6349,"Exposition, attribution or operating documentation"
+Literature.md,3e44638a336ef087c7c3c5c689c8e6736d7ff2bf,revised,54c588d62429cdd7831b392e760f24b137b17104863881b51d7a6b5b1781d9af,"Exposition, attribution or operating documentation"
 NOTICE,,added,cb26adf5fa518a2e07e9eff00e925650fffadaa76c97b68f069add1c4eefcaaf,"Exposition, attribution or operating documentation"
 Portfolio.md,1361a47d667b4db55c167b0a0901d07c89fe7afa,revised,e7377314ac34ec6ecfedde84e2b82d19b5fd05ad37d0b4cd9b5cb723008488af,"Exposition, attribution or operating documentation"
 Preview.png,bc58b848d3ff11cba0ceb3998c559d7d0ee7cdce,revised,e1596456b902c35bcd35729ea0369cbcbcf8c5d5f4a36c9695ee7b024e4cda54,Reader edition output
@@ -105,6 +105,7 @@ data/ten-LICENSE,da9c9b6caa7ed95645c9a9272e0ac3454653f9fb,preserved,83d34ac0996f
 data/tiers.json,,added,3f2a4a840a57742d3003be2a1e1b37ce1f69b985f099dbbdbd6b9a3a6f2c0b19,"Source register, observation or review record"
 data/zenodo.json,cce51d9c4eee38c3a01b56d80e00b30f03a11eee,preserved,7a65c5ead110ad1b05abeacc90e78eed81f78ba9ebf3ad5ae72c51d33e3ac8d6,"Source register, observation or review record"
 docs/ARCHITECTURE.md,,added,aa46665da18582f12b30ec17238288a7ce440d9d8bca38e2e7095380f1963395,"Exposition, attribution or operating documentation"
+docs/BROWSER_A11Y_AUDIT.md,,added,dd017003afc230b09ccd8e620595c913ed4e4ade0b5916efbf779f27bf71d0a7,"Exposition, attribution or operating documentation"
 docs/FINITE_AUDIT.md,,added,7303826ee3efc717cc0ac17c71466b073d3218e413de570a6ad5e09ed593857a,"Exposition, attribution or operating documentation"
 docs/FORMAL_LANDSCAPE.md,,added,96ca2096557a200fa6580c47e9de7839c994237812f2bcede41d7318d9890253,"Exposition, attribution or operating documentation"
 docs/INTERVAL_AUDIT.md,,added,640d367c5a9a1bc47e289a9b932b04c90544de3b34f018f88854f4026bc66a5f,"Exposition, attribution or operating documentation"
@@ -163,7 +164,7 @@ formal/Witness70.txt,,added,76ddb6ebc86ae8fd96a7962aa241f7f10d750de91ec839e6352c
 formal/lean-toolchain,,added,ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c,Pinned Lean evidence and dependency reports
 formal/replay.py,,added,d30f61c267cd14d642217d03a23edab0374dcf56b312b55d0a2dd67f98136e35,Pinned Lean evidence and dependency reports
 history.py,7333af2b3f7bae7bdb7e60afcf0dd3e486cf919b,revised,cbb97fe4e0904144a01669217496a3cbfc2fa41f773342210e23ef7631f0996e,"Reproduction, publication or tests"
-llms-full.txt,,added,30a39813273dd4e4c47b8b039af93ee9b3dea7e5cf7dcb7af6d81ae5dd017774,"Exposition, attribution or operating documentation"
+llms-full.txt,,added,89fb51619e5d46f0e181ec3b1a3f29487b21def3839774558509a08f9b3d1ea7,"Exposition, attribution or operating documentation"
 llms.txt,,added,5333790ba49fd8ab64be97f96aa3c8443ce2e7879018361a0755aecc3b0f3ede,"Exposition, attribution or operating documentation"
 paper/Frontier.tex,,added,a91f88799dc75320db9d49fa2bf83c9f1457e0f803b89aac18e001448d9f6476,Short paper and editable inputs
 paper/README.md,,added,84e39f681a4a69a392cd77e95a0ce80bbe1c772a4afc4e0ce2c13f182f51097b,Short paper and editable inputs
