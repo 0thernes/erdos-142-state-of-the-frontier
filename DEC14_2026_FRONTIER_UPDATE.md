@@ -56,6 +56,33 @@ Five new research preprints and six standalone, zero-Mathlib Lean 4.35.0 formali
    - Lean 4.37.0-rc1 + Mathlib (`c47f9ad906c5ec32a953f99911b446cd26dcc123`, `autoImplicit = false`, 4 PalomarChallenge theorems, `lake build` 5,757/5,757 exit 0, `leanchecker` PASS on `PalomarSolution` and `NonVacuity`, 9/9 audited declarations strictly `[propext, Classical.choice, Quot.sound]`, 3 negative `Falsify/*.lean` controls rejected exit 1, exact zero-float Python `Fraction` verifier across 5 $\beta$ regimes including $\beta = 2503/30000, 9/100, 1/10, 11/100, 1/8$).
    - Proves directly over Mathlib `ℝ × ℝ` and 2D Lebesgue outer measure `MeasureTheory.volume`—with **zero measurability assumption** on $S$ or $f$—that across the entire continuous real regime $\beta \in (1/12, 1/8]$ (including both $\beta = 1/10$ and the exact upper endpoint $\beta = 1/8$), no midpoint-subadditive potential can exist on $R_\beta \setminus S$ for any deleted set $S$ with $\mathrm{volume}(S) < \delta(\beta)$, yielding an explicit exponential arbitrary-deletion lower bound $K \ge \exp(\Omega_\beta(\delta^{-1/2}))$, accompanied by an 8-page AMS-LaTeX preprint (`Donahue_2026_planar_notch_obstruction.pdf`).
 
+8. **Ternary Cap-Set Growth Constant (`4a`) World Records (`erdos-142-ten-frontiers/capacity27_record` & `atlas/lab/capset_world_record/`):**
+   - Standalone zero-Mathlib Lean 4.36.0 (`-DwarningAsError=true`, zero `sorry`, zero `native_decide`, strictly standard axioms, independent exact Python verifiers + AMS-LaTeX preprints).
+   - Reclaimed global lead over Gu (`2.229710563`), Wu v4 (`2.22969266`), and Qian (`2.229671139787`): first with an 8-row width-$(2,2,2,2)$ flag table, $S \le 20$ pivot code, and asymmetric $27$-step walk (`t_1 = 13, t_2 = 14`) certifying **$C_4 > 2.2297157343$** (`capacity27_record`, `erdos-142-ten-frontiers@275bc18`), then extended via a 10-row width-$(2,2,2,2,2)$ flag table (`\eta = 0.3184858063`) and 833-codeword $S \le 28$ pivot code to **$C_4 > 2.2297163214$** (1D Lean kernel) and **$C_4 > 2.2297163382$** (2D exact oracle + Lean Perron check; `lab/capset_world_record/`).
+
+9. **Behrend Two-State `4c` Ceiling Breach (`atlas/lab/tower_envelope_record/`) & `k = 5` Asymptotic Closure (`atlas/lab/scale_stability/FiveAsymptotic.lean`):**
+   - Standalone zero-Mathlib Lean 4.35.0 (`-DwarningAsError=true`, zero `sorry`, strictly standard axioms).
+   - Certifies two-sided spectral bracket `[0.58050965917, 0.58050965990]` (width `7.3e-10`), strictly exceeding the prior two-state ceiling `0.58050965873` by `+4.4e-10` and yielding **$C_{4c} < 2.50536707478$** (base-2; `< 2.08585491075` natural log; independently replayed by `verify.py` and `independent_dual.py`, 5-page preprint `paper.pdf`).
+   - Closes `F-HOL-04` with `FiveAsymptotic.lean`, proving `five_asymptotic_general` and `five_asymptotic_541986` (`5.41986 < 5.42`, matching `6 (log_2(5/3))^{1/3} = 5.4195969...`).
+
+10. **Subquarter Bridges: Erdős Problem #160 up to `s < 1/4` & Adjacent-Length Ghost Collapse to `[3, 16]` (`atlas/lab/subquarter_bridges/`):**
+    - Standalone zero-Mathlib Lean 4.36.0 (`Erdos160Subquarter.lean`, 6/6 axioms; `RankinK17Ghost16.lean`, 10/10 axioms; zero `sorry`, zero `native_decide`; 3-page preprint `paper.pdf`, `verify.py` 5/5 PASS).
+    - Pushes the Erdős #160 coloring lower bound past `2/11` all the way to **$s < 1/4$**, proves the all-degree Leibniz rule and Rankin $k = 17$ sphere-constant theorem unconditionally, and collapses the unnamed adjacent-length ghost interval from `[3, 64]` to **`[3, 16]`** (`ghost_collapses_to_3_16`).
+
+11. **Complete Pure-Kernel `AG(3,5) = 70` Orbit Cover & 3rd Independent Rust Verification (`atlas/lab/h5_five/`):**
+    - Closes `F-HOL-01`: `OrbitCover5Data.lean` + `OrbitCover5.lean` compile cleanly in Lean 4.35.0 (`-DwarningAsError=true`, zero `sorry`, zero `native_decide`; `kernel_gl_to_S` and `kernel_pair_cover` depend on **zero axioms**; `every_blocker9_in_6_orbits`, `every_blocker9_translates_to_S1135`, and `every_pair9_in_2759_orbits` strictly `[propext, Classical.choice, Quot.sound]`).
+    - Paired with an independent 3rd-implementation 24-thread Rust exhaustive verifier (`rust_verify.rs`) checking all 5 placements across `1,628,706,675` triples (`hits = 0` in `33.15` s, `rust_verify_log.txt`).
+
+12. **Distinct-Endpoint Planar Notch Blow-Up (`atlas/lab/planar_notch_blowup/`):**
+    - Refutes `NotchReview142.md`'s repeated-endpoint caveat via a 4-line dyadic midpoint-convexity induction on rational horizontal segments (zero continuity or measurability assumptions), proving strictly distinct endpoints (`x ≠ z`) still force half-period dominance `f(q) ≤ f(p)` and exponential blow-up `exp(Ω(δ^{-1/2}))` in standalone zero-Mathlib Lean 4.36.0 (`PlanarNotchBlowup.lean`, 9/9 standard axioms, `verify.py` 701 exact `Fraction` checks, 3-page preprint `paper.pdf`).
+
+13. **Breaking Past Baer Correspondence in Step-3 Nilpotent `UT_4(F_2)`: Exact `α_4(UT_4(F_2)) = 34` (`atlas/lab/ut4_f2_nonabelian/`):**
+    - Breaks strictly past both the 11-group order-64 abelian spectrum (`{24, 26, 28, 32, 36, 40, 48, 64}`) and Baer's step-2 nilpotent correspondence, landing squarely inside the abelian spectral gap `(32, 36)`.
+    - Lower bound & complete group/4-AP algebra (`class = 3`, 28 involutions, 36 order-4 elements, 288 4-APs, witness `0xff9600f03cff60f0` of size 34) proved in standalone zero-Mathlib Lean 4.36.0 (`UT4F2Exact.lean`, 10/13 theorems with **zero axioms**); upper bound `α_4 ≤ 34` certified by a monolithic zero-symmetry-breaking CaDiCaL LRAT refutation (`3,976` clauses, `2,147,250` RUP additions, `0` RAT steps, verified in Rust + tamper control in `verify.py`, 3-page preprint `paper.pdf`).
+
+14. **Exact Infinite All-$m$ Post-Szekeres Perturbation Algebra for `1, 4, 14, 41, 99` (`atlas/lab/post_szekeres_algebra/`):**
+    - Resolves structural anomaly `E142-G-1633` unconditionally for **every $m \ge 4$**, proving $\mu(m, j) \ge 1, 4, 14, 41, 99$ for $j = 0, 1, 2, 3, 4$ via 95 universal `(top_2, bot_2)` base-9 zero-carry lifting templates (`1, 4, 14, 41, 95`) and 4 sign-monotone piecewise-constant `top_3` templates at $j = 4$, with full 3-AP-freeness, injectivity, and all-$m$ pairwise set distinctness proved in standalone zero-Mathlib Lean 4.36.0 (`PostSzekeresAlgebra.lean`, 11/11 standard axioms, `verify.py` AllSAT + instantiation through $m = 7$, 3-page preprint `paper.pdf`).
+
 ---
 
 ## 3. Honest Verification Boundaries
