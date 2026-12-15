@@ -720,7 +720,7 @@
     "R1": "Finite samples independently recomputed. Analytic limit proof not replayed here.",
     "R44": "Single-seed checks reproduced. For mixed copies and the general limit, see the current GeneralTheory.lean.",
     "R45": "One representative per case. Whole-case transfer uses external work.",
-    "R100": "Independent enumeration reproduces 198 orbits. Correct survey DOI is 10.46298/cm.16958. Other claims in this entry were not rerun.",
+    "R100": "Independent enumeration reproduces 198 orbits. Correct survey DOI is 10.46298/cm.12763. Other claims in this entry were not rerun.",
     "R114": "Several group and relaxation studies in one record. No asymptotic equivalent for the interval problem.",
     "R126": "Cap-set relaxation lower bounds are not density bounds for intervals.",
     "R127": "Historical tower calculation. Integer application conditional per the current Atlas. More recent proposals use a different model."

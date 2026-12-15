@@ -3717,7 +3717,7 @@
     "repository": "simplex-laver-frontier",
     "summary": "Across all 3^18 = 387,420,489 order-3 maps, there are exactly 198 non-isomorphic (1,115 labeled) set-theoretic Pentagon solutions, correcting Mazzotta (2020 App. B; 2025 Comm. Math. 33(3) §1) from 202 to 198; every finite rack/quandle YBE gate obeys the strict sub-Haar entangling-power barrier e_p < (d-1)^2/(d^2+1) for all d>=2; and the Frobenius family yields involutive 2-unitary braided YBE AME(4,4^m) gates for every m>=1.",
     "evidence": "kernel-checked (archive label)",
-    "scope": "Independent enumeration reproduces 198 orbits. Correct survey DOI is 10.46298/cm.16958. Other claims in this entry were not rerun.",
+    "scope": "Independent enumeration reproduces 198 orbits. Correct survey DOI is 10.46298/cm.12763. Other claims in this entry were not rerun.",
     "source_url": "https://github.com/0thernes/simplex-laver-frontier/blob/1fd37317dbeaa53033acdec8bcc0d0efc5259405/lean/SimplexLaver/PentagonOrder3.lean#L683",
     "archive_id": "0TH-2026-036",
     "audit": {
