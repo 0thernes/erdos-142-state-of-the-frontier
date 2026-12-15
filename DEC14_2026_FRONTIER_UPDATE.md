@@ -160,6 +160,17 @@ Five additional standalone, Build-Standard-v1.2.0 machine-checked packages (`15,
 
 ---
 
+## 2e. Package #7 (`Erdos142Foundations`), OpenAI Family 159 Forensic Audit & Native Windows `roth-subquarter` Corroboration (`0TH-DISC-013 @ c459d2c`)
+
+Archived and DigiCert RFC 3161 timestamp-sealed in `0thernes-research-archive` (`0TH-DISC-013 @ c459d2c`, `62/62` `pytest` PASS, zero unformed-entity strings):
+
+- **Package #7 (`Erdos142Foundations`, Lean 4.35.0, zero Mathlib, 5/5 operational kernels PASS):** Formalizes the `ElemExpr` / `PolyBoundedCost` game-proof specification (`exhaustive_subset_oracle_excluded`, formally excluding `#14031`'s $2^N$ soft-max oracle), the exact log-periodic dimension-rounding oscillation theorem ($\frac{A}{4m+2} < \Delta_m < \frac{A}{4m+1}$ with exact polynomial remainders $+1$ and $+4m$, zero `Classical.choice`), and Strijker's continuum 4-AP `HHLL` signed-sum & Karamata majorization obstructions, accompanied by the 6-page preprint `Donahue_2026_Erdos142_Foundations_and_Audits.pdf` (6th frozen PDF + `arxiv_submission.tar.gz` in `0TH-DISC-013`).
+- **OpenAI Family 159 Forensic Source Audit (`OPENAI_FAMILY159_GAP_AUDIT.md`):** Pinpoints the exact three Lean declarations in `OAI/Combinatorics/Progressions` (`QuantitativeDensityBound` in `Model.lean:L31–38`, `RelativePatchPowerInductionRule` in `RelativePatchAmplification.lean:L69–70`, and `amplificationResource` in `AmplificationFinalCostGrowth.lean:L46–48` feeding `UniformRelativePatchSource.lean:L499–544`) that force doubly-exponential resource growth and cap the formalized Lean bound at double-logarithmic $\exp(-c(\log\log N)^{1+\eta})$ rather than the PDF's single-log claim.
+- **Second Independent OS/ABI Corroboration of `c0ldzy17/roth-subquarter@cc026e0` (`ROTH_SUBQUARTER_INDEPENDENT_REPLAY_REPORT.md`):** Independently replayed on native Windows (`x86_64-w64-windows-gnu`, Lean `4.34.1`, Mathlib `d13f23b7`, `2026-12-15T06:23:53Z`, `4,066` Lake jobs, `3,139` declarations strictly `[Classical.choice, Quot.sound, propext]`, `221/221` modules replayed via `LeanChecker.replayFromImports`), diagnosing the cross-platform `WindowsPath.__lt__` vs `PosixPath.__lt__` digest ordering quirk and reproducing upstream `VERIFICATION.json`'s exact digest `b995c774...8b30bc89` byte-for-byte.
+- **Complete 50-Point Master Attack Dossier Audit (`50_POINT_DOSSIER_COMPLETION_AUDIT_2026-12-14.md`):** Maps every numbered item `1..50` honestly to verified local/pushed evidence, open research boundaries, and external account-authenticated items.
+
+---
+
 ## 3. Honest Verification Boundaries
 
 - Edition `1.4.0` preserves the locked baseline registers (`findings.json`, `bounds.json`, `roadmap.json`, `zenodo.json`) and immutable Edition 1.0.0/1.1.0 computation kit bytes (`blocks.cpp`, `receipt.json`, `supplement.json`) while rebuilding `Report.{md,html,pdf}`, `Dossier.{html,pdf}`, `Atlas.html`, `Lab.html`, `Evidence.xlsx`, `WhitePaper.pdf`, `data/citations.json`, `data/edition-audit.csv`, `llms-full.txt`, and `SHA256SUMS` at `VERSION = 1.4.0`.
