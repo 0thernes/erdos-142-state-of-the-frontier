@@ -6,7 +6,7 @@
 
 This atlas compares the 0thernes collaboration’s work on arithmetic progressions with the closest bounds we could document, and gives readers the examples, tests and sources needed to challenge the comparison.
 
-**Active** · Research edition **1.4.0** · 15 December 2026 · Unrefereed
+**Active** · Research edition **1.4.0** · 15 December 2026 · Unrefereed · [Cross-Registry Index (ORCID · OpenAIRE · Zenodo · Palomar · SWH · Tao · DeepMind)](docs/CROSS_REGISTRY_SCHOLARLY_INDEX.md) · [22-Pillar Ledger](docs/HIGH_STRANGENESS_22_PILLAR_BREAKTHROUGHS_2026-12-15.md) · [Profile Hub (`0thernes/0thernes`)](https://github.com/0thernes/0thernes)
 
 **Erdős #142 remains open.** The clearest candidate for a strict advance is a maximum of 70 in a finite space of 125 points. In intervals, the project proves that doubling the available length increases the maximum size by a definite factor. A formula asymptotic to that size still eludes us.
 
