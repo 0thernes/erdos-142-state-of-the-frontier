@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Linked the [two checked five-term follow-ups](https://github.com/0thernes/erdos-142-frontier-dossier/releases/tag/five-terms-v1.1.0) separately from the December 15 edition. The historical report and its comparison table retain their original scope.
+
 - Independent review of the finite reduction and the five-term comparison is tracked in the [roadmap](ROADMAP.md).
 
 ## 1.4.0 · 15 December 2026
