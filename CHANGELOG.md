@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Linked the [five-placement proof and replay](https://github.com/0thernes/erdos-142-atlas/releases/tag/h5-encoding-v1.0.0) and distinguished the Lean results from the computer-assisted upper bound of 70. The [formal verification of all concrete exclusions](https://github.com/0thernes/erdos-142-atlas/issues/15) remains open.
+
 - Linked the [two checked five-term follow-ups](https://github.com/0thernes/erdos-142-frontier-dossier/releases/tag/five-terms-v1.1.0) separately from the December 15 edition. The historical report and its comparison table retain their original scope.
 
 - Independent review of the finite reduction and the five-term comparison is tracked in the [roadmap](ROADMAP.md).
