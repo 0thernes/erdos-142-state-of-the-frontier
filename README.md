@@ -6,6 +6,8 @@
 
 This atlas compares the 0thernes collaboration’s work on arithmetic progressions with the closest bounds we could document, and gives readers the examples, tests and sources needed to challenge the comparison.
 
+**Triple counting · 17 December 2026 · paper-only.** The [Atlas manuscript](https://github.com/0thernes/erdos-142-atlas/blob/dc65a1aaaaeb8105b923a29b7489934caec99643/lab/entropy_sharp/Sharp.pdf) gives the sharp deletion factor $\sqrt{304/343}$ and classifies equality. [Lean](https://github.com/0thernes/erdos-142-atlas/blob/dc65a1aaaaeb8105b923a29b7489934caec99643/lab/entropy_sharp/Perfect.lean) proves the case of paired triples at maximum point degree two. The [general implication](https://github.com/0thernes/erdos-142-atlas/blob/dc65a1aaaaeb8105b923a29b7489934caec99643/lab/entropy_sharp/Accounting.lean) still assumes the decomposition for unmatched triples. The all-length counting question and Erdős #142 remain open.
+
 **Active** · Research edition **1.4.0** · 15 December 2026 · Unrefereed · [Cross-Registry Index (ORCID · OpenAIRE · Zenodo · Palomar · SWH · Tao · DeepMind)](docs/CROSS_REGISTRY_SCHOLARLY_INDEX.md) · [22-Pillar Ledger](docs/HIGH_STRANGENESS_22_PILLAR_BREAKTHROUGHS_2026-12-15.md) · [Profile Hub (`0thernes/0thernes`)](https://github.com/0thernes/0thernes)
 
 **Erdős #142 remains open.** The clearest candidate for a strict advance is a maximum of 70 in a finite space of 125 points. In intervals, the project proves that doubling the available length increases the maximum size by a definite factor. A formula asymptotic to that size still eludes us.
