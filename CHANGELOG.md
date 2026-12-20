@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Linked the [SP-46 proof and replay](https://github.com/0thernes/erdos-142-atlas/releases/tag/strict-quarter-v1.0.0) and dated the earlier issue status. The historical issue register, report and dossier retain their original entries.
+
 - Linked [Counting v1.3.0](https://github.com/0thernes/erdos-142-atlas/blob/ab6e91463edb9030c44435e3780ad1ee93f5de01/lab/entropy_sharp/README.md) and recorded the extra charge hypothesis for the sharp deletion estimate. The general theorem remains paper-only.
 
 - Distinguished the tagged 1.4.0 PDFs from the later branch copies and linked the [365-site search](https://github.com/0thernes/erdos-142-frontier-dossier/tree/bf25d5e9db0012b72dc66ac0d3280ca39b691421/lab/ternary365). The original question 18 entry retains its historical bound.
