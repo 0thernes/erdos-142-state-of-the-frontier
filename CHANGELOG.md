@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Tightened the offline [five-term proof checks](formal/README.md) to reject swapped reports and repeated source rows. Added a separate Lean 4.35.0 workflow to run all three files and check six exact dependencies. The finite search remains a separate computation.
 - Linked the [SP-46 proof and replay](https://github.com/0thernes/erdos-142-atlas/releases/tag/strict-quarter-v1.0.0) and dated the earlier issue status. The historical issue register, report and dossier retain their original entries.
 
 - Linked [Counting v1.3.0](https://github.com/0thernes/erdos-142-atlas/blob/ab6e91463edb9030c44435e3780ad1ee93f5de01/lab/entropy_sharp/README.md) and recorded the extra charge hypothesis for the sharp deletion estimate. The general theorem remains paper-only.
