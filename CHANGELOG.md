@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Link the [six companion results](docs/six-results.md) with pinned evidence, tests and remaining hypotheses.
+
 - Tightened the offline [five-term proof checks](formal/README.md) to reject swapped reports and repeated source rows. Added a separate Lean 4.35.0 workflow to run all three files and check six exact dependencies. The finite search remains a separate computation.
 - Linked the [SP-46 proof and replay](https://github.com/0thernes/erdos-142-atlas/releases/tag/strict-quarter-v1.0.0) and dated the earlier issue status. The historical issue register, report and dossier retain their original entries.
 
