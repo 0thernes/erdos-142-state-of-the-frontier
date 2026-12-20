@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- The full verification command now explains how to install Playwright if the browser dependency is missing. The portable checks remain available without rendering dependencies.
+- Replaced two unavailable custom ZIP links with the verified source archive at the original v1.4.0 commit. The [archive check](tests/tagged_edition.py) verifies the manifest and 230 payloads. The [replication guide](REPLICATION.md) records the historical line-ending mismatch in the release helper. The tag and release assets are unchanged.
+
 - Link the [six companion results](docs/six-results.md) with pinned evidence, tests and remaining hypotheses.
 
 - Tightened the offline [five-term proof checks](formal/README.md) to reject swapped reports and repeated source rows. Added a separate Lean 4.35.0 workflow to run all three files and check six exact dependencies. The finite search remains a separate computation.

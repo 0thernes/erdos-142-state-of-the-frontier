@@ -118,6 +118,11 @@ def browser_test():
 
     from build import load_records, make_browser, sync_playwright
 
+    if sync_playwright is None:
+        raise RuntimeError(
+            "Browser checks need Playwright. Install the rendering dependencies "
+            "from requirements.txt and follow REPLICATION.md for Chromium."
+        )
     data = load_records()
     with sync_playwright() as pw:
         browser = make_browser(pw)

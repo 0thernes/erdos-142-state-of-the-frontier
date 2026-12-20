@@ -29,5 +29,16 @@ for name in (
 for p in (root / "receipts").glob("*.json"):
     (out / "receipts").mkdir(exist_ok=True)
     shutil.copyfile(p, out / "receipts" / p.name)
-shutil.copyfile(out / "Atlas.html", out / "index.html")
+# Keep the downloadable atlas byte-identical. The Pages entry point also
+# identifies the dated edition and points to the maintained research updates.
+atlas = (out / "Atlas.html").read_bytes()
+marker = b"12 DEC 2026 &nbsp; / &nbsp; 0THERNES &nbsp; / &nbsp; v1.4.0"
+if atlas.count(marker) != 1 or (out / "VERSION").read_text().strip() != "1.4.0":
+    raise ValueError("Review the landing page date and source links for this edition")
+notice = (
+    b'15 Dec 2026 &nbsp; / &nbsp; v1.4.0 &nbsp; / &nbsp; '
+    b'<a href="https://github.com/0thernes/erdos-142-state-of-the-frontier'
+    b'#research-updates">Research updates</a>'
+)
+(out / "index.html").write_bytes(atlas.replace(marker, notice))
 print("Site files", sum(x.is_file() for x in out.rglob("*")))
