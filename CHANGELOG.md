@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pinned the [Five Fronts verification guide](https://github.com/0thernes/erdos-142-atlas/blob/b7375ff55e1e599b00a9f7680792624cada0d063/lab/five_fronts/VERIFICATION.md) and separated the earlier five-term bounds from their sharper successors. The three-interval digit test and the two-interval concentration proof remain separate.
+
 - The full verification command now explains how to install Playwright if the browser dependency is missing. The portable checks remain available without rendering dependencies.
 - Replaced two unavailable custom ZIP links with the verified source archive at the original v1.4.0 commit. The [archive check](tests/tagged_edition.py) verifies the manifest and 230 payloads. The [replication guide](REPLICATION.md) records the historical line-ending mismatch in the release helper. The tag and release assets are unchanged.
 
