@@ -35,6 +35,42 @@ def files():
         yield name, path.read_bytes()
 
 
+def checked_manifest(payload):
+    """Validate the chapter export and edition inventory before sealing either."""
+    import csv
+    import io
+
+    from edition import audit, chapters, combined, special
+
+    expected = "\n\n---\n\n".join(
+        payload[k].decode("utf8").replace("\r\n", "\n").strip() for k in chapters
+    ).encode("utf8") + b"\n"
+    if payload[combined] != expected:
+        raise ValueError(
+            "Consolidated text differs. Review the chapter edits, then regenerate "
+            "the guide and audit with python -B edition.py --write."
+        )
+    rows = csv.DictReader(io.StringIO(payload[audit].decode("utf8"), newline=""))
+    seen, current = set(), set()
+    for row in rows:
+        path = row["path"]
+        if path in seen:
+            raise ValueError(f"Duplicate edition row for {path}")
+        seen.add(path)
+        if row["change"] == "retired":
+            continue
+        current.add(path)
+        if path not in payload:
+            raise ValueError(f"Missing edition file {path}")
+        if path not in special and row["edition_sha256"] != digest(payload[path]):
+            raise ValueError(f"Stale edition hash for {path}. Review the change and rerun edition.py --write.")
+    if current != set(payload):
+        raise ValueError("Edition inventory differs from tracked paths. Review data/README.md.")
+    return "".join(
+        digest(payload[k]) + "  " + k + "\n" for k in sorted(payload) if k != manifest.name
+    ).encode("utf8")
+
+
 def main(option):
     if option not in ("--manifest", "--check", "--zip"):
         raise SystemExit("Use --manifest, --check or --zip")
@@ -44,9 +80,7 @@ def main(option):
         raise ValueError("Unexpected untracked file. Use a clean checkout.")
     git("diff", "--exit-code", "--quiet")
     payload = dict(files())
-    sums = "".join(
-        digest(b) + "  " + k + "\n" for k, b in payload.items() if k != manifest.name
-    ).encode("utf8")
+    sums = checked_manifest(payload)
     if option == "--manifest":
         manifest.write_bytes(sums)
         print("Wrote SHA256SUMS. Stage it separately before checking.")

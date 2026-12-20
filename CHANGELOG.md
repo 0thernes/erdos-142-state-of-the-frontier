@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Reject stale chapter exports and edition digests before writing a release manifest. The Windows and Linux checks both caught an earlier guide mismatch. Five regression tests now exercise the publication check.
+
 - Pinned the [Five Fronts verification guide](https://github.com/0thernes/erdos-142-atlas/blob/b7375ff55e1e599b00a9f7680792624cada0d063/lab/five_fronts/VERIFICATION.md) and separated the earlier five-term bounds from their sharper successors. The three-interval digit test and the two-interval concentration proof remain separate.
 
 - The full verification command now explains how to install Playwright if the browser dependency is missing. The portable checks remain available without rendering dependencies.

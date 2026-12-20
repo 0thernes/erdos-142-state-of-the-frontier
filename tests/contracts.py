@@ -185,6 +185,34 @@ def compare_sources(row):
         )
 
 
+def publication_controls():
+    """An internally consistent digest list must not conceal a stale edition."""
+    sys.path.insert(0, str(root))
+    from release import checked_manifest
+
+    manifest = (root / "SHA256SUMS").read_bytes()
+    names = [line.split("  ", 1)[1] for line in manifest.decode("utf8").splitlines()]
+    payload = {name: (root / name).read_bytes() for name in names}
+    payload["SHA256SUMS"] = manifest
+    require(checked_manifest(payload) == manifest, "unmodified publication")
+    audit = "data/edition-audit.csv"
+    rows = payload[audit].splitlines(keepends=True)
+    for name, value, expected in [
+        ("README.md", payload["README.md"] + b"\nChanged chapter\n", "Consolidated text"),
+        ("llms-full.txt", payload["llms-full.txt"][:-1], "Consolidated text"),
+        ("VERSION", b"stale\n", "Stale edition hash"),
+        (audit, payload[audit] + rows[1], "Duplicate edition row"),
+        ("unlisted.md", b"example\n", "Edition inventory"),
+    ]:
+        try:
+            checked_manifest({**payload, name: value})
+        except ValueError as error:
+            require(expected in str(error), f"Wrong rejection for {name}: {error}")
+        else:
+            raise ValueError(f"Accepted altered publication input {name}")
+    print("PASS staged publication and five negative controls")
+
+
 def negative_controls():
     # These fixtures run without openpyxl, Git metadata, browsers or writes.
     sys.path.insert(0, str(root))
@@ -304,3 +332,4 @@ if __name__ == "__main__":
     properties()
     edition()
     negative_controls()
+    publication_controls()

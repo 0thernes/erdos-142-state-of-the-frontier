@@ -13,6 +13,8 @@ The two verbatim upstream notices use relative links in their original repositor
 
 From the root after all exports and documentation are current, stage the reviewed files. Run `python -B edition.py --write` in a checkout containing tag v1.0.0. This refreshes both llms-full.txt and the audit. Stage those two files, run `python -B release.py --manifest`, stage SHA256SUMS and run `python -B release.py --check` and `python -B verify.py --full`. Do this only when preparing a new edition. To check an existing one use `python -B verify.py` without writing any records.
 
+The manifest generator checks the chapter text, inventory and per-file edition digests before writing. If it rejects an edit, inspect the changed inputs first. For an intended revision regenerate and stage both the consolidated text and audit together. The publication tests alter one chapter, the export, a file digest, an inventory row and the tracked file list in memory. Each change must be rejected before a new manifest can be produced.
+
 ## Public comparison and review tables
 
 The [22 comparisons](comparisons.json) identify specific research questions and results. F01–F22 are field-guide IDs in that collection. The [30 groups](tiers.json) contain the three criteria and evidence paths behind each review question. Run `python -B review.py` to check the mapping or `python -B review.py --write` to regenerate it while preparing a new build. The 43-question paper assessment records the original pre-publication snapshot. Its three release-specific questions were resolved for [1.1.0](https://github.com/0thernes/erdos-142-state-of-the-frontier/releases/tag/v1.1.0) and must be checked independently for later versions.
