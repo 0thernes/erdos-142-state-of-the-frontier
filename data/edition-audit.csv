@@ -169,7 +169,7 @@ formal/Witness70.txt,,added,76ddb6ebc86ae8fd96a7962aa241f7f10d750de91ec839e6352c
 formal/lean-toolchain,,added,ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c,Pinned Lean evidence and dependency reports
 formal/replay.py,,added,1327526735616b63d5ad7d3b12b6a53711285f095e7bc0129f8f6d069186b2c2,Pinned Lean evidence and dependency reports
 history.py,7333af2b3f7bae7bdb7e60afcf0dd3e486cf919b,revised,cbb97fe4e0904144a01669217496a3cbfc2fa41f773342210e23ef7631f0996e,"Reproduction, publication or tests"
-llms-full.txt,,added,650b09dc06ca7e165c66166eb21aca35ef8dbf14920753191cd3710da11d2357,"Exposition, attribution or operating documentation"
+llms-full.txt,,added,d74ff476f42acbecc32aac6a67243b64efc6ad6fda4517fcea322b4ec1fb0812,"Exposition, attribution or operating documentation"
 llms.txt,,added,5333790ba49fd8ab64be97f96aa3c8443ce2e7879018361a0755aecc3b0f3ede,"Exposition, attribution or operating documentation"
 paper/Frontier.tex,,added,a91f88799dc75320db9d49fa2bf83c9f1457e0f803b89aac18e001448d9f6476,Short paper and editable inputs
 paper/README.md,,added,84e39f681a4a69a392cd77e95a0ce80bbe1c772a4afc4e0ce2c13f182f51097b,Short paper and editable inputs
