@@ -18,4 +18,6 @@ The table distinguishes testing an example, testing a file and proving a general
 | E2 · Atlas, report, paper, workbook and lab agree with the edition. | Presentation checks with `python -B verify.py --full`, including [two browser widths](tests/browser.py). | A broken link, stale version, missing sheet, shifted witness or wrong export changes the publication assessment. |
 | E3 · The supplied audit contains both genuine and mistaken objections. | [Page-by-page adjudication](Corrections.md). Run `python -B tests/contracts.py` for rounding and remainder controls. | A different rendering requires its own fingerprint. A correct implication from the printed premises would remove the corresponding objection. |
 
+**21 December 2026.** Companion 4a and 4c comparisons use the live starred table rows recorded in the [README](README.md) and the [public records index](docs/CROSS_REGISTRY_SCHOLARLY_INDEX.md). Those starred rows are not refereed world records. Conditional integer or growth transfers stay conditional. Erdős #142 remains open.
+
 **Review scope.** The lead claims have tests or an inspection route. Neither every prose statement nor every external comparison has an automated mutation test. See [negative controls](FALSIFIABILITY.md), [limitations](LIMITATIONS.md) and [the review record](docs/PAPER_REVIEW.md).
