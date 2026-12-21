@@ -141,9 +141,11 @@ def run(base):
                 "document.getElementById('count').textContent.endsWith('of 31')"
             )
             p.fill("#q", "=G08")
+            p.wait_for_function(
+                "document.getElementById('q').value==='=G08' && document.querySelectorAll('.result').length===1"
+            )
             check(
-                p.locator(".result").count() == 1
-                and "ProofMesh" in p.inner_text("#rows")
+                "ProofMesh" in p.inner_text("#rows")
                 and p.locator("#rows a")
                 .get_attribute("href")
                 .endswith("/erdos142.lean"),
@@ -162,6 +164,9 @@ def run(base):
                 "document.getElementById('count').textContent.endsWith('of 30')"
             )
             p.fill("#q", "=T30")
+            p.wait_for_function(
+                "document.getElementById('q').value==='=T30' && document.querySelectorAll('.result').length===1"
+            )
             p.click("article:first-child summary")
             check("B45" in p.inner_text("#rows"), "review controls")
             p.click("#allDecisions")
@@ -175,11 +180,17 @@ def run(base):
             else:
                 p.click('[data-key="cutoffs"]')
             p.fill("#q", "=6/11")
+            p.wait_for_function(
+                "document.getElementById('q').value==='=6/11' && document.querySelectorAll('.result').length===1"
+            )
             check(
                 "58/89" in p.inner_text("#rows") and p.locator(".result").count() == 1,
                 "cutoff id",
             )
             p.fill("#q", "=undefined")
+            p.wait_for_function(
+                "document.getElementById('q').value==='=undefined' && document.querySelectorAll('.result').length===0"
+            )
             check(p.locator(".result").count() == 0, "missing id leak")
             p.goto(base + "Atlas.html#comparisons?q=&page=9999&status=missing")
             p.wait_for_function(
