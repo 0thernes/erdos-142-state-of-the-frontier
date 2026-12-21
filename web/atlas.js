@@ -399,7 +399,8 @@ let group = "roadmap",
   page = 0,
   hits = [],
   limit = 8,
-  searchIndex = [];
+  searchIndex = [],
+  hashReady = false;
 const status = (r) =>
   String(r.label || r.conclusion || r.status || r.state || r.repository || "");
 function choose(g, exact) {
@@ -453,15 +454,21 @@ function prose(s) {
 }
 function render() {
   $("selectionInfo").textContent = "";
-  $("save").href =
-    "#" +
-    group +
-    "?" +
-    new URLSearchParams({
-      q: $("q").value,
-      status: $("filter").value,
-      page: page + 1,
-    });
+  const state = new URLSearchParams({
+    q: $("q").value,
+    status: $("filter").value,
+    page: page + 1,
+  });
+  $("save").href = "#" + group + "?" + state;
+  // Keep a typed query in the address bar so a late collection hashchange
+  // restores that query instead of clearing the search. Do not rewrite the
+  // address bar until the opening deep link has been restored.
+  const hashGroup = location.hash.slice(1).split("?")[0];
+  if (hashReady && hashGroup === group) {
+    const next = "#" + group + "?" + state;
+    if (location.hash !== next)
+      history.replaceState(null, "", location.pathname + location.search + next);
+  }
   $("export").disabled = !hits.length;
   let rows = $("rows");
   rows.replaceChildren();
@@ -683,3 +690,4 @@ function restore() {
 }
 window.addEventListener("hashchange", restore);
 restore();
+hashReady = true;

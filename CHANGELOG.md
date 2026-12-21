@@ -2,7 +2,9 @@
 
 ## Unreleased
 
-- Recorded the 21 December companion status: Atlas main `de0c363e` after honesty PRs 22–26, Frontier Dossier main `38cbb1ed`, live starred 4a/4c table rows, and the successor repository for the earlier subquarter-ghost mirror. Qualified December 15 “world record” labels as dated project comparisons. Starred table entries are not refereed world records. Conditional 4c integer transfer stays conditional. Erdős #142 remains open. This is a working revision of edition 1.4.0, not a new tagged release. The portable checks passed. `tests/browser.py` still fails on the unchanged Atlas G08 lookup because the search field is read before the filter updates.
+- Recorded the 21 December companion status: Atlas main `de0c363e` after honesty PRs 22–26, Frontier Dossier main `38cbb1ed`, live starred 4a/4c table rows, and the successor repository for the earlier subquarter-ghost mirror. Qualified December 15 “world record” labels as dated project comparisons. Starred table entries are not refereed world records. Conditional 4c integer transfer stays conditional. Erdős #142 remains open. This is a working revision of edition 1.4.0, not a new tagged release.
+
+- After that revision landed on main, replaced the leftover “this branch” wording with working-revision wording. The Atlas G08 lookup failed because a late collection hashchange restored an empty query and cleared the typed search. The atlas now writes the current query into the address bar, and the browser check waits for the filtered row.
 
 - Reading note for the 1.4.0 notes below: those December 15 labels were project comparisons. They are not current refereed world records.
 
@@ -20,7 +22,7 @@
 
 - Linked [Counting v1.3.0](https://github.com/0thernes/erdos-142-atlas/blob/ab6e91463edb9030c44435e3780ad1ee93f5de01/lab/entropy_sharp/README.md) and recorded the extra charge hypothesis for the sharp deletion estimate. The general theorem remains paper-only.
 
-- Distinguished the tagged 1.4.0 PDFs from the later branch copies and linked the [365-site search](https://github.com/0thernes/erdos-142-frontier-dossier/tree/bf25d5e9db0012b72dc66ac0d3280ca39b691421/lab/ternary365). The original question 18 entry retains its historical bound.
+- Distinguished the tagged 1.4.0 PDFs from the later working copies and linked the [365-site search](https://github.com/0thernes/erdos-142-frontier-dossier/tree/bf25d5e9db0012b72dc66ac0d3280ca39b691421/lab/ternary365). The original question 18 entry retains its historical bound.
 
 - Linked the [five-question study](https://github.com/0thernes/erdos-142-atlas/blob/9351da89595b13fb3c25e382adaa3904d17d7ccf/lab/five_fronts/README.md) and separated the verified five-term results from the conditional three-term calculations. The existing edition and earlier receipts retain their original scope.
 
