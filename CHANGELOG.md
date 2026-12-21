@@ -22,7 +22,7 @@
 
 - Linked [Counting v1.3.0](https://github.com/0thernes/erdos-142-atlas/blob/ab6e91463edb9030c44435e3780ad1ee93f5de01/lab/entropy_sharp/README.md) and recorded the extra charge hypothesis for the sharp deletion estimate. The general theorem remains paper-only.
 
-- Distinguished the tagged 1.4.0 PDFs from the later branch copies and linked the [365-site search](https://github.com/0thernes/erdos-142-frontier-dossier/tree/bf25d5e9db0012b72dc66ac0d3280ca39b691421/lab/ternary365). The original question 18 entry retains its historical bound.
+- Distinguished the tagged 1.4.0 PDFs from the later working copies and linked the [365-site search](https://github.com/0thernes/erdos-142-frontier-dossier/tree/bf25d5e9db0012b72dc66ac0d3280ca39b691421/lab/ternary365). The original question 18 entry retains its historical bound.
 
 - Linked the [five-question study](https://github.com/0thernes/erdos-142-atlas/blob/9351da89595b13fb3c25e382adaa3904d17d7ccf/lab/five_fronts/README.md) and separated the verified five-term results from the conditional three-term calculations. The existing edition and earlier receipts retain their original scope.
 
