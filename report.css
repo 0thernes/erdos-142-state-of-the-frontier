@@ -4,7 +4,7 @@ body{font:11pt/1.45 "Segoe UI","Segoe UI Symbol",sans-serif;color:#16343c;margin
 main{max-width:920px;margin:auto;background:white;padding:0 58px 40px}
 h1,h2,h3,h4{font-family:Georgia,"Segoe UI Symbol",serif;color:#103b43;break-after:avoid;line-height:1.13;font-weight:normal;letter-spacing:-.025em}
 h1{font-size:31pt;margin:11pt 0 19pt}h2{font-size:20pt;margin:21pt 0 9pt}h3{font-size:15pt;margin:17pt 0 6pt;font-weight:bold}
-p{margin:0 0 9pt;orphans:2;widows:2}a{color:#006754;text-decoration:underline;text-decoration-color:#91b7aa;text-underline-offset:2px}
+p{margin:0 0 9pt;orphans:4;widows:4}a{color:#006754;text-decoration:underline;text-decoration-color:#91b7aa;text-underline-offset:2px}
 table{width:100%;border-collapse:collapse;margin:12pt 0 16pt;font-size:9.6pt;line-height:1.35;text-align:left}thead{display:table-header-group;background:#173d48;color:white}th,td{padding:6pt 7pt;vertical-align:top;border-bottom:1px solid #c5d5d1}td:first-child{font-weight:600}tr{break-inside:avoid}tr:nth-child(even){background:#edf3ef}th a{color:white}
 code{font: .93em Consolas,monospace}li{margin-bottom:6pt}ul,ol{padding-left:18pt}
 .kicker,.bigid,.folio{letter-spacing:.13em;text-transform:uppercase;font:600 10pt/1.4 Consolas,monospace;letter-spacing:.11em}

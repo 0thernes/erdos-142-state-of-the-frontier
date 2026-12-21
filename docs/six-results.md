@@ -1,6 +1,6 @@
 # Six results and the limits of their verification
 
-**20 December 2026.** These are companion studies with their own environments and inputs. The tagged report remains a dated edition. The fixed-length integer asymptotic in Erdős #142 remains open.
+**20 December 2026, with a 21 December table note.** These are companion studies with their own environments and inputs. The tagged report remains a dated edition. The fixed-length integer asymptotic in Erdős #142 remains open. The live [4a](https://teorth.github.io/optimizationproblems/constants/4a.html) and [4c](https://teorth.github.io/optimizationproblems/constants/4c.html) tables list later starred candidates than the December 15–16 project rows. Starred table entries are not refereed world records. The signed-row coefficient below remains conditional on the two stated inequalities.
 
 | Study | What was established | How to challenge the claim |
 |---|---|---|
