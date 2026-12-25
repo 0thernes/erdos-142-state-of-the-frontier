@@ -22,6 +22,8 @@ for name in (
     "THIRD_PARTY_NOTICES.md",
     "VERSION",
     "finite-check/evidence.json",
+    "atlas-suite/index.html",
+    "atlas-suite/README.md",
 ):
     dest = out / name
     dest.parent.mkdir(exist_ok=True)
@@ -39,6 +41,7 @@ notice = (
     b'15 Dec 2026 &nbsp; / &nbsp; v1.4.0 &nbsp; / &nbsp; '
     b'<a href="https://github.com/0thernes/erdos-142-state-of-the-frontier'
     b'#research-updates">Research updates</a>'
+    b' &nbsp; / &nbsp; <a href="atlas-suite/index.html">Current Triple Crown Atlas</a>'
 )
 (out / "index.html").write_bytes(atlas.replace(marker, notice))
 print("Site files", sum(x.is_file() for x in out.rglob("*")))
