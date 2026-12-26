@@ -3,6 +3,7 @@ message: "Cite the comparative edition below, then cite the original research se
 title: "Erdős 142 — State of the frontier"
 type: software
 version: "1.4.0"
+doi: "10.5281/zenodo.25240534"
 date-released: "2026-12-15"
 license: Apache-2.0
 authors:
