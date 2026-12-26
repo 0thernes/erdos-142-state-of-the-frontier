@@ -21,6 +21,13 @@ This atlas compares the 0thernes collaboration’s work on arithmetic progressio
 
 ## Research updates
 
+**26 December 2026 · Two finite-field questions with different quantifiers**
+
+- In affine three-space over the field of order 19, [Lean verifies an upper bound of 6,125](https://github.com/0thernes/erdos-142-atlas/tree/21f22b1c764a89bd4ce1d6d0611f06d8a8612543/lab/ag3q_farkas_records) for sets avoiding a complete line. A [second proof](https://github.com/0thernes/erdos-142-atlas/tree/b73c282d1c22dd955e2048ac2823c547130e0258/lab/ag3q_barrier) shows why adjusting the weights in the same three tests cannot lower this to 6,124. The [Dossier checker](https://github.com/0thernes/erdos-142-frontier-dossier/blob/c52cf86d0a4111ec85ed9ca5b0c5f715d764563e/docs/AFFINE_734.md) tests proposed 734-point complements. [Equality remains open in this work](https://github.com/0thernes/erdos-142-atlas/issues/29).
+- For the [Campaign v60 recurrence](https://github.com/0thernes/erdos-142-battlespace-campaign-v60/tree/ffc2f1f2b9b1b463379825933657d25e1b785327), Lean proves $(n+2)R(n)\le 2p^n$ under the displayed recurrence and size assumptions, including $R(0)\le 1$. The shift is sharp uniformly for numerator two. The [general construction of prime-field slices](https://github.com/0thernes/erdos-142-battlespace-campaign-v60/issues/1) is on paper. The conditional induction alone gives no asymptotic formula on integer intervals.
+
+These links update the working guide. The dated report and its recorded comparison set are unchanged.
+
 Research edition **1.4.0** preserves the [original report](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/1d8dea6122932edf17fc894927bc95086c8d804f/Report.pdf) and [original dossier](https://github.com/0thernes/erdos-142-state-of-the-frontier/blob/1d8dea6122932edf17fc894927bc95086c8d804f/Dossier.pdf). The [report](Report.pdf) and [dossier](Dossier.pdf) in this working revision include later edits. [Check the source ZIP](REPLICATION.md#1--check-the-distributed-edition) before comparing versions.
 
 **20 December 2026** · The [15 December edition](https://github.com/0thernes/erdos-142-state-of-the-frontier/tree/v1.4.0) is a dated comparison. Later work is listed below with its proof limits. The [portable checks](REPLICATION.md) cover files in this repository. Readers can replay each external result at the cited revision.
@@ -74,6 +81,7 @@ The [30-tier repository review](REVIEW.md) groups all 90 supplied controls into 
 
 | Question | Closest comparison used here | Result and evidence boundary |
 |---|---|---|
+| Maximum number of points avoiding a full line in AG(3,19) | [Elsholtz et al., Corollary 1.4](https://arxiv.org/pdf/2310.03382v2#page=2) gives 6,130 after rounding down its first bound. | [At most 6,125](https://github.com/0thernes/erdos-142-atlas/blob/21f22b1c764a89bd4ce1d6d0611f06d8a8612543/lab/ag3q_farkas_records/Order19.lean), proof-checked. This compares two upper bounds and makes no priority claim. |
 | Maximum number of points avoiding a full line in AG(3,5) | [Published 70–73](https://link.springer.com/article/10.1007/s10998-024-00617-x), then [70–72 on 7 December](https://proofxiv.org/papers/b4736eac-1de6-4c3c-b3b6-1dc089ad0edd) | [70](Finite.md). The example was known. Two rerun searches exclude a blocker of size 54 under a shared reduction. The exact upper bound is computer-assisted and awaits outside review. |
 | How much larger can a progression-free set be on twice the interval? | [Earlier uniform lower ratio of 15/14](https://github.com/0thernes/erdos-142-atlas/tree/58561c07aa30982ed1fe9545a3eb8e961358403e/lab/uniform_doubling) | [At least 160/137 for all k ≥ 3, and 3/2 for k ≥ 4](Case-studies.md). The named Lean modules passed fresh checks. Convergence to two for fixed k remains open. |
 | Five-term construction coefficient in base two | [O’Bryant’s 6](https://arxiv.org/abs/0811.3057v3), then 5.51744584 in the project | [5.419596929](Literature.md). A 9.67% reduction from 6 and 1.77% from the earlier project value at unchanged exponent 1/3. The optimization includes a written argument. |
